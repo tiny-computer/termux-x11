@@ -44,6 +44,10 @@ public class SamsungDexUtils {
 
     @SuppressWarnings("JavaReflectionMemberAccess")
     public static boolean checkDeXEnabled(Context ctx) {
+        // 修复：调用方 (LorieView.sendWindowChange) 可能传 null（Activity 已销毁但 X server 仍在运行），
+        // 直接解引用会在主进程抛 NPE；这里判空按"未启用 DeX"处理即可。
+        if (ctx == null)
+            return false;
         Configuration config = ctx.getResources().getConfiguration();
         try {
             Class<?> c = config.getClass();
