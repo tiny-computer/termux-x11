@@ -56,7 +56,12 @@ import com.termux.x11.input.TouchInputHandler;
 import com.termux.x11.utils.SamsungDexUtils;
 
 import java.util.Set;
+import java.util.concurrent.ArrayBlockingQueue;
+import java.util.concurrent.BlockingQueue;
 import java.util.concurrent.Executor;
+import java.util.concurrent.RejectedExecutionException;
+import java.util.concurrent.ThreadPoolExecutor;
+import java.util.concurrent.TimeUnit;
 import java.util.function.Consumer;
 import java.util.function.IntConsumer;
 import java.util.regex.PatternSyntaxException;
@@ -345,8 +350,13 @@ public class LorieView extends SurfaceView implements InputStub {
     }
 
     private ClipboardManager clipboard;
-    private long lastClipboardTimestamp = System.currentTimeMillis();
-    private static boolean clipboardSyncEnabled = false;
+    // 修复：双向剪贴同步存在多线程并发访问 —— X11 侧由 native 线程调用
+    // requestClipboard()/setClipboardText()，安卓侧剪贴板监听在主线程调用
+    // checkForClipboardChange()。用同一把锁互斥，并用 volatile 保证共享状态的
+    // 跨线程可见性，消除对 ClipboardManager 与 lastClipboardTimestamp 的并发竞争。
+    private final Object clipboardLock = new Object();
+    private volatile long lastClipboardTimestamp = System.currentTimeMillis();
+    private static volatile boolean clipboardSyncEnabled = false;
     private static boolean hardwareKbdScancodesWorkaround = false;
     private final InputMethodManager mIMM = (InputMethodManager)getContext().getSystemService(Context.INPUT_METHOD_SERVICE);
     private Callback mCallback;
@@ -436,8 +446,15 @@ public class LorieView extends SurfaceView implements InputStub {
         }
 
         void sendKey(int k) {
-            LorieView.this.sendKeyEvent(0, k, true);
-            LorieView.this.sendKeyEvent(0, k, false);
+            // 修复：按键注入改投递到有界输入队列(容量 INPUT_QUEUE_CAPACITY，满则丢弃最旧)。
+            // 此前 IME 组合文本更新会经 setComposingText→replaceText→sendKey→native 阻塞
+            // write 全部同步跑在主线程，X socket 写缓冲满时主线程被 write() 卡死
+            // (崩溃日志：主线程停在 libXlorie.so 的 write()，AppEye 看门狗 8s 后 SIGABRT)。
+            // 现在主线程只入队立即返回，永不被海量输入写操作占用；队列满时丢弃冗余输入。
+            postInput(() -> {
+                LorieView.this.sendKeyEvent(0, k, true);
+                LorieView.this.sendKeyEvent(0, k, false);
+            });
         }
 
         @Override public boolean deleteSurroundingText(int beforeLength, int afterLength) {
@@ -480,13 +497,19 @@ public class LorieView extends SurfaceView implements InputStub {
                     || newText.toString().startsWith(currentComposingText.toString()))) {
                 for (int i=0; i < oldLen - newLen; i++)
                     sendKey(KeyEvent.KEYCODE_DEL);
-                for (int i=oldLen; i<newLen; i++)
-                    sendTextEvent(String.valueOf(newText.charAt(i)).getBytes(UTF_8));
+                for (int i=oldLen; i<newLen; i++) {
+                    byte[] b = String.valueOf(newText.charAt(i)).getBytes(UTF_8);
+                    // 修复：文本注入同样投递到有界输入队列，避免主线程阻塞写 X socket
+                    postInput(() -> LorieView.this.sendTextEvent(b));
+                }
             } else {
                 for (int i = 0; i < oldLen; i++)
                     sendKey(KeyEvent.KEYCODE_DEL);
-                if (newText != null)
-                    sendTextEvent(newText.toString().getBytes(UTF_8));
+                if (newText != null) {
+                    byte[] b = newText.toString().getBytes(UTF_8);
+                    // 修复：同上，组合文本整体注入也走有界队列
+                    postInput(() -> LorieView.this.sendTextEvent(b));
+                }
             }
 
             currentComposingText = reuse ? newText : null;
@@ -767,6 +790,26 @@ public class LorieView extends SurfaceView implements InputStub {
             KeyEvent.KEYCODE_SHIFT_RIGHT
     );
 
+    // ---- 输入注入专用线程（有界队列，超限自动丢弃）----
+    // 修复：所有 IME 按键/文本注入统一投递到该单线程执行器执行，主线程只入队不阻塞。
+    // 容量设为 128：队列满时 DiscardOldestPolicy 自动丢弃最旧的冗余事件，保证在容器端
+    // (proot)消费不过来时优先丢弃旧输入，保住主线程存活与 X11 通信链路不被拖死。
+    private static final int INPUT_QUEUE_CAPACITY = 128;
+    private static final BlockingQueue<Runnable> inputQueue =
+            new ArrayBlockingQueue<>(INPUT_QUEUE_CAPACITY);
+    private static final ThreadPoolExecutor inputExecutor =
+            new ThreadPoolExecutor(
+                    1, 1, 0L, TimeUnit.MILLISECONDS,
+                    inputQueue, new ThreadPoolExecutor.DiscardOldestPolicy());
+
+    private void postInput(Runnable task) {
+        try {
+            inputExecutor.execute(task);
+        } catch (RejectedExecutionException ignored) {
+            // 执行器关闭等极端情况：直接丢弃本次输入，绝不把异常抛回主线程
+        }
+    }
+
     Handler keyReleaseHandler = new Handler(Looper.getMainLooper()) {
         @Override public void handleMessage(Message msg) {
             if (msg.what != 0)
@@ -788,7 +831,10 @@ public class LorieView extends SurfaceView implements InputStub {
         if (hardwareKbdScancodesWorkaround)
             return false;
 
-        return MainActivity.getInstance().handleKey(event);
+        // 修复：键盘事件由 InputConnection/KeyInterceptor 触发，可能在 MainActivity 销毁后到达，
+        // 判空避免主进程 NPE（X server 后台运行时 Activity 可能已被系统回收）
+        MainActivity activity = MainActivity.getInstance();
+        return activity != null && activity.handleKey(event);
     }
 
     @Override
@@ -816,12 +862,16 @@ public class LorieView extends SurfaceView implements InputStub {
 
     // It is used in native code
     void setClipboardText(String text) {
-        clipboard.setPrimaryClip(ClipData.newPlainText("X11 clipboard", text));
+        // 修复：加互斥锁，与 requestClipboard()/checkForClipboardChange() 串行化，
+        // 防止 native 线程与主线程并发写剪贴板导致内容错乱
+        synchronized (clipboardLock) {
+            clipboard.setPrimaryClip(ClipData.newPlainText("X11 clipboard", text));
 
-        // Android does not send PrimaryClipChanged event to the window which posted event
-        // But in the case we are owning focus and clipboard is unchanged it will be replaced by the same value on X server side.
-        // Not cool in the case if user installed some clipboard manager, clipboard content will be doubled.
-        lastClipboardTimestamp = System.currentTimeMillis() + 150;
+            // Android does not send PrimaryClipChanged event to the window which posted event
+            // But in the case we are owning focus and clipboard is unchanged it will be replaced by the same value on X server side.
+            // Not cool in the case if user installed some clipboard manager, clipboard content will be doubled.
+            lastClipboardTimestamp = System.currentTimeMillis() + 150;
+        }
     }
 
     /** @noinspection unused*/ // It is used in native code
@@ -831,11 +881,14 @@ public class LorieView extends SurfaceView implements InputStub {
             return;
         }
 
-        CharSequence clip = clipboard.getText();
-        if (clip != null) {
-            String text = String.valueOf(clipboard.getText());
-            sendClipboardEvent(text.getBytes(UTF_8));
-            Log.d("CLIP", "sending clipboard contents: " + text);
+        // 修复：加互斥锁，native 线程读取剪贴板时与主线程监听互斥
+        synchronized (clipboardLock) {
+            CharSequence clip = clipboard.getText();
+            if (clip != null) {
+                String text = String.valueOf(clipboard.getText());
+                sendClipboardEvent(text.getBytes(UTF_8));
+                Log.d("CLIP", "sending clipboard contents: " + text);
+            }
         }
     }
 
@@ -844,15 +897,19 @@ public class LorieView extends SurfaceView implements InputStub {
     }
 
     public void checkForClipboardChange() {
-        ClipDescription desc = clipboard.getPrimaryClipDescription();
-        if (clipboardSyncEnabled && desc != null &&
-                lastClipboardTimestamp < desc.getTimestamp() &&
-                desc.getMimeTypeCount() == 1 &&
-                (desc.hasMimeType(ClipDescription.MIMETYPE_TEXT_PLAIN) ||
-                        desc.hasMimeType(ClipDescription.MIMETYPE_TEXT_HTML))) {
-            lastClipboardTimestamp = desc.getTimestamp();
-            sendClipboardAnnounce();
-            Log.d("CLIP", "sending clipboard announce");
+        // 修复：加互斥锁，主线程监听剪贴板变化与 native 线程读写串行化，
+        // 避免 lastClipboardTimestamp 等共享状态被并发改动
+        synchronized (clipboardLock) {
+            ClipDescription desc = clipboard.getPrimaryClipDescription();
+            if (clipboardSyncEnabled && desc != null &&
+                    lastClipboardTimestamp < desc.getTimestamp() &&
+                    desc.getMimeTypeCount() == 1 &&
+                    (desc.hasMimeType(ClipDescription.MIMETYPE_TEXT_PLAIN) ||
+                            desc.hasMimeType(ClipDescription.MIMETYPE_TEXT_HTML))) {
+                lastClipboardTimestamp = desc.getTimestamp();
+                sendClipboardAnnounce();
+                Log.d("CLIP", "sending clipboard announce");
+            }
         }
     }
 

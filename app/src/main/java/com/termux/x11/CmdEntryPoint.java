@@ -41,6 +41,13 @@ public class CmdEntryPoint extends ICmdEntryInterface.Stub {
      */
     public static void main(String[] args) {
         android.util.Log.i("CmdEntryPoint", "commit " + BuildConfig.COMMIT);
+        // 修复：:xserver 进程 NPE 崩溃（日志 CmdEntryPoint.java:44 Handler.<init> mQueue 空指针）。
+        // CmdEntryPointService.onStartCommand 每次都用全新的普通 Thread 调用 main()，
+        // 而静态块里的 Looper.prepare() 只对"首次加载本类的线程"生效；X server 重启/重连后
+        // 类已加载、静态块不再执行，新线程没有 Looper，new Handler(Looper.myLooper()) 直接抛 NPE，
+        // 导致 :xserver 进程退出、桌面提示"无法连接"。此处为当前线程补齐 Looper 即可根治。
+        if (Looper.myLooper() == null)
+            Looper.prepare();
         handler = new Handler(Looper.myLooper());
         handler.post(() -> new CmdEntryPoint(args));
         Looper.loop();

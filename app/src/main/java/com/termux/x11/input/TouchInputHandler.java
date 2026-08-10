@@ -262,7 +262,12 @@ public class TouchInputHandler {
         android.util.Log.d("DEVICES", "requesting stylus " + stylusAvailable.get());
         android.util.Log.d("DEVICES", "external keyboard connected " + externalKeyboardAvailable.get());
         LorieView.requestStylusEnabled(stylusAvailable.get());
-        MainActivity.getInstance().setExternalKeyboardConnected(externalKeyboardAvailable.get());
+        // 修复：设备枚举由输入事件/焦点变化等时机触发，可能晚于 MainActivity 销毁
+        //（X server 仍在后台运行），MainActivity.getInstance() 此时为 null，
+        // 直接调用会 NPE 拖垮主进程，这里判空跳过即可。
+        MainActivity activity = MainActivity.getInstance();
+        if (activity != null)
+            activity.setExternalKeyboardConnected(externalKeyboardAvailable.get());
     }
 
     boolean isDexEvent(MotionEvent event) {
@@ -959,7 +964,8 @@ public class TouchInputHandler {
             boolean hasTilt = e.getDevice().getMotionRange(MotionEvent.AXIS_TILT) != null;
             boolean hasOrientation = e.getDevice().getMotionRange(MotionEvent.AXIS_ORIENTATION) != null;
 
-            if (MainActivity.getInstance().getLorieView().hasPointerCapture() &&
+            if (MainActivity.getInstance() != null &&
+                    MainActivity.getInstance().getLorieView().hasPointerCapture() &&
                     isExternal(dev) && rangeX != null && rangeY != null) {
                 newX *= (float) mMetrics.widthPixels / rangeX.getMax();
                 newY *= (float) mMetrics.heightPixels / rangeY.getMax();
