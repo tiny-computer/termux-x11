@@ -624,6 +624,13 @@ static bool imageShowsProbe(EGLImage image) {
 }
 
 __LIBC_HIDDEN__ void LorieBuffer_detectFdImport(void) {
+    const char* disableProbe = getenv("TERMUX_X11_NO_DMABUF_IMPORT");
+    if (disableProbe && *disableProbe) {
+        fdImport = FD_IMPORT_NONE;
+        __android_log_print(ANDROID_LOG_DEBUG, "LorieNative", "dma-buf import: disabled by environment");
+        return;
+    }
+
     if (__builtin_available(android 26, *)) {
         AHardwareBuffer* probe = NULL;
         AHardwareBuffer_Desc desc = { .width = PROBE_SIZE, .height = PROBE_SIZE, .layers = 1, .format = AHARDWAREBUFFER_FORMAT_R8G8B8A8_UNORM,

@@ -307,6 +307,18 @@ public class CmdEntryPoint extends ICmdEntryInterface.Stub {
     private static void initEntryPoint() {
         ctx = createContext();
 
+        // Host apps with extracted native libraries (extractNativeLibs=true) provide
+        // the already-extracted libXlorie.so path through the environment.
+        String configuredLib = System.getenv("TERMUX_X11_LORIE_LIB");
+        if (configuredLib != null && !configuredLib.isEmpty()) {
+            try {
+                System.load(configuredLib);
+                return;
+            } catch (Exception e) {
+                Log.w("CmdEntryPoint", "Failed to load " + configuredLib + ", falling back to APK path", e);
+            }
+        }
+
         String path = "lib/" + (android.os.Process.is64Bit() ? Build.SUPPORTED_64_BIT_ABIS[0] : Build.SUPPORTED_32_BIT_ABIS[0]) + "/libXlorie.so";
         ClassLoader loader = CmdEntryPoint.class.getClassLoader();
         URL res = loader != null ? loader.getResource(path) : null;
