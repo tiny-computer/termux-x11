@@ -12,6 +12,7 @@ import androidx.annotation.NonNull;
 import androidx.appcompat.app.AlertDialog;
 
 import com.termux.x11.MainActivity;
+import com.termux.x11.R;
 
 public class KeyInterceptor extends AccessibilityService {
     private static final Handler handler = new Handler(Looper.getMainLooper());
@@ -38,11 +39,9 @@ public class KeyInterceptor extends AccessibilityService {
             launchedAutomatically = true;
         } catch (SecurityException e) {
             new AlertDialog.Builder(activity)
-                    .setTitle("Permission denied")
-                    .setMessage("Android requires WRITE_SECURE_SETTINGS permission to start accessibility service automatically.\n" +
-                            "Please, launch this command using ADB:\n" +
-                            "adb shell pm grant " + activity.getPackageName() + " android.permission.WRITE_SECURE_SETTINGS")
-                    .setNegativeButton("OK", null)
+                    .setTitle(R.string.lorie_dialog_permission_denied_title)
+                    .setMessage(activity.getString(R.string.lorie_dialog_permission_denied_message, activity.getPackageName()))
+                    .setNegativeButton(android.R.string.ok, null)
                     .create()
                     .show();
 

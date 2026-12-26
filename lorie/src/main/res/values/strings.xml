@@ -133,4 +133,8 @@ E.g. <b>META</b> for <i>META key</i>, \n
     <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ System screen timeout (%s) is longer and takes priority</string>
     <string name="lorie_pref_screenIdleTimeoutSystem">System (%s)</string>
     <string name="lorie_pref_summary_followsReseed">Follows "Reseed screen while soft keyboard is open" while the bar is shown with the soft keyboard</string>
+
+    <string name="lorie_key_interceptor_label">Termux:X11 KeyInterceptor</string>
+    <string name="lorie_dialog_permission_denied_title">Permission denied</string>
+    <string name="lorie_dialog_permission_denied_message">Android requires WRITE_SECURE_SETTINGS permission to start accessibility service automatically.\nPlease, launch this command using ADB:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
 </resources>

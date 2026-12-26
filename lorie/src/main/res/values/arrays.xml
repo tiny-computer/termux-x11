@@ -113,4 +113,49 @@
         <item>left</item>
         <item>right</item>
     </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>Top</item>
+        <item>Bottom</item>
+        <item>Left</item>
+        <item>Right</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>Native</item>
+        <item>Scaled</item>
+        <item>Exact</item>
+        <item>Custom</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>Bilinear</item>
+        <item>Nearest</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>Auto</item>
+        <item>Portrait</item>
+        <item>Landscape</item>
+        <item>Reverse portrait</item>
+        <item>Reverse landscape</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>No action</item>
+        <item>Toggle soft keyboard</item>
+        <item>Toggle additional key bar</item>
+        <item>Open preferences</item>
+        <item>Release pointer and keyboard capture</item>
+        <item>Toggle fullscreen</item>
+        <item>Restart activity</item>
+        <item>Exit</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Send volume down</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Send volume up</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Send media action</item>
+    </string-array>
 </resources>
