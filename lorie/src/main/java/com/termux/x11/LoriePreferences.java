@@ -776,7 +776,7 @@ public class LoriePreferences extends AppCompatActivity implements PreferenceFra
             Intent i = new Intent(ACTION_CHANGE_PREFERENCE);
             Bundle bundle = new Bundle();
             bundle.putBinder(null, binder);
-            i.setPackage(BuildConfig.APPLICATION_ID);
+            i.setPackage(CmdEntryPoint.targetPackage());
             i.putExtra(null, bundle);
             if (getuid() == 0 || getuid() == 2000)
                 i.setFlags(0x00400000 /* FLAG_RECEIVER_FROM_SHELL */);

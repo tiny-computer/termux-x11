@@ -66,6 +66,11 @@ public class CmdEntryPoint extends ICmdEntryInterface.Stub {
             System.exit(1);
     }
 
+    static String targetPackage() {
+        String pkg = System.getenv("TERMUX_X11_PACKAGE");
+        return pkg != null && !pkg.isEmpty() ? pkg : "com.fct.tc4";
+    }
+
     // Called from native once OsVendorInit() resolves the "-tag" argument, if any.
     void setDocumentTag(String tag) {
         if (tag != null)
@@ -81,7 +86,7 @@ public class CmdEntryPoint extends ICmdEntryInterface.Stub {
 
         Intent intent = new Intent(ACTION_START);
         intent.putExtra(null, bundle);
-        intent.setPackage(BuildConfig.APPLICATION_ID);
+        intent.setPackage(targetPackage());
 
         if (getuid() == 0 || getuid() == 2000)
             intent.setFlags(0x00400000 /* FLAG_RECEIVER_FROM_SHELL */);

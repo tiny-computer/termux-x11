@@ -4,9 +4,7 @@
 #include <dlfcn.h>
 #include <errno.h>
 #include <fcntl.h>
-#include <jni.h>
 #include <limits.h>
-#include <link.h>
 #include <poll.h>
 #include <signal.h>
 #include <stdbool.h>
@@ -14,40 +12,15 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include <sys/auxv.h>
-#include <sys/file.h>
-#include <sys/mman.h>
 #include <sys/stat.h>
-#include <sys/syscall.h>
 #include <sys/wait.h>
 #include <unistd.h>
 
-#if defined(__aarch64__)
-#define ABI "arm64-v8a"
-#elif defined(__arm__)
-#define ABI "armeabi-v7a"
-#elif defined(__x86_64__)
-#define ABI "x86_64"
-#elif defined(__i386__)
-#define ABI "x86"
-#endif
-
 #define LOG_TAG "Termux:X11 loader"
-#define LIBRARY "lib/" ABI "/libXlorie.so"
 
 static int startAppProcess(int argc, char **argv, const char *apk);
 static int readChild(pid_t pid, int fd, char *buffer, size_t size);
 
-static const char packageNotInstalled[] =
-        "Termux:X11 application is not found.\n"
-        "You should choose latest release here: \n https://github.com/termux/termux-x11/releases/tag/nightly\n"
-        "After this you should download \"termux-x11-default-release.apk\" and install it.\n";
-static const char lookupTimedOut[] =
-        "Termux:X11 application lookup did not finish in 10 seconds.\n"
-        "The system package manager did not respond, please try again.\n";
-static const char signatureMismatch[] =
-        "Signature verification of target application " APPLICATION_ID " failed.\n"
-        "Please, reinstall both termux-x11 package and Termux:X11 application from the same source\n";
 static const char headless[] =
         "Headless system detected. Termux:X11 requires standard Android to work,\n"
         "and depends on APKs and system properties.\n"
@@ -59,306 +32,50 @@ static const char tooOld[] =
         "If you cannot upgrade, the 'vncserver' command\n"
         "from 'pkg install tigervnc' is recommended instead.\n";
 
-static const char printPackagePathVariable[] = "TERMUX_X11_LOADER_PRINT_PACKAGE_PATH";
-static bool timedOut;
-
-/* Stands in for AndroidRuntime::callMain of app_process: prints "package:<APK path>" from PackageManager, like `pm path` */
-static int printPackagePath(void*, const void*, jclass, const void*) {
-    /*
-     * Effectively
-     *   System.out.println("package:" + (ActivityThread.getPackageManager().getApplicationInfo(APPLICATION_ID, 0, Process.myUid() / 100000)).sourceDir);
-     * with the flags being long since Android 13 and int before
-     */
-    auto getJNIEnv = (JNIEnv *(*)(void)) dlsym(RTLD_DEFAULT, "_ZN7android14AndroidRuntime9getJNIEnvEv");
-    JNIEnv *env = getJNIEnv ? getJNIEnv() : NULL;
-    if (!env)
-        return 1;
-    jclass activityThread = env->FindClass("android/app/ActivityThread");
-    jclass packageManagerClass = activityThread ? env->FindClass("android/content/pm/IPackageManager") : NULL;
-    jclass applicationInfo = packageManagerClass ? env->FindClass("android/content/pm/ApplicationInfo") : NULL;
-    jmethodID getPackageManager = applicationInfo
-            ? env->GetStaticMethodID(activityThread, "getPackageManager", "()Landroid/content/pm/IPackageManager;") : NULL;
-    jfieldID sourceDir = getPackageManager ? env->GetFieldID(applicationInfo, "sourceDir", "Ljava/lang/String;") : NULL;
-    jobject packageManager = sourceDir ? env->CallStaticObjectMethod(activityThread, getPackageManager) : NULL;
-    jmethodID getApplicationInfo = packageManager
-            ? env->GetMethodID(packageManagerClass, "getApplicationInfo", "(Ljava/lang/String;JI)Landroid/content/pm/ApplicationInfo;") : NULL;
-    bool longFlags = getApplicationInfo;
-    if (packageManager && !longFlags) {
-        env->ExceptionClear();
-        getApplicationInfo = env->GetMethodID(packageManagerClass, "getApplicationInfo", "(Ljava/lang/String;II)Landroid/content/pm/ApplicationInfo;");
-    }
-    jstring name = getApplicationInfo ? env->NewStringUTF(APPLICATION_ID) : NULL;
-    jint user = (jint) (getuid() / 100000);
-    jobject info = !name ? NULL : longFlags
-            ? env->CallObjectMethod(packageManager, getApplicationInfo, name, (jlong) 0, user)
-            : env->CallObjectMethod(packageManager, getApplicationInfo, name, (jint) 0, user);
-    auto path = (jstring) (info ? env->GetObjectField(info, sourceDir) : NULL);
-    const char *chars = path ? env->GetStringUTFChars(path, NULL) : NULL;
-    env->ExceptionClear();
-    if (!chars)
-        return 1;
-    printf("package:%s\n", chars);
-    fflush(stdout);
-    return 0;
-}
-
 /*
- * In app_process started by queryPackagePath with the loader preloaded, points the GOT slot of AndroidRuntime::callMain
- * in the RELRO of the executable at printPackagePath, so it prints the package path instead of running a Java main
+ * The loader is shipped inside the host application's native library directory.
+ * The host provides the APK path (needed for the client-info helper) and the
+ * package name; the libXlorie.so path defaults to the loader's own directory.
+ * No package lookup or APK signature verification is performed.
  */
-__attribute__((constructor)) static void preloadedIntoAppProcess(void) {
-    if (!getenv(printPackagePathVariable))
-        return;
-    unsetenv(printPackagePathVariable);
-    unsetenv("LD_PRELOAD");
-    void *callMain = dlsym(RTLD_DEFAULT, "_ZN7android14AndroidRuntime8callMainERKNS_7String8EP7_jclassRKNS_6VectorIS1_EE");
-    auto phdr = (const ElfW(Phdr)*) getauxval(AT_PHDR);
-    size_t count = getauxval(AT_PHNUM);
-    uintptr_t bias = 0, page = sysconf(_SC_PAGESIZE);
-    for (size_t i = 0; i < count; i++)
-        if (phdr[i].p_type == PT_PHDR)
-            bias = (uintptr_t) phdr - phdr[i].p_vaddr;
-    for (size_t i = 0; callMain && i < count; i++) {
-        if (phdr[i].p_type != PT_GNU_RELRO)
-            continue;
-        uintptr_t start = (bias + phdr[i].p_vaddr) & ~(page - 1), end = (bias + phdr[i].p_vaddr + phdr[i].p_memsz + page - 1) & ~(page - 1);
-        if (mprotect((void*) start, end - start, PROT_READ | PROT_WRITE))
-            return;
-        for (auto slot = (void**) start; slot < (void**) end; slot++)
-            if (*slot == callMain)
-                *slot = (void*) printPackagePath;
-        mprotect((void*) start, end - start, PROT_READ);
-    }
-}
-
-/*
- * Runs `pm path`, or app_process with the loader preloaded to ask PackageManager, with a clean linker environment and
- * only stdout read; denied tells pm or its script could not be executed or was killed by a signal, as by 32-bit proot
- */
-static char *queryPackagePath(bool preload, bool *denied) {
-    static char output[16384];
-    Dl_info self;
-    int out[2];
-    if (!dladdr((void*) queryPackagePath, &self) || !self.dli_fname || pipe2(out, O_CLOEXEC))
-        return NULL;
-    pid_t pid = fork();
-    if (pid == 0) {
-        int null = open("/dev/null", O_RDWR | O_CLOEXEC);
-        dup2(null, 0);
-        dup2(out[1], 1);
-        dup2(null, 2);
-        unsetenv("LD_LIBRARY_PATH");
-        unsetenv("LD_PRELOAD");
-        setenv("PATH", "/system/bin:/system/xbin", 1);
-        if (!preload)
-            execl("/system/bin/sh", "sh", "-c", "/system/bin/pm path " APPLICATION_ID, NULL);
-        else {
-            const char *args[] = { "app_process", "/", "java.lang.Object", NULL };
-            setenv("LD_PRELOAD", self.dli_fname, 1);
-            setenv(printPackagePathVariable, "1", 1);
-            syscall(__NR_execve, sizeof(void*) == 8 ? "/system/bin/app_process64" : "/system/bin/app_process32", args, environ);
-            syscall(__NR_execve, "/system/bin/app_process", args, environ);
-        }
-        _exit(126);
-    }
-    close(out[1]);
-    int status = readChild(pid, out[0], output, sizeof(output));
-    close(out[0]);
-    timedOut = status == -1;
-    *denied = !timedOut && (!WIFEXITED(status) || WEXITSTATUS(status) == 126);
-
-    for (char *save, *line = strtok_r(output, "\n", &save); line; line = strtok_r(NULL, "\n", &save))
-        if (!strncmp(line, "package:", 8))
-            return line + 8;
-    return NULL;
-}
-
-/*
- * Path of the installed APK from `pm path`; where it cannot be executed, as under proot on devices that deny reading /system/bin/sh,
- * from PackageManager in app_process with the loader preloaded. app_process is executed directly: termux-exec drops LD_PRELOAD for system executables.
- * The answer is kept as the ~/.cache/termux-x11.apk symlink and asked again once it no longer leads to an APK under /data/app or /mnt/expand.
- */
-static char *packagePath(void) {
-    static const char name[] = "termux-x11.apk";
-    static char cached[PATH_MAX];
-    const char *home = getenv("HOME");
-    char cache[PATH_MAX];
-    snprintf(cache, sizeof(cache), "%s/.cache", home ? home : "");
-    int directory = home && (!mkdir(cache, 0700) || errno == EEXIST) ? open(cache, O_RDONLY | O_DIRECTORY | O_CLOEXEC) : -1;
-    snprintf(cache + strlen(cache), sizeof(cache) - strlen(cache), "/%s", name);
-    if (directory != -1)
-        flock(directory, LOCK_EX);
-
-    char *path = NULL;
-    bool denied = false;
-    if (directory != -1 && realpath(cache, cached) && (!strncmp(cached, "/data/app/", 10) || !strncmp(cached, "/mnt/expand/", 12)))
-        path = cached;
-    else if ((path = queryPackagePath(false, &denied)) || (denied && (path = queryPackagePath(true, &denied)))) {
-        unlinkat(directory, name, 0);
-        symlinkat(path, directory, name);
-    }
-    if (directory != -1)
-        close(directory);
-    return path;
-}
-
-static bool readAt(int fd, void *buffer, size_t size, off_t offset) {
-    return pread(fd, buffer, size, offset) == (ssize_t) size;
-}
-
-static uint16_t u16(const uint8_t *p) { return p[0] | p[1] << 8; }
-static uint32_t u32(const uint8_t *p) { return u16(p) | (uint32_t) u16(p + 2) << 16; }
-static uint64_t u64(const uint8_t *p) { return u32(p) | (uint64_t) u32(p + 4) << 32; }
-
-/* Takes a uint32 length-prefixed field from the start of [*p, end) */
-static bool field(const uint8_t **p, const uint8_t *end, const uint8_t **value, uint32_t *size) {
-    if (end - *p < 4 || end - *p - 4 < u32(*p))
-        return false;
-    *size = u32(*p);
-    *value = *p + 4;
-    *p += 4 + *size;
-    return true;
-}
-
-/* Finds the ZIP end of central directory record and returns where the central directory is */
-static bool centralDirectory(int fd, off_t *offset, uint32_t *size) {
-    static uint8_t tail[0xffff + 22];
-    off_t fileSize = lseek(fd, 0, SEEK_END);
-    size_t length = fileSize < (off_t) sizeof(tail) ? (size_t) fileSize : sizeof(tail);
-    if (length < 22 || !readAt(fd, tail, length, fileSize - length))
-        return false;
-    for (size_t i = length - 21; i-- > 0;) {
-        if (u32(tail + i) == 0x06054b50 && u16(tail + i + 20) == length - i - 22) {
-            *size = u32(tail + i + 12);
-            *offset = u32(tail + i + 16);
-            return *offset + *size <= fileSize - (off_t) (length - i);
-        }
-    }
-    return false;
-}
-
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Wc23-extensions"
-static constexpr uint8_t keystore[] = {
-#embed KEYSTORE
-};
-#pragma clang diagnostic pop
-
-struct CertificateRange { size_t offset, size; };
-
-/* Location of the certificate of the first entry of the JKS keystore the Termux:X11 APK is signed with */
-static constexpr CertificateRange certificateRange = [] {
-    size_t position = 0;
-    auto read = [&](size_t size) {
-        uint64_t value = 0;
-        while (size--)
-            value = value << 8 | keystore[position++];
-        return value;
-    };
-    uint64_t magic = read(4);
-    [[maybe_unused]] uint64_t version = read(4), entryCount = read(4);
-    uint64_t entryTag = read(4);
-    uint64_t aliasLength = read(2);
-    position += aliasLength;
-    [[maybe_unused]] uint64_t creationDate = read(8);
-    if (entryTag == 1) {
-        uint64_t privateKeyLength = read(4);
-        position += privateKeyLength;
-        [[maybe_unused]] uint64_t certificateChainLength = read(4);
-    }
-    uint64_t certificateTypeLength = read(2);
-    position += certificateTypeLength;
-    size_t certificateLength = read(4);
-    return magic == 0xfeedfeed ? CertificateRange { position, certificateLength } : CertificateRange {};
-}();
-static_assert(certificateRange.size, "KEYSTORE is not a JKS keystore");
-
-struct Certificate { uint8_t data[certificateRange.size]; };
-
-/* DER certificate of the key the Termux:X11 APK is signed with; only these bytes of the keystore end up in the binary */
-static constexpr Certificate expectedCertificate = [] {
-    Certificate certificate {};
-    for (size_t i = 0; i < sizeof(certificate.data); i++)
-        certificate.data[i] = keystore[certificateRange.offset + i];
-    return certificate;
-}();
-
-/*
- * Checks that the APK is signed by the expected key: reads the APK Signing Block that sits right before the
- * ZIP central directory, takes the v3 (or v2) signature scheme entry and compares the first certificate of
- * its only signer with the embedded one. Same certificate `apksigner verify --print-certs` prints and
- * PackageManager reports as the package signature. The signature itself is not verified here, Android
- * verified the whole APK against this certificate when it was installed.
- */
-static bool verify(int fd) {
-    off_t cdOffset;
-    uint32_t cdSize;
-    uint8_t footer[24];
-    if (!centralDirectory(fd, &cdOffset, &cdSize))
-        return false;
-    if (cdOffset < 32 || !readAt(fd, footer, sizeof(footer), cdOffset - 24) || memcmp(footer + 8, "APK Sig Block 42", 16))
-        return false;
-    uint64_t blockSize = u64(footer);
-    if (blockSize < 24 || blockSize > (16 << 20) || blockSize + 8 > (uint64_t) cdOffset)
-        return false;
-    uint8_t *block = (uint8_t*) malloc(blockSize - 24);
-    bool found = false;
-    if (block && readAt(fd, block, blockSize - 24, cdOffset - blockSize)) {
-        const uint8_t *signers = NULL, *end = block + blockSize - 24;
-        uint32_t signersSize = 0;
-        for (const uint8_t *p = block; end - p >= 12;) {
-            uint64_t pairSize = u64(p);
-            if (pairSize < 4 || pairSize > (uint64_t) (end - p - 8))
-                break;
-            uint32_t id = u32(p + 8);
-            if (id == 0xf05368c0 || (id == 0x7109871a && !signers)) {
-                signers = p + 12;
-                signersSize = pairSize - 4;
-            }
-            p += 8 + pairSize;
-        }
-
-        const uint8_t *p = signers, *list, *signer, *signedData, *digests, *certificates, *certificate;
-        uint32_t listSize, signerSize, signedDataSize, digestsSize, certificatesSize, certificateSize;
-        if (signers && field(&p, signers + signersSize, &list, &listSize) && p == signers + signersSize
-                && (p = list, field(&p, list + listSize, &signer, &signerSize)) && p == list + listSize
-                && (p = signer, field(&p, signer + signerSize, &signedData, &signedDataSize))
-                && (p = signedData, field(&p, signedData + signedDataSize, &digests, &digestsSize))
-                && field(&p, signedData + signedDataSize, &certificates, &certificatesSize)
-                && (p = certificates, field(&p, certificates + certificatesSize, &certificate, &certificateSize)))
-            found = certificateSize == sizeof(expectedCertificate.data)
-                    && !memcmp(certificate, expectedCertificate.data, certificateSize);
-    }
-    free(block);
-    return found;
-}
-
-/* Finds and verifies the installed APK, then opens its libXlorie; false if the APK is missing or signed by another key */
 static bool openLibrary(char **apk, void **library) {
     *library = NULL;
-    if (!(*apk = packagePath())) {
-        fputs(timedOut ? lookupTimedOut : packageNotInstalled, stderr);
+
+    const char *apkPath = getenv("TERMUX_X11_APK");
+    if (!apkPath || !*apkPath) {
+        fputs("TERMUX_X11_APK is not set.\n", stderr);
         return false;
     }
+    *apk = (char*) apkPath;
 
-    int fd = open(*apk, O_RDONLY | O_CLOEXEC);
-    bool verified = fd != -1 && verify(fd);
-    if (fd != -1)
-        close(fd);
-    if (!verified) {
-        fputs(signatureMismatch, stderr);
-        return false;
+    char libPath[PATH_MAX];
+    const char *configuredLib = getenv("TERMUX_X11_LORIE_LIB");
+    if (configuredLib && *configuredLib) {
+        snprintf(libPath, sizeof(libPath), "%s", configuredLib);
+    } else {
+        char exePath[PATH_MAX];
+        ssize_t length = readlink("/proc/self/exe", exePath, sizeof(exePath) - 1);
+        if (length <= 0) {
+            fputs("Cannot resolve loader executable path.\n", stderr);
+            return false;
+        }
+        exePath[length] = 0;
+        char *slash = strrchr(exePath, '/');
+        if (!slash) {
+            fputs("Cannot resolve loader directory.\n", stderr);
+            return false;
+        }
+        *slash = 0;
+        snprintf(libPath, sizeof(libPath), "%s/libXlorie.so", exePath);
     }
 
-    char path[PATH_MAX];
-    snprintf(path, sizeof(path), "%s!/" LIBRARY, *apk);
-    *library = dlopen(path, RTLD_NOW | RTLD_LOCAL);
-    __android_log_print(ANDROID_LOG_INFO, LOG_TAG, "%s %s of " APPLICATION_ID " application (loader commit " COMMIT ")%s%s",
-            *library ? "loaded" : "cannot load", path, *library ? "" : ": ", *library ? "" : dlerror());
-    return true;
+    *library = dlopen(libPath, RTLD_NOW | RTLD_LOCAL);
+    __android_log_print(ANDROID_LOG_INFO, LOG_TAG, "%s %s (loader commit " COMMIT ")%s%s",
+            *library ? "loaded" : "cannot load", libPath, *library ? "" : ": ", *library ? "" : dlerror());
+    return *library != NULL;
 }
 
-/* Returns the client API table of the installed Termux:X11, NULL if it cannot be loaded or has no client API */
+/* Returns the client API table of libXlorie, NULL if it cannot be loaded or has no client API */
 extern "C" __attribute__((visibility("default"))) const void *lorieLoadInterface(void) {
     char *apk;
     void *library;
@@ -367,14 +84,19 @@ extern "C" __attribute__((visibility("default"))) const void *lorieLoadInterface
 }
 
 /*
- * Re-executes the loader with the command line app_process gives the X server, "termux-x11 com.termux.x11 <arguments>",
- * keeping argv[0] "termux-x11" for pidof; the restarted loader drops the inserted argument
+ * Re-executes the loader with the command line app_process gives the X server,
+ * keeping argv[0] "termux-x11" for pidof; the restarted loader drops the inserted argument.
+ * The package name is supplied by the host at runtime through TERMUX_X11_PACKAGE.
  */
 static void restartAsServer(int *argc, char ***argv) {
     static const char restarted[] = "TERMUX_X11_LOADER_RESTARTED";
+    const char *pkg = getenv("TERMUX_X11_PACKAGE");
+    if (!pkg || !*pkg)
+        pkg = "com.fct.tc4";
+
     if (getenv(restarted)) {
         unsetenv(restarted);
-        if (*argc > 1 && !strcmp((*argv)[1], APPLICATION_ID)) {
+        if (*argc > 1 && !strcmp((*argv)[1], pkg)) {
             (*argv)[1] = (*argv)[0];
             (*argv)++;
             (*argc)--;
@@ -395,7 +117,7 @@ static void restartAsServer(int *argc, char ***argv) {
     if (!args)
         return;
     args[0] = "termux-x11";
-    args[1] = APPLICATION_ID;
+    args[1] = pkg;
     memcpy(args + 2, *argv + 1, (*argc - 1) * sizeof(char*));
     setenv(restarted, "1", 1);
     execv(executable, (char**) args);
@@ -403,7 +125,7 @@ static void restartAsServer(int *argc, char ***argv) {
     free(args);
 }
 
-/* Verifies the installed APK and runs lorieMain of its libXlorie, or app_process for APKs without it; started as termux-x11-preference it changes preferences */
+/* Runs lorieMain of libXlorie, or app_process for libraries without it; started as termux-x11-preference it changes preferences */
 int main(int argc, char **argv) {
     if (access("/system/bin/app_process", F_OK)) {
         fputs(headless, stderr);
@@ -429,6 +151,7 @@ int main(int argc, char **argv) {
     if (!openLibrary(&apk, &library))
         return 1;
 
+    setenv("TERMUX_X11_SERVER", "1", 1);
     auto lorieMain = (int (*)(int, char**, const char*)) (library ? dlsym(library, "lorieMain") : NULL);
     if (!lorieMain) {
         __android_log_print(ANDROID_LOG_INFO, LOG_TAG, "falling back to app_process");
@@ -478,7 +201,10 @@ static int readChild(pid_t pid, int fd, char *buffer, size_t size) {
 static int amPreferences(int argc, char **argv) {
     static char input[16384], output[1 << 16];
     static const char *args[4096];
-    const char *command[] = { "am", "broadcast", "-a", "com.termux.x11.CHANGE_PREFERENCE", "-p", APPLICATION_ID };
+    const char *pkg = getenv("TERMUX_X11_PACKAGE");
+    if (!pkg || !*pkg)
+        pkg = "com.fct.tc4";
+    const char *command[] = { "am", "broadcast", "-a", "com.termux.x11.CHANGE_PREFERENCE", "-p", pkg };
     const size_t base = sizeof(command) / sizeof(command[0]), max = sizeof(args) / sizeof(args[0]) - 4;
     size_t count = base;
     memcpy(args, command, sizeof(command));
@@ -577,7 +303,12 @@ static int startAppProcess(int argc, char **argv, const char *apk) {
     const char *entryPoint = getenv("TERMUX_X11_LOADER_OVERRIDE_CMDENTRYPOINT_CLASS");
     if (entryPoint && !strcmp(entryPoint, PREFERENCE_RECEIVER) && android_get_device_api_level() < 34)
         return amPreferences(argc, argv);
-    char niceName[4096] = "--nice-name=termux-x11 com.termux.x11 ";
+    const char *pkg = getenv("TERMUX_X11_PACKAGE");
+    if (!pkg || !*pkg)
+        pkg = "com.fct.tc4";
+    char niceName[4096] = "--nice-name=termux-x11 ";
+    strlcat(niceName, pkg, sizeof(niceName));
+    strlcat(niceName, " ", sizeof(niceName));
     for (int i = 1; i < argc; i++) {
         if (i > 1)
             strlcat(niceName, " ", sizeof(niceName));

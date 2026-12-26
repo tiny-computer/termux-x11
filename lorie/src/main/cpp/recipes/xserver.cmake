@@ -297,7 +297,7 @@ add_library(Xlorie SHARED
         "lorie/utils.cpp"
         "lorie/workqueue.cpp")
 target_include_directories(Xlorie PRIVATE ${inc} "libxcvt/include" "lorie" "${AIDL_HEADERS}")
-target_compile_definitions(Xlorie PRIVATE "LOADER=\"${LOADER}\"" "APPLICATION_ID=\"${APPLICATION_ID}\"")
+target_compile_definitions(Xlorie PRIVATE "LOADER=\"${LOADER}\"")
 # -nostdlib++ keeps this shared object free of any libc++ dependency; renderer.cpp, activity.cpp,
 # and cmdentrypoint.cpp are restricted to a runtime-free subset of C++ (no exceptions, no RTTI, no
 # STL) to make that possible.

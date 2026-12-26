@@ -58,15 +58,7 @@ public class LorieApp extends Application {
     public void onCreate() {
         super.onCreate();
 
-        // A platform-supplied Context can identify as the host app's package in sharedUid builds.
         Context prefsCtx = this;
-        if (!BuildConfig.APPLICATION_ID.equals(getPackageName())) {
-            try {
-                prefsCtx = createPackageContext(BuildConfig.APPLICATION_ID, 0);
-            } catch (PackageManager.NameNotFoundException e) {
-                throw new RuntimeException(e);
-            }
-        }
 
         builtInPrefs.attach(prefsCtx, PreferenceManager.getDefaultSharedPreferences(prefsCtx));
         secondaryPrefs.attach(prefsCtx, prefsCtx.getSharedPreferences("secondary", Context.MODE_PRIVATE));

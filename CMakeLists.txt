@@ -2,8 +2,6 @@ cmake_minimum_required(VERSION 3.22)
 project(termux-x11 CXX)
 
 # Builds and installs termux-x11 and termux-x11-preference into a Termux prefix; the app itself is built with Gradle.
-set(APPLICATION_ID "com.termux.x11" CACHE STRING "Package name of the termux-x11 app")
-set(KEYSTORE "${CMAKE_CURRENT_SOURCE_DIR}/lorie-app/testkey_untrusted.jks" CACHE FILEPATH "Keystore the app is signed with")
 set(TERMUX_PREFIX "${CMAKE_INSTALL_PREFIX}" CACHE PATH "Prefix termux-x11 is installed to")
 if (NOT DEFINED COMMIT AND EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/.git")
     execute_process(COMMAND git rev-parse HEAD WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}"

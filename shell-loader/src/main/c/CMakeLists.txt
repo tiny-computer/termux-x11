@@ -6,8 +6,6 @@ add_executable(loader loader.cpp)
 target_compile_options(loader PRIVATE -Wall -Werror -fno-exceptions -fno-rtti)
 target_compile_definitions(loader PRIVATE
         LOADER_IMPL
-        "APPLICATION_ID=\"${APPLICATION_ID}\""
-        "KEYSTORE=\"${KEYSTORE}\""
         "COMMIT=\"${COMMIT}\"")
 string(REPLACE "armv7-a" "arm" HOSTTYPE "${CMAKE_SYSTEM_PROCESSOR}")
 # Programs linked against the loader get its installed path as DT_NEEDED.

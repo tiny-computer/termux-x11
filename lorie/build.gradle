@@ -1,24 +1,11 @@
 import org.gradle.api.artifacts.ProjectDependency
 
 apply plugin: 'com.android.library'
+apply plugin: 'maven-publish'
 apply from: 'version.gradle'
 
 rootProject.subprojects.each { p -> if (p != project) project.evaluationDependsOn(p.path) }
 
-// The application module that actually ships this library, found by real
-// dependency relationship rather than "has the application plugin".
-def hostProjects = rootProject.subprojects.findAll { p ->
-    p != project && p.plugins.hasPlugin('com.android.application') &&
-    p.configurations.findByName('implementation')?.dependencies?.any {
-        it instanceof ProjectDependency && it.path == project.path
-    }
-}
-if (hostProjects.isEmpty())
-    throw new GradleException("No application module depends on :${project.name}; cannot determine APPLICATION_ID")
-if (hostProjects.size() > 1)
-    throw new GradleException("Multiple application modules depend on :${project.name} (${hostProjects.collect { it.path }}); cannot determine which one is the real host")
-def hostProject = hostProjects[0]
-def hostApplicationId = hostProject.android.defaultConfig.applicationId ?: hostProject.android.namespace
 def aidlHeaders = layout.buildDirectory.dir('generated/aidl_headers').get().asFile
 
 android {
@@ -29,12 +16,14 @@ android {
     defaultConfig {
         minSdkVersion 24
         targetSdkVersion 34
+        ndk {
+            abiFilters 'arm64-v8a'
+        }
         buildConfigField "String", "VERSION_NAME", "\"${termuxX11VersionName}\""
         buildConfigField "String", "COMMIT", "\"" + ("git rev-parse HEAD\n".execute().getText().trim() ?: (System.getenv('CURRENT_COMMIT') ?: "NO_COMMIT")) + "\""
-        buildConfigField "String", "APPLICATION_ID", "\"${hostApplicationId}\""
 
         consumerProguardFiles 'proguard-rules.pro'
-        externalNativeBuild.cmake.arguments "-DLOADER=$rootDir/shell-loader/src/main/c/loader.cpp", "-DAIDL_HEADERS=$aidlHeaders", "-DAPPLICATION_ID=$hostApplicationId"
+        externalNativeBuild.cmake.arguments "-DLOADER=$rootDir/shell-loader/src/main/c/loader.cpp", "-DAIDL_HEADERS=$aidlHeaders"
     }
 
     compileOptions.sourceCompatibility JavaVersion.VERSION_1_9
@@ -43,6 +32,9 @@ android {
     packagingOptions.jniLibs.useLegacyPackaging false
     buildFeatures.aidl true
     buildFeatures.buildConfig true
+    publishing {
+        singleVariant('release') {}
+    }
 }
 
 dependencies {
@@ -54,6 +46,17 @@ dependencies {
     compileOnly project(':shell-loader:stub')
 }
 afterEvaluate {
+    publishing {
+        publications {
+            release(MavenPublication) {
+                from components.release
+                groupId = 'com.github.tiny-computer.termux-x11'
+                artifactId = 'lorie'
+                version = System.getenv('VERSION') ?: android.defaultConfig.versionName
+            }
+        }
+    }
+
     tasks.register("generatePrefs") {
         //noinspection UnnecessaryQualifiedReference
         def xml = groovy.xml.DOMBuilder.parse((new StringReader(file('src/main/res/xml/preferences.xml').text)))
@@ -115,15 +118,6 @@ afterEvaluate {
     }
     android.sourceSets.main.java.srcDirs += 'build/generated/java'
     preBuild.dependsOn generatePrefs
-
-    tasks.register("generateShortcuts") {
-        def out = file('build/generated/templateRes/xml/lorie_shortcuts.xml')
-        out.getParentFile().exists() || out.getParentFile().mkdirs()
-        out.text = file('src/main/templates/xml/shortcuts.xml').text
-                .replace('@@APPLICATION_ID@@', hostApplicationId)
-    }
-    android.sourceSets.main.res.srcDirs += 'build/generated/templateRes'
-    preBuild.dependsOn generateShortcuts
 }
 
 // Transaction codes and descriptors of the AIDL interfaces for native code, taken from the generated Java.

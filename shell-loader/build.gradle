@@ -1,10 +1,9 @@
 apply plugin: 'com.android.library'
 apply from: "$rootDir/lorie/version.gradle"
 
-def keyStore = project(':lorie-app').android.signingConfigs.debug.storeFile
 def commit = "git rev-parse HEAD\n".execute().getText().trim() ?: (System.getenv('CURRENT_COMMIT') ?: "NO_COMMIT")
 
-ext.targetApplicationId = "com.termux.x11"
+ext.targetApplicationId = "com.fct.tc4"
 ext.embeddedApplicationId = "com.termux"
 ext.loaderDir = layout.buildDirectory.dir('loader').get().asFile
 
@@ -14,7 +13,10 @@ android {
     ndkVersion termuxX11NdkVersion
     defaultConfig {
         minSdk 24
-        externalNativeBuild.cmake.arguments "-DAPPLICATION_ID=$targetApplicationId", "-DKEYSTORE=$keyStore", "-DCOMMIT=$commit", "-DOUTPUT_DIR=$loaderDir", "-DTERMUX_PREFIX=/data/data/$embeddedApplicationId/files/usr"
+        ndk {
+            abiFilters 'arm64-v8a'
+        }
+        externalNativeBuild.cmake.arguments "-DCOMMIT=$commit", "-DOUTPUT_DIR=$loaderDir", "-DTERMUX_PREFIX=/data/data/$embeddedApplicationId/files/usr"
     }
     externalNativeBuild.cmake.path "src/main/c/CMakeLists.txt"
 }
