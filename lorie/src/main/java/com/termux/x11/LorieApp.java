@@ -5,12 +5,12 @@ import static com.termux.x11.CmdEntryPoint.ACTION_START;
 import static com.termux.x11.LoriePreferences.ACTION_PREFERENCES_CHANGED;
 
 import android.annotation.SuppressLint;
-import android.app.Application;
 import android.app.Notification;
 import android.app.NotificationChannel;
 import android.app.NotificationManager;
 import android.content.BroadcastReceiver;
 import android.content.Context;
+import android.content.ContextWrapper;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
@@ -38,8 +38,29 @@ import java.nio.ByteOrder;
 import java.util.HashMap;
 import java.util.Map;
 
-public class LorieApp extends Application {
+public class LorieApp extends ContextWrapper {
     public static final int NOTIFICATION_ID = 7892;
+
+    private static volatile LorieApp instance;
+
+    /**
+     * Library-owned singleton, initialized lazily from any Android component context.
+     * Host applications do not need to subclass this or declare it in the manifest.
+     */
+    public static LorieApp get(Context context) {
+        LorieApp result = instance;
+        if (result == null) {
+            synchronized (LorieApp.class) {
+                result = instance;
+                if (result == null) {
+                    Context app = context.getApplicationContext();
+                    result = new LorieApp(app != null ? app : context);
+                    instance = result;
+                }
+            }
+        }
+        return result;
+    }
 
     public final Prefs builtInPrefs = new Prefs();
     public final Prefs secondaryPrefs = new Prefs();
@@ -53,11 +74,13 @@ public class LorieApp extends Application {
             activity.onPreferencesChanged(key);
     };
 
-    @Override
-    @SuppressLint("ObsoleteSdkInt")
-    public void onCreate() {
-        super.onCreate();
+    private LorieApp(Context base) {
+        super(base);
+        init();
+    }
 
+    @SuppressLint("ObsoleteSdkInt")
+    private void init() {
         Context prefsCtx = this;
 
         builtInPrefs.attach(prefsCtx, PreferenceManager.getDefaultSharedPreferences(prefsCtx));
@@ -229,7 +252,7 @@ public class LorieApp extends Application {
     public static class Receiver extends BroadcastReceiver {
         @Override
         public void onReceive(Context context, Intent intent) {
-            ((LorieApp) context.getApplicationContext()).onBroadcastReceive(intent);
+            LorieApp.get(context).onBroadcastReceive(intent);
         }
     }
 }
