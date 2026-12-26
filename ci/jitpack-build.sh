@@ -1,6 +1,13 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# Pick up locally extracted host tools if ci/jitpack-setup.sh had to install them without root.
+TOOLS="$PWD/.jitpack-tools"
+export PATH="$TOOLS/bison/usr/bin:$TOOLS/m4/usr/bin:$TOOLS/patch/usr/bin:$PATH"
+if [ -d "$TOOLS/bison/usr/share/bison" ]; then
+    export BISON_PKGDATADIR="$TOOLS/bison/usr/share/bison"
+fi
+
 # Build the native shell-loader executable (arm64-v8a) and embed it into the
 # :lorie AAR together with libXlorie.so, so consumers only need one dependency.
 
