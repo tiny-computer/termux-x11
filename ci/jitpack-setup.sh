@@ -3,15 +3,14 @@ set -euo pipefail
 
 # Prepare JitPack environment for building :lorie with its native X server.
 
-# 1. Fetch git submodules. JitPack's git is old and does not support
-#    the --depth/--jobs options for "git submodule update".
-git submodule sync --recursive || true
-git submodule update --init --recursive
+# JitPack checks out the repository with a special gitdir layout; avoid triggering
+# "dubious ownership" and do not rely on "git submodule update" for fetching sources.
+git config --global --add safe.directory '*' || true
 
-# 2. Host tools needed by CMake. Android SDK/NDK/CMake are installed
-#    automatically by AGP when the licenses are accepted, so only ensure
-#    bison/patch/m4/python3 are available.
+# 1. Host tools needed by CMake. Android SDK/NDK/CMake are installed automatically
+#    by AGP when licenses are accepted, so only ensure bison/patch/m4/python3 exist.
 export DEBIAN_FRONTEND=noninteractive
+TOOLS="$PWD/.jitpack-tools"
 
 missing_tools=()
 for tool in bison patch m4 python3; do
@@ -42,29 +41,36 @@ done
 
 if [ "${#still_missing[@]}" -gt 0 ]; then
     echo "System install unavailable for: ${still_missing[*]}; extracting packages locally..."
-    TOOLS="$PWD/.jitpack-tools"
-    APT_STATE="$TOOLS/apt"
-    mkdir -p "$TOOLS/debs" "$APT_STATE/lists/partial" "$APT_STATE/cache/archives/partial"
+    APT_DIR="$TOOLS/apt"
+    mkdir -p "$TOOLS/debs" "$APT_DIR/lists/partial" "$APT_DIR/cache/archives/partial"
     if command -v apt-get >/dev/null 2>&1 && command -v dpkg-deb >/dev/null 2>&1; then
-        APT_OPTS=(-o "Dir::State::lists=$APT_STATE/lists" -o "Dir::Cache=$APT_STATE/cache" -o "Debug::NoLocking=1")
-        apt-get "${APT_OPTS[@]}" update || true
+        APT_OPTS=(-o "Dir::State::lists=$APT_DIR/lists" -o "Dir::Cache=$APT_DIR/cache" -o "Debug::NoLocking=1")
+        pkgs=()
         for tool in "${still_missing[@]}"; do
             case "$tool" in
-                m4) pkg=m4 ;;
-                *) pkg="$tool" ;;
+                bison|patch|m4|python3) pkgs+=("$tool") ;;
             esac
+        done
+        if [ "${#pkgs[@]}" -gt 0 ]; then
+            echo "Downloading packages: ${pkgs[*]}"
             (
                 cd "$TOOLS/debs"
-                apt-get "${APT_OPTS[@]}" download "$pkg" || true
+                if ! apt-get download "${pkgs[@]}" >/dev/null 2>&1; then
+                    apt-get "${APT_OPTS[@]}" update || true
+                    apt-get "${APT_OPTS[@]}" download "${pkgs[@]}" || true
+                fi
             )
-            for deb in "$TOOLS"/debs/"$pkg"_*.deb "$TOOLS"/debs/"$pkg"*.deb; do
-                [ -f "$deb" ] && dpkg-deb -x "$deb" "$TOOLS/$tool"
+            for tool in "${pkgs[@]}"; do
+                for deb in "$TOOLS"/debs/"$tool"_*.deb "$TOOLS"/debs/"$tool".deb; do
+                    if [ -f "$deb" ]; then
+                        dpkg-deb -x "$deb" "$TOOLS/$tool"
+                    fi
+                done
             done
-        done
+        fi
     fi
 fi
 
-TOOLS="$PWD/.jitpack-tools"
 export PATH="$TOOLS/bison/usr/bin:$TOOLS/m4/usr/bin:$TOOLS/patch/usr/bin:$PATH"
 if [ -d "$TOOLS/bison/usr/share/bison" ]; then
     export BISON_PKGDATADIR="$TOOLS/bison/usr/share/bison"
@@ -77,5 +83,28 @@ for tool in bison patch m4 python3; do
     fi
     echo "Using $tool: $(command -v "$tool")"
 done
+
+# 2. Fetch submodule sources from ci/submodules.txt without depending on the
+#    parent repository's gitdir layout.
+while read -r sha path url; do
+    [ -z "${sha:-}" ] && continue
+    case "$path" in
+        lorie/src/main/cpp/*) ;;
+        *) echo "Refusing unexpected submodule path: $path" >&2; exit 1 ;;
+    esac
+    echo "Fetching submodule $path ($sha)"
+    rm -rf "$path"
+    mkdir -p "$path"
+    git -C "$path" init -q
+    git -C "$path" remote add origin "$url"
+    if git -C "$path" fetch --depth 1 origin "$sha" >/dev/null 2>&1; then
+        git -C "$path" checkout -q FETCH_HEAD
+    elif git -C "$path" fetch origin "$sha" >/dev/null 2>&1; then
+        git -C "$path" checkout -q FETCH_HEAD
+    else
+        git -C "$path" fetch origin
+        git -C "$path" checkout -q "$sha"
+    fi
+done < ci/submodules.txt
 
 echo "JitPack setup completed."
