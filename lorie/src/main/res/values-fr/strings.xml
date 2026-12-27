@@ -1,0 +1,132 @@
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_X11_APP_NAME "Termux:X11">
+    ]>
+<resources>
+    <string name="lorie_app_name">&TERMUX_X11_APP_NAME;</string>
+
+    <string name="not_connected">Non connecté</string>
+    <string name="no_server_signal">Le serveur X est bloqué</string>
+    <string name="preferences_button_text">Préférences</string>
+    <string name="help_button_text">Aide</string>
+    <string name="exit_button_text">Quitter</string>
+    <string name="displays_button_text">Affichages</string>
+    <string name="displays_dialog_title">Affichages</string>
+    <string name="displays_dialog_empty">Aucun autre affichage n’est ouvert</string>
+    <string name="extra_keys_config_desc">Ici, vous pouvez définir la valeur de la variable extra-keys comme dans l’application Termux (lisez <a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">ceci</a>) et plus encore \nPar ex. <b>META</b> pour <i>touche META</i>, \n<b>KEYBOARD</b> pour <i>touche de bascule du clavier logiciel</i>, \n<b>PREFERENCES</b> pour <i>touche d’ouverture des préférences</i>, \n<b>MOUSE_HELPER</b> pour <i>touche de bascule de l’aide souris</i>, \n<b>STYLUS_HELPER</b> pour <i>touche de bascule de la superposition de clic du stylet</i>, \n<b>ZOOM_IN</b> pour <i>touche de zoom avant</i>, \n<b>ZOOM_OUT</b> pour <i>touche de zoom arrière</i>, \n<b>ZOOM_RESET</b> pour <i>touche de réinitialisation du zoom</i>, \n<b>EXIT</b> pour <i>touche de sortie de l’application</i>.</string>
+
+    <string name="lorie_notification_content_text">Tirez vers le bas pour afficher les options</string>
+    <string name="lorie_notification_open_preferences">Préférences</string>
+    <string name="lorie_notification_exit">Quitter</string>
+    <string name="lorie_notification_restart_activity">Redémarrer</string>
+    <string name="lorie_notification_toggle_soft_keyboard">Basculer l’IME</string>
+    <string name="lorie_notification_toggle_additional_key_bar">Basculer le clavier supplémentaire</string>
+    <string name="lorie_notification_release_pointer_and_keyboard_capture">Libérer les captures</string>
+    <string name="lorie_notification_toggle_fullscreen">Basculer le plein écran</string>
+
+    <string name="lorie_pref_main">Préférences</string>
+    <string name="lorie_pref_output">Sortie</string>
+    <string name="lorie_pref_pointer">Pointeur</string>
+    <string name="lorie_pref_kbd">Clavier</string>
+    <string name="lorie_pref_other">Autre</string>
+    <string name="lorie_pref_version">Version</string>
+    <string name="lorie_pref_ekbar">Préférences de la barre de touches supplémentaires</string>
+    <string name="lorie_pref_userActions">Réponse aux actions de l’utilisateur</string>
+
+    <string name="lorie_pref_displayResolutionMode">Mode de résolution d’affichage</string>
+    <string name="lorie_pref_displayScale">Échelle d’affichage, %</string>
+    <string name="lorie_pref_displayResolutionExact">Résolution d’affichage</string>
+    <string name="lorie_pref_displayResolutionCustom">Résolution d’affichage</string>
+    <string name="lorie_pref_displayFilteringMode">Mode de filtrage de l’affichage</string>
+    <string name="lorie_pref_adjustResolution">Ajuster la résolution définie à l’orientation de l’écran</string>
+    <string name="lorie_pref_displayStretch">Étirer pour remplir l’affichage</string>
+    <string name="lorie_pref_Reseed">Réinitialiser l’écran lorsque le clavier logiciel est ouvert</string>
+    <string name="lorie_pref_Reseed_summary">La taille de l’écran sera ajustée lorsque le clavier logiciel est ouvert.</string>
+    <string name="lorie_pref_PIP">Mode PIP</string>
+    <string name="lorie_pref_PIP_summary">Afficher l’application en mode image dans l’image lorsque le bouton Accueil ou le bouton des applications récentes est enfoncé</string>
+    <string name="lorie_pref_fullscreen">Plein écran</string>
+    <string name="lorie_pref_fullscreen_summary">Basculer le mode immersif sur l’écran de l’appareil</string>
+    <string name="lorie_pref_forceOrientation">Orientation de l’écran</string>
+    <string name="lorie_pref_hideCutout">Masquer la découpe de l’écran (le cas échéant)</string>
+    <string name="lorie_pref_screenIdleTimeout">Délai d’inactivité de l’écran</string>
+
+    <string name="lorie_pref_touchMode">Mode de saisie de l’écran tactile</string>
+    <string name="lorie_pref_scaleTouchpad">Appliquer le facteur d’échelle d’affichage au pavé tactile</string>
+    <string name="lorie_pref_showStylusClickOverride">Afficher les options de clic du stylet</string>
+    <string name="lorie_pref_showStylusClickOverride_summary">Remplacement du toucher par le stylet, clic gauche, milieu ou droit (stylet uniquement)</string>
+    <string name="lorie_pref_stylusIsMouse">Activer le mode souris du stylet</string>
+    <string name="lorie_pref_stylusIsMouse_summary">Faire fonctionner votre stylet comme une souris. Une fois activé, le stylet déplace uniquement le curseur et envoie des clics de souris, en ignorant la pression, l’angle et l’inclinaison.</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode">Mode modificateur de contact du bouton du stylet</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode_summary">Activez cette option pour envoyer les boutons droit ou du milieu de la souris uniquement lorsque le stylet touche l’écran pendant que le bouton est enfoncé.</string>
+    <string name="lorie_pref_showMouseHelper">Afficher la superposition d’aide au clic de souris</string>
+    <string name="lorie_pref_showMouseHelper_summary">Boutons de souris à l’écran utilisables avec le pavé tactile</string>
+    <string name="lorie_pref_pointerCapture">Capturer les dispositifs de pointage externes lorsque possible</string>
+    <string name="lorie_pref_pointerCapture_summary">Intercepter tous les événements de pointeur matériels. Le pointeur revient sur Android après avoir appuyé sur la touche Esc.</string>
+    <string name="lorie_pref_transformCapturedPointer">Transformer les mouvements du pointeur capturés</string>
+    <string name="lorie_pref_invertScrolling">Inverser le sens de défilement</string>
+    <string name="lorie_pref_invertScrolling_summary">Inverser le sens de défilement de la molette de la souris et du pavé tactile.</string>
+    <string name="lorie_pref_capturedPointerSpeedFactor">Facteur de vitesse du pointeur capturé, %</string>
+    <string name="lorie_pref_tapToMove">Activer le toucher-pour-déplacer pour les pavés tactiles</string>
+    <string name="lorie_pref_ignoreGamepadEvents">Ignorer les événements d’entrée de la manette</string>
+    <string name="lorie_pref_ignoreGamepadEvents_summary">Empêcher le transfert des événements de manette et de joystick vers le serveur X</string>
+    <string name="lorie_pref_zoomFollowsCursor">Déplacer pour suivre le curseur lors du zoom avant</string>
+
+    <string name="lorie_pref_showAdditionalKbd">Afficher le clavier supplémentaire</string>
+    <string name="lorie_pref_showAdditionalKbd_summary">Afficher un clavier avec des touches supplémentaires.</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected">Afficher l’IME avec un clavier externe</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected_summary">Afficher le clavier logiciel lorsqu’un clavier matériel est connecté.</string>
+    <string name="lorie_pref_preferScancodes">Préférer les codes de scan lorsque possible</string>
+    <string name="lorie_pref_preferScancodes_summary">Laisser le serveur X gérer la disposition du clavier matériel (avec les paramètres DE ou setxkbmap).</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround">Contournement des codes de scan du clavier matériel</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround_summary">Corrige les codes de scan sur certains appareils. Peut causer des problèmes avec plusieurs dispositions.</string>
+    <string name="lorie_pref_dexMetaKeyCapture">Intercepter les raccourcis système</string>
+    <string name="lorie_pref_dexMetaKeyCapture_summary">Samsung Dex uniquement. Permet d’intercepter &quot;Alt+F4&quot;, &quot;Meta+D&quot;, &quot;Meta+E&quot;, etc.</string>
+    <string name="lorie_pref_enableAccessibilityService">Activer manuellement le service d’accessibilité pour intercepter les raccourcis système.</string>
+    <string name="lorie_pref_enableAccessibilityService_summary">Ouvrir les paramètres d’accessibilité.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically">Activer automatiquement le service d’accessibilité pour intercepter les raccourcis système.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically_summary">Nécessite l’autorisation WRITE_SECURE_SETTINGS.</string>
+    <string name="lorie_pref_pauseKeyInterceptingWithEsc">Mettre en pause l’interception des touches avec la touche Esc</string>
+    <string name="lorie_pref_filterOutWinkey">Filtrer la touche Win (Meta/Mod4) interceptée.</string>
+    <string name="lorie_pref_filterOutWinkey_summary">Vous permet d’utiliser les raccourcis Dex pendant l’interception. Nécessite le service d’accessibilité pour fonctionner.</string>
+    <string name="lorie_pref_enforceCharBasedInput">Imposer la saisie basée sur les caractères</string>
+    <string name="lorie_pref_enforceCharBasedInput_summary">Supprime les suggestions, la saisie prédictive et les langues CJK</string>
+
+    <string name="lorie_pref_clipboardEnable">Partage du presse-papiers</string>
+    <string name="lorie_pref_requestNotificationPermission">Demander l’autorisation de notification</string>
+    <string name="lorie_pref_xrMode">Mode Meta Oculus XR</string>
+    <string name="lorie_pref_configureResponseToUserActions">Configurer la réponse aux actions de l’utilisateur</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately">Stocker séparément les préférences des écrans secondaires</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately_summary">Ouvrez cet écran sur l’écran que vous souhaitez configurer</string>
+
+    <string name="lorie_pref_adjustHeightForEK">Empêcher la barre de touches supplémentaires de couvrir l’affichage</string>
+    <string name="lorie_pref_hideEKBarWithoutIme">Masquer la barre de touches supplémentaires avec le clavier logiciel</string>
+    <string name="lorie_pref_hideEKBarWithoutIme_summary">L’afficher uniquement lorsque le clavier logiciel est affiché</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour">Désactiver les touches spéciales de la barre de touches supplémentaires après chaque pression</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour_summary">Utiliser un appui long pour verrouiller les touches spéciales</string>
+    <string name="lorie_pref_ekbarPosition">Position</string>
+    <string name="lorie_pref_ekbarPositionIgnoreOrientation">Conserver la position indépendamment de l’orientation de l’appareil</string>
+    <string name="lorie_pref_opacityEKBar">Opacité de la barre de touches supplémentaires, %</string>
+    <string name="lorie_pref_extra_keys_config">Configuration des touches supplémentaires</string>
+
+    <string name="lorie_pref_swipeUpAction">Balayage à trois doigts vers le haut</string>
+    <string name="lorie_pref_swipeDownAction">Balayage à trois doigts vers le bas</string>
+    <string name="lorie_pref_volumeUpAction">Volume plus fort</string>
+    <string name="lorie_pref_volumeDownAction">Volume plus bas</string>
+    <string name="lorie_pref_backButtonAction">Bouton Retour</string>
+    <string name="lorie_pref_notificationTapAction">Appui sur la notification</string>
+    <string name="lorie_pref_notificationButton0Action">Premier bouton de notification</string>
+    <string name="lorie_pref_notificationButton1Action">Deuxième bouton de notification</string>
+    <string name="lorie_pref_mediaKeysAction">Touches multimédias</string>
+
+    <string name="lorie_pref_summary_requiresExactOrCustom">Nécessite que le &quot;mode de résolution d’affichage&quot; soit &quot;exact&quot; ou &quot;personnalisé&quot;</string>
+    <string name="lorie_pref_summary_requiresIntercepting">Nécessite l’interception des raccourcis système avec le mode Dex ou avec le service d’accessibilité</string>
+    <string name="lorie_pref_summary_requiresTrackpadAndNative">Nécessite que le &quot;mode de saisie de l’écran tactile&quot; soit &quot;pavé tactile&quot; et que le &quot;mode de résolution d’affichage&quot; ne soit pas &quot;natif&quot;</string>
+    <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ Le délai d’expiration de l’écran système (%s) est plus long et a priorité</string>
+    <string name="lorie_pref_screenIdleTimeoutSystem">Système (%s)</string>
+    <string name="lorie_pref_summary_followsReseed">Suit &quot;Réinitialiser l’écran lorsque le clavier logiciel est ouvert&quot; lorsque la barre est affichée avec le clavier logiciel</string>
+
+    <string name="lorie_key_interceptor_label">Intercepteur de touches Termux:X11</string>
+    <string name="lorie_dialog_permission_denied_title">Autorisation refusée</string>
+    <string name="lorie_dialog_permission_denied_message">Android nécessite l’autorisation WRITE_SECURE_SETTINGS pour démarrer automatiquement le service d’accessibilité.\nVeuillez exécuter cette commande avec ADB :\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>Pavé tactile</item>
+        <item>Écran tactile simulé</item>
+        <item>Toucher direct</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>Jamais (garder l’écran allumé)</item>
+        <item>1 minute</item>
+        <item>5 minutes</item>
+        <item>10 minutes</item>
+        <item>20 minutes</item>
+        <item>1 heure</item>
+        <item>Système</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>Non</item>
+        <item>Sens horaire</item>
+        <item>Sens antihoraire</item>
+        <item>À l’envers</item>
+        <item>Automatique (pour le pavé tactile)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>Natif</item>
+        <item>Mis à l’échelle</item>
+        <item>Exact</item>
+        <item>Personnalisé</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>Bilinéaire</item>
+        <item>Plus proche</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>Auto</item>
+        <item>Portrait</item>
+        <item>Paysage</item>
+        <item>Portrait inversé</item>
+        <item>Paysage inversé</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>Haut</item>
+        <item>Bas</item>
+        <item>Gauche</item>
+        <item>Droite</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>Aucune action</item>
+        <item>Basculer le clavier logiciel</item>
+        <item>Basculer la barre de touches supplémentaires</item>
+        <item>Ouvrir les préférences</item>
+        <item>Libérer la capture du pointeur et du clavier</item>
+        <item>Basculer le plein écran</item>
+        <item>Redémarrer l’activité</item>
+        <item>Quitter</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Envoyer baisser le volume</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Envoyer monter le volume</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Envoyer l’action multimédia</item>
+    </string-array>
+</resources>

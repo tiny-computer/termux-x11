@@ -1,0 +1,132 @@
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_X11_APP_NAME "Termux:X11">
+    ]>
+<resources>
+    <string name="lorie_app_name">&TERMUX_X11_APP_NAME;</string>
+
+    <string name="not_connected">Nepřipojeno</string>
+    <string name="no_server_signal">Server X se zasekl</string>
+    <string name="preferences_button_text">Předvolby</string>
+    <string name="help_button_text">Nápověda</string>
+    <string name="exit_button_text">Ukončit</string>
+    <string name="displays_button_text">Displeje</string>
+    <string name="displays_dialog_title">Displeje</string>
+    <string name="displays_dialog_empty">Nejsou otevřeny žádné další displeje</string>
+    <string name="extra_keys_config_desc">Zde můžete nastavit hodnotu proměnné extra-keys jako v aplikaci Termux (přečtěte si <a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">toto</a>) a další \nNapř. <b>META</b> představuje <i>klávesu META</i>, \n<b>KEYBOARD</b> představuje <i>klávesu pro přepnutí softwarové klávesnice</i>, \n<b>PREFERENCES</b> představuje <i>klávesu pro otevření předvoleb</i>, \n<b>MOUSE_HELPER</b> představuje <i>klávesu pro přepnutí pomocníka myši</i>, \n<b>STYLUS_HELPER</b> představuje <i>klávesu pro přepnutí překryvu kliknutí stylusem</i>, \n<b>ZOOM_IN</b> představuje <i>klávesu přiblížení</i>, \n<b>ZOOM_OUT</b> představuje <i>klávesu oddálení</i>, \n<b>ZOOM_RESET</b> představuje <i>klávesu pro reset přiblížení</i>, \n<b>EXIT</b> představuje <i>klávesu pro ukončení aplikace</i>.</string>
+
+    <string name="lorie_notification_content_text">Stáhněte dolů pro zobrazení možností</string>
+    <string name="lorie_notification_open_preferences">Předvolby</string>
+    <string name="lorie_notification_exit">Ukončit</string>
+    <string name="lorie_notification_restart_activity">Restartovat</string>
+    <string name="lorie_notification_toggle_soft_keyboard">Přepnout IME</string>
+    <string name="lorie_notification_toggle_additional_key_bar">Přepnout doplňkovou klávesnici</string>
+    <string name="lorie_notification_release_pointer_and_keyboard_capture">Uvolnit zachycení</string>
+    <string name="lorie_notification_toggle_fullscreen">Přepnout celou obrazovku</string>
+
+    <string name="lorie_pref_main">Předvolby</string>
+    <string name="lorie_pref_output">Výstup</string>
+    <string name="lorie_pref_pointer">Ukazatel</string>
+    <string name="lorie_pref_kbd">Klávesnice</string>
+    <string name="lorie_pref_other">Ostatní</string>
+    <string name="lorie_pref_version">Verze</string>
+    <string name="lorie_pref_ekbar">Předvolby doplňkové klávesové lišty</string>
+    <string name="lorie_pref_userActions">Reakce na akce uživatele</string>
+
+    <string name="lorie_pref_displayResolutionMode">Režim rozlišení displeje</string>
+    <string name="lorie_pref_displayScale">Měřítko displeje, %</string>
+    <string name="lorie_pref_displayResolutionExact">Rozlišení displeje</string>
+    <string name="lorie_pref_displayResolutionCustom">Rozlišení displeje</string>
+    <string name="lorie_pref_displayFilteringMode">Režim filtrování displeje</string>
+    <string name="lorie_pref_adjustResolution">Upravit nastavené rozlišení pro orientaci obrazovky</string>
+    <string name="lorie_pref_displayStretch">Roztáhnout pro vyplnění displeje</string>
+    <string name="lorie_pref_Reseed">Přenastavit obrazovku při otevřené softwarové klávesnici</string>
+    <string name="lorie_pref_Reseed_summary">Velikost obrazovky se upraví, když je otevřená softwarová klávesnice.</string>
+    <string name="lorie_pref_PIP">Režim PIP</string>
+    <string name="lorie_pref_PIP_summary">Zobrazit aplikaci v režimu obrazu v obraze při stisku tlačítka Domů nebo tlačítka posledních úloh</string>
+    <string name="lorie_pref_fullscreen">Celá obrazovka</string>
+    <string name="lorie_pref_fullscreen_summary">Přepnout imerzivní režim na displeji zařízení</string>
+    <string name="lorie_pref_forceOrientation">Orientace obrazovky</string>
+    <string name="lorie_pref_hideCutout">Skrýt výřez displeje (pokud existuje)</string>
+    <string name="lorie_pref_screenIdleTimeout">Časový limit nečinnosti obrazovky</string>
+
+    <string name="lorie_pref_touchMode">Režim vstupu dotykové obrazovky</string>
+    <string name="lorie_pref_scaleTouchpad">Aplikovat faktor měřítka displeje na touchpad</string>
+    <string name="lorie_pref_showStylusClickOverride">Zobrazit možnosti kliknutí stylusem</string>
+    <string name="lorie_pref_showStylusClickOverride_summary">Přepsání dotyku stylusem, kliknutí levým, prostředním nebo pravým tlačítkem (pouze stylus)</string>
+    <string name="lorie_pref_stylusIsMouse">Zapnout režim stylusu jako myši</string>
+    <string name="lorie_pref_stylusIsMouse_summary">Stylus bude fungovat jako myš. Po aktivaci bude stylus pouze pohybovat kurzorem a odesílat kliknutí myší, ignorovat tlak, úhel a náklon.</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode">Režim modifikátoru kontaktu tlačítka stylusu</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode_summary">Zapněte tuto volbu, aby se pravé nebo prostřední tlačítko myši odeslalo pouze tehdy, když se stylus dotkne obrazovky při stisknutém tlačítku.</string>
+    <string name="lorie_pref_showMouseHelper">Zobrazit překryvnou vrstvu pomocníka kliknutí myší</string>
+    <string name="lorie_pref_showMouseHelper_summary">Na obrazovce zobrazená tlačítka myši použitelná s touchpadem</string>
+    <string name="lorie_pref_pointerCapture">Zachytávat externí ukazatelová zařízení, kdykoli je to možné</string>
+    <string name="lorie_pref_pointerCapture_summary">Zachytit všechny události hardwarového ukazatele. Po stisku klávesy Esc se ukazatel vrátí do Androidu.</string>
+    <string name="lorie_pref_transformCapturedPointer">Transformovat zachycené pohyby ukazatele</string>
+    <string name="lorie_pref_invertScrolling">Obrátit směr posouvání</string>
+    <string name="lorie_pref_invertScrolling_summary">Obrátí směr posouvání kolečkem myši a touchpadem.</string>
+    <string name="lorie_pref_capturedPointerSpeedFactor">Faktor rychlosti zachyceného ukazatele, %</string>
+    <string name="lorie_pref_tapToMove">Zapnout klepnutím pro pohyb u touchpadů</string>
+    <string name="lorie_pref_ignoreGamepadEvents">Ignorovat vstupní události gamepadu</string>
+    <string name="lorie_pref_ignoreGamepadEvents_summary">Zamezit předávání událostí gamepadu a joysticku serveru X</string>
+    <string name="lorie_pref_zoomFollowsCursor">Posouvat pro sledování kurzoru při přiblížení</string>
+
+    <string name="lorie_pref_showAdditionalKbd">Zobrazit doplňkovou klávesnici</string>
+    <string name="lorie_pref_showAdditionalKbd_summary">Zobrazit klávesnici s doplňkovými klávesami.</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected">Zobrazit IME s externí klávesnicí</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected_summary">Zobrazit softwarovou klávesnici při připojené hardwarové klávesnici.</string>
+    <string name="lorie_pref_preferScancodes">Preferovat scancodes, kdykoli je to možné</string>
+    <string name="lorie_pref_preferScancodes_summary">Nechat server X zpracovat rozložení hardwarové klávesnice (pomocí nastavení DE nebo setxkbmap).</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround">Obcházení problémů scancodes hardwarové klávesnice</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround_summary">Opravuje scancodes na některých zařízeních. Může způsobit problémy s více rozloženími.</string>
+    <string name="lorie_pref_dexMetaKeyCapture">Zachytávat systémové zkratky</string>
+    <string name="lorie_pref_dexMetaKeyCapture_summary">Pouze Samsung Dex. Umožňuje zachytávat &quot;Alt+F4&quot;, &quot;Meta+D&quot;, &quot;Meta+E&quot; atd.</string>
+    <string name="lorie_pref_enableAccessibilityService">Ručně zapnout službu usnadnění pro zachytávání systémových zkratek.</string>
+    <string name="lorie_pref_enableAccessibilityService_summary">Otevřít nastavení usnadnění.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically">Automaticky zapnout službu usnadnění pro zachytávání systémových zkratek.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically_summary">Vyžaduje oprávnění WRITE_SECURE_SETTINGS.</string>
+    <string name="lorie_pref_pauseKeyInterceptingWithEsc">Pozastavit zachytávání kláves klávesou Esc</string>
+    <string name="lorie_pref_filterOutWinkey">Filtrovat zachycenou klávesu Win (Meta/Mod4).</string>
+    <string name="lorie_pref_filterOutWinkey_summary">Umožňuje používat zkratky Dex během zachytávání. Vyžaduje funkční službu usnadnění.</string>
+    <string name="lorie_pref_enforceCharBasedInput">Vynutit vstup na základě znaků</string>
+    <string name="lorie_pref_enforceCharBasedInput_summary">Potlačí návrhy, prediktivní psaní a jazyky CJK</string>
+
+    <string name="lorie_pref_clipboardEnable">Sdílení schránky</string>
+    <string name="lorie_pref_requestNotificationPermission">Vyžádat oprávnění k oznámením</string>
+    <string name="lorie_pref_xrMode">Režim Meta Oculus XR</string>
+    <string name="lorie_pref_configureResponseToUserActions">Nastavit reakci na akce uživatele</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately">Ukládat předvolby pro sekundární displeje samostatně</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately_summary">Otevřete tuto obrazovku na displeji, který chcete nakonfigurovat</string>
+
+    <string name="lorie_pref_adjustHeightForEK">Zamezit překrývání displeje lištou doplňkových kláves</string>
+    <string name="lorie_pref_hideEKBarWithoutIme">Skrýt lištu doplňkových kláves spolu s softwarovou klávesnicí</string>
+    <string name="lorie_pref_hideEKBarWithoutIme_summary">Zobrazit ji pouze při zobrazené softwarové klávesnici</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour">Deaktivovat speciální klávesy na liště doplňkových kláves po každém stisku</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour_summary">Pro uzamčení speciálních kláves použijte dlouhé stisknutí</string>
+    <string name="lorie_pref_ekbarPosition">Poloha</string>
+    <string name="lorie_pref_ekbarPositionIgnoreOrientation">Zachovat polohu bez ohledu na orientaci zařízení</string>
+    <string name="lorie_pref_opacityEKBar">Neprůhlednost lišty doplňkových kláves, %</string>
+    <string name="lorie_pref_extra_keys_config">Konfigurace doplňkových kláves</string>
+
+    <string name="lorie_pref_swipeUpAction">Přejetí třemi prsty nahoru</string>
+    <string name="lorie_pref_swipeDownAction">Přejetí třemi prsty dolů</string>
+    <string name="lorie_pref_volumeUpAction">Zvýšit hlasitost</string>
+    <string name="lorie_pref_volumeDownAction">Snížit hlasitost</string>
+    <string name="lorie_pref_backButtonAction">Tlačítko zpět</string>
+    <string name="lorie_pref_notificationTapAction">Klepnutí na oznámení</string>
+    <string name="lorie_pref_notificationButton0Action">První tlačítko oznámení</string>
+    <string name="lorie_pref_notificationButton1Action">Druhé tlačítko oznámení</string>
+    <string name="lorie_pref_mediaKeysAction">Multimediální klávesy</string>
+
+    <string name="lorie_pref_summary_requiresExactOrCustom">Vyžaduje, aby &quot;režim rozlišení displeje&quot; byl &quot;přesný&quot; nebo &quot;vlastní&quot;</string>
+    <string name="lorie_pref_summary_requiresIntercepting">Vyžaduje zachytávání systémových zkratek v režimu Dex nebo pomocí služby usnadnění</string>
+    <string name="lorie_pref_summary_requiresTrackpadAndNative">Vyžaduje, aby &quot;režim vstupu dotykové obrazovky&quot; byl &quot;touchpad&quot; a &quot;režim rozlišení displeje&quot; nebyl &quot;nativní&quot;</string>
+    <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ Systémový časový limit obrazovky (%s) je delší a má přednost</string>
+    <string name="lorie_pref_screenIdleTimeoutSystem">Systém (%s)</string>
+    <string name="lorie_pref_summary_followsReseed">Řídí se &quot;Přenastavit obrazovku při otevřené softwarové klávesnici&quot;, když je lišta zobrazena s softwarovou klávesnicí</string>
+
+    <string name="lorie_key_interceptor_label">Termux:X11 zachytávač kláves</string>
+    <string name="lorie_dialog_permission_denied_title">Oprávnění odepřeno</string>
+    <string name="lorie_dialog_permission_denied_message">Android vyžaduje oprávnění WRITE_SECURE_SETTINGS pro automatické spuštění služby usnadnění.\nSpusťte prosím tento příkaz pomocí ADB:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>

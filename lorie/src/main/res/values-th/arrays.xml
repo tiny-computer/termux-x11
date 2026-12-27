@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>ทัชแพด</item>
+        <item>หน้าจอสัมผัสจำลอง</item>
+        <item>สัมผัสโดยตรง</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>ไม่เคย (เปิดหน้าจอไว้)</item>
+        <item>1 นาที</item>
+        <item>5 นาที</item>
+        <item>10 นาที</item>
+        <item>20 นาที</item>
+        <item>1 ชั่วโมง</item>
+        <item>ระบบ</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>ไม่</item>
+        <item>ตามเข็มนาฬิกา</item>
+        <item>ทวนเข็มนาฬิกา</item>
+        <item>กลับหัว</item>
+        <item>อัตโนมัติ (สำหรับทัชแพด)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>เนทีฟ</item>
+        <item>ปรับสเกล</item>
+        <item>แม่นยำ</item>
+        <item>กำหนดเอง</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>ไบลิเนียร์</item>
+        <item>ใกล้เคียงที่สุด</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>อัตโนมัติ</item>
+        <item>แนวตั้ง</item>
+        <item>แนวนอน</item>
+        <item>แนวตั้งกลับด้าน</item>
+        <item>แนวนอนกลับด้าน</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>บน</item>
+        <item>ล่าง</item>
+        <item>ซ้าย</item>
+        <item>ขวา</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>ไม่มีการกระทำ</item>
+        <item>สลับคีย์บอร์ดซอฟต์</item>
+        <item>สลับแถบปุ่มเพิ่มเติม</item>
+        <item>เปิดการตั้งค่า</item>
+        <item>ปล่อยการจับตัวชี้และคีย์บอร์ด</item>
+        <item>สลับเต็มหน้าจอ</item>
+        <item>เริ่มกิจกรรมใหม่</item>
+        <item>ออก</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>ส่งลดเสียง</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>ส่งเพิ่มเสียง</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>ส่งการกระทำสื่อ</item>
+    </string-array>
+</resources>

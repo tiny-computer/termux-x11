@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>Styreflate</item>
+        <item>Simulert berøringsskjerm</item>
+        <item>Direkte berøring</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>Aldri (hold skjermen på)</item>
+        <item>1 minutt</item>
+        <item>5 minutter</item>
+        <item>10 minutter</item>
+        <item>20 minutter</item>
+        <item>1 time</item>
+        <item>System</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>Nei</item>
+        <item>Med klokken</item>
+        <item>Mot klokken</item>
+        <item>Opp ned</item>
+        <item>Automatisk (for styreflate)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>Opprinnelig</item>
+        <item>Skalert</item>
+        <item>Nøyaktig</item>
+        <item>Tilpasset</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>Bilineær</item>
+        <item>Nærmeste</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>Automatisk</item>
+        <item>Stående</item>
+        <item>Liggende</item>
+        <item>Omvendt stående</item>
+        <item>Omvendt liggende</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>Topp</item>
+        <item>Bunn</item>
+        <item>Venstre</item>
+        <item>Høyre</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>Ingen handling</item>
+        <item>Veksle skjermtastatur</item>
+        <item>Veksle ekstra tastaturlinje</item>
+        <item>Åpne innstillinger</item>
+        <item>Frigi peker- og tastaturopptak</item>
+        <item>Veksle fullskjerm</item>
+        <item>Start aktiviteten på nytt</item>
+        <item>Avslutt</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Send senk volum</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Send øk volum</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Send mediehandling</item>
+    </string-array>
+</resources>

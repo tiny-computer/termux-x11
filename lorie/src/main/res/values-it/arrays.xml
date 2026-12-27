@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>Touchpad</item>
+        <item>Touchscreen simulato</item>
+        <item>Tocco diretto</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>Mai (mantieni schermo acceso)</item>
+        <item>1 minuto</item>
+        <item>5 minuti</item>
+        <item>10 minuti</item>
+        <item>20 minuti</item>
+        <item>1 ora</item>
+        <item>Sistema</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>No</item>
+        <item>Orario</item>
+        <item>Antiorario</item>
+        <item>Capovolto</item>
+        <item>Automatico (per touchpad)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>Nativo</item>
+        <item>Scalato</item>
+        <item>Esatto</item>
+        <item>Personalizzato</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>Bilineare</item>
+        <item>Più vicino</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>Auto</item>
+        <item>Verticale</item>
+        <item>Orizzontale</item>
+        <item>Verticale invertito</item>
+        <item>Orizzontale invertito</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>Alto</item>
+        <item>Basso</item>
+        <item>Sinistra</item>
+        <item>Destra</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>Nessuna azione</item>
+        <item>Attiva/disattiva tastiera software</item>
+        <item>Attiva/disattiva barra tasti aggiuntivi</item>
+        <item>Apri preferenze</item>
+        <item>Rilascia acquisizione puntatore e tastiera</item>
+        <item>Attiva/disattiva schermo intero</item>
+        <item>Riavvia attività</item>
+        <item>Esci</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Invia abbassa volume</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Invia alza volume</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Invia azione multimediale</item>
+    </string-array>
+</resources>

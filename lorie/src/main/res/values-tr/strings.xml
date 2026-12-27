@@ -1,0 +1,132 @@
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_X11_APP_NAME "Termux:X11">
+    ]>
+<resources>
+    <string name="lorie_app_name">&TERMUX_X11_APP_NAME;</string>
+
+    <string name="not_connected">Bağlı değil</string>
+    <string name="no_server_signal">X sunucusu takıldı</string>
+    <string name="preferences_button_text">Tercihler</string>
+    <string name="help_button_text">Yardım</string>
+    <string name="exit_button_text">Çıkış</string>
+    <string name="displays_button_text">Ekranlar</string>
+    <string name="displays_dialog_title">Ekranlar</string>
+    <string name="displays_dialog_empty">Açık başka ekran yok</string>
+    <string name="extra_keys_config_desc">Burada Termux uygulamasındaki gibi extra-keys değişkeninin değerini ayarlayabilirsiniz (<a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">bunu</a> okuyun) ve daha fazlası \nÖrn. <b>META</b> için <i>META tuşu</i>, \n<b>KEYBOARD</b> için <i>yazılım klavyesini değiştirme tuşu</i>, \n<b>PREFERENCES</b> için <i>tercihleri açma tuşu</i>, \n<b>MOUSE_HELPER</b> için <i>fare yardımcısını değiştirme tuşu</i>, \n<b>STYLUS_HELPER</b> için <i>kalem tıklama katmanını değiştirme tuşu</i>, \n<b>ZOOM_IN</b> için <i>yakınlaştırma tuşu</i>, \n<b>ZOOM_OUT</b> için <i>uzaklaştırma tuşu</i>, \n<b>ZOOM_RESET</b> için <i>yakınlaştırmayı sıfırlama tuşu</i>, \n<b>EXIT</b> için <i>uygulamadan çıkma tuşu</i>.</string>
+
+    <string name="lorie_notification_content_text">Seçenekleri göstermek için aşağı çekin</string>
+    <string name="lorie_notification_open_preferences">Tercihler</string>
+    <string name="lorie_notification_exit">Çıkış</string>
+    <string name="lorie_notification_restart_activity">Yeniden başlat</string>
+    <string name="lorie_notification_toggle_soft_keyboard">IME’yi değiştir</string>
+    <string name="lorie_notification_toggle_additional_key_bar">Ek klavyeyi değiştir</string>
+    <string name="lorie_notification_release_pointer_and_keyboard_capture">Yakalamayı serbest bırak</string>
+    <string name="lorie_notification_toggle_fullscreen">Tam ekranı değiştir</string>
+
+    <string name="lorie_pref_main">Tercihler</string>
+    <string name="lorie_pref_output">Çıktı</string>
+    <string name="lorie_pref_pointer">İşaretçi</string>
+    <string name="lorie_pref_kbd">Klavye</string>
+    <string name="lorie_pref_other">Diğer</string>
+    <string name="lorie_pref_version">Sürüm</string>
+    <string name="lorie_pref_ekbar">Ek tuş çubuğu tercihleri</string>
+    <string name="lorie_pref_userActions">Kullanıcı işlemlerine yanıt</string>
+
+    <string name="lorie_pref_displayResolutionMode">Ekran çözünürlüğü modu</string>
+    <string name="lorie_pref_displayScale">Ekran ölçeği, %</string>
+    <string name="lorie_pref_displayResolutionExact">Ekran çözünürlüğü</string>
+    <string name="lorie_pref_displayResolutionCustom">Ekran çözünürlüğü</string>
+    <string name="lorie_pref_displayFilteringMode">Ekran filtreleme modu</string>
+    <string name="lorie_pref_adjustResolution">Ayarlanan çözünürlüğü ekran yönüne uyacak şekilde ayarla</string>
+    <string name="lorie_pref_displayStretch">Ekrana sığdırmak için uzat</string>
+    <string name="lorie_pref_Reseed">Yazılım klavyesi açıkken ekranı yeniden boyutlandır</string>
+    <string name="lorie_pref_Reseed_summary">Yazılım klavyesi açıkken ekran boyutu ayarlanacaktır.</string>
+    <string name="lorie_pref_PIP">PIP modu</string>
+    <string name="lorie_pref_PIP_summary">Ana ekran veya son kullanılanlar düğmesine basıldığında uygulamayı resim içinde resim modunda göster</string>
+    <string name="lorie_pref_fullscreen">Tam ekran</string>
+    <string name="lorie_pref_fullscreen_summary">Cihaz ekranında sürükleyici modu değiştir</string>
+    <string name="lorie_pref_forceOrientation">Ekran yönü</string>
+    <string name="lorie_pref_hideCutout">Ekran çentiğini gizle (varsa)</string>
+    <string name="lorie_pref_screenIdleTimeout">Ekran boşta kalma zaman aşımı</string>
+
+    <string name="lorie_pref_touchMode">Dokunmatik ekran giriş modu</string>
+    <string name="lorie_pref_scaleTouchpad">Ekran ölçeği faktörünü dokunmatik yüzeye uygula</string>
+    <string name="lorie_pref_showStylusClickOverride">Kalem tıklama seçeneklerini göster</string>
+    <string name="lorie_pref_showStylusClickOverride_summary">Kalem dokunma geçersiz kılma, sol, orta veya sağ tıklama (yalnızca kalem)</string>
+    <string name="lorie_pref_stylusIsMouse">Kalem fare modunu etkinleştir</string>
+    <string name="lorie_pref_stylusIsMouse_summary">Kaleminizi fare gibi çalıştırın. Etkinleştirildiğinde kalem yalnızca imleci hareket ettirir ve fare tıklamaları gönderir; basınç, açı ve eğimi yok sayar.</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode">Kalem düğmesi temas değiştirici modu</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode_summary">Yalnızca düğme basılıyken kalem ekrana dokunduğunda sağ veya orta fare düğmesini göndermek için bu seçeneği etkinleştirin.</string>
+    <string name="lorie_pref_showMouseHelper">Fare tıklama yardımcısı katmanını göster</string>
+    <string name="lorie_pref_showMouseHelper_summary">Dokunmatik yüzeyle kullanılabilen ekran üstü fare düğmeleri</string>
+    <string name="lorie_pref_pointerCapture">Mümkün olduğunda harici işaretçi cihazlarını yakala</string>
+    <string name="lorie_pref_pointerCapture_summary">Tüm donanım işaretçi olaylarını engelle. Esc tuşuna basıldıktan sonra işaretçi Android’e döner.</string>
+    <string name="lorie_pref_transformCapturedPointer">Yakalanan işaretçi hareketlerini dönüştür</string>
+    <string name="lorie_pref_invertScrolling">Kaydırma yönünü ters çevir</string>
+    <string name="lorie_pref_invertScrolling_summary">Fare tekerleği ve dokunmatik yüzey kaydırma yönünü ters çevir.</string>
+    <string name="lorie_pref_capturedPointerSpeedFactor">Yakalanan işaretçi hız faktörü, %</string>
+    <string name="lorie_pref_tapToMove">Dokunmatik yüzeyler için dokunarak taşımayı etkinleştir</string>
+    <string name="lorie_pref_ignoreGamepadEvents">Oyun kumandası giriş olaylarını yoksay</string>
+    <string name="lorie_pref_ignoreGamepadEvents_summary">Oyun kumandası ve joystick olaylarının X sunucusuna iletilmesini önle</string>
+    <string name="lorie_pref_zoomFollowsCursor">Yakınlaştırılmışken imleci takip etmek için kaydır</string>
+
+    <string name="lorie_pref_showAdditionalKbd">Ek klavyeyi göster</string>
+    <string name="lorie_pref_showAdditionalKbd_summary">Ek tuşlarla klavye göster.</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected">Harici klavyeyle IME göster</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected_summary">Donanım klavyesi bağlıyken yazılım klavyesini göster.</string>
+    <string name="lorie_pref_preferScancodes">Mümkün olduğunda tarama kodlarını tercih et</string>
+    <string name="lorie_pref_preferScancodes_summary">Donanım klavyesi düzenini X sunucusunun yönetmesine izin ver (DE ayarları veya setxkbmap ile).</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround">Donanım klavyesi tarama kodu geçici çözümü</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround_summary">Bazı cihazlarda tarama kodlarını düzeltir. Birden fazla düzenle sorunlara neden olabilir.</string>
+    <string name="lorie_pref_dexMetaKeyCapture">Sistem kısayollarını engelle</string>
+    <string name="lorie_pref_dexMetaKeyCapture_summary">Yalnızca Samsung Dex. &quot;Alt+F4&quot;, &quot;Meta+D&quot;, &quot;Meta+E&quot; vb. engellemeye izin verir.</string>
+    <string name="lorie_pref_enableAccessibilityService">Sistem kısayollarını engellemek için erişilebilirlik hizmetini el ile etkinleştir.</string>
+    <string name="lorie_pref_enableAccessibilityService_summary">Erişilebilirlik ayarlarını aç.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically">Sistem kısayollarını engellemek için erişilebilirlik hizmetini otomatik etkinleştir.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically_summary">WRITE_SECURE_SETTINGS izni gerektirir.</string>
+    <string name="lorie_pref_pauseKeyInterceptingWithEsc">Esc tuşuyla tuş engellemeyi duraklat</string>
+    <string name="lorie_pref_filterOutWinkey">Engellenen Win (Meta/Mod4) tuşunu filtrele.</string>
+    <string name="lorie_pref_filterOutWinkey_summary">Engelleme sırasında Dex kısayollarını kullanmanıza izin verir. Çalışması için erişilebilirlik hizmeti gerekir.</string>
+    <string name="lorie_pref_enforceCharBasedInput">Karakter tabanlı girişi zorla</string>
+    <string name="lorie_pref_enforceCharBasedInput_summary">Önerileri, öngörülü yazmayı ve CJK dillerini bastırır</string>
+
+    <string name="lorie_pref_clipboardEnable">Pano paylaşımı</string>
+    <string name="lorie_pref_requestNotificationPermission">Bildirim izni iste</string>
+    <string name="lorie_pref_xrMode">Meta Oculus XR modu</string>
+    <string name="lorie_pref_configureResponseToUserActions">Kullanıcı işlemlerine yanıtı yapılandır</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately">İkincil ekran tercihlerini ayrı sakla</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately_summary">Yapılandırmak istediğiniz ekranda bu ekranı açın</string>
+
+    <string name="lorie_pref_adjustHeightForEK">Ek tuş çubuğunun ekranı kapatmasını önle</string>
+    <string name="lorie_pref_hideEKBarWithoutIme">Ek tuş çubuğunu yazılım klavyesiyle birlikte gizle</string>
+    <string name="lorie_pref_hideEKBarWithoutIme_summary">Yalnızca yazılım klavyesi gösterilirken göster</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour">Her tuş basışından sonra ek tuş çubuğundaki özel tuşları devre dışı bırak</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour_summary">Özel tuşları kilitlemek için uzun basmayı kullan</string>
+    <string name="lorie_pref_ekbarPosition">Konum</string>
+    <string name="lorie_pref_ekbarPositionIgnoreOrientation">Cihaz yönünden bağımsız olarak konumu koru</string>
+    <string name="lorie_pref_opacityEKBar">Ek tuş çubuğu opaklığı, %</string>
+    <string name="lorie_pref_extra_keys_config">Ek tuş yapılandırması</string>
+
+    <string name="lorie_pref_swipeUpAction">Üç parmakla yukarı kaydır</string>
+    <string name="lorie_pref_swipeDownAction">Üç parmakla aşağı kaydır</string>
+    <string name="lorie_pref_volumeUpAction">Sesi artır</string>
+    <string name="lorie_pref_volumeDownAction">Sesi azalt</string>
+    <string name="lorie_pref_backButtonAction">Geri düğmesi</string>
+    <string name="lorie_pref_notificationTapAction">Bildirime dokun</string>
+    <string name="lorie_pref_notificationButton0Action">Bildirimin ilk düğmesi</string>
+    <string name="lorie_pref_notificationButton1Action">Bildirimin ikinci düğmesi</string>
+    <string name="lorie_pref_mediaKeysAction">Medya tuşları</string>
+
+    <string name="lorie_pref_summary_requiresExactOrCustom">&quot;Ekran çözünürlüğü modu&quot;nun &quot;tam&quot; veya &quot;özel&quot; olmasını gerektirir</string>
+    <string name="lorie_pref_summary_requiresIntercepting">Sistem kısayollarını Dex modu veya erişilebilirlik hizmetiyle engellemeyi gerektirir</string>
+    <string name="lorie_pref_summary_requiresTrackpadAndNative">&quot;Dokunmatik ekran giriş modu&quot;nun &quot;dokunmatik yüzey&quot; ve &quot;Ekran çözünürlüğü modu&quot;nun &quot;yerel&quot; olmamasını gerektirir</string>
+    <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ Sistem ekran zaman aşımı (%s) daha uzun ve öncelikli</string>
+    <string name="lorie_pref_screenIdleTimeoutSystem">Sistem (%s)</string>
+    <string name="lorie_pref_summary_followsReseed">Çubuk yazılım klavyesiyle gösterildiğinde &quot;Yazılım klavyesi açıkken ekranı yeniden boyutlandır&quot; ayarını izler</string>
+
+    <string name="lorie_key_interceptor_label">Termux:X11 tuş engelleyici</string>
+    <string name="lorie_dialog_permission_denied_title">İzin reddedildi</string>
+    <string name="lorie_dialog_permission_denied_message">Android’in erişilebilirlik hizmetini otomatik başlatması için WRITE_SECURE_SETTINGS izni gerekir.\nLütfen bu komutu ADB ile çalıştırın:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>

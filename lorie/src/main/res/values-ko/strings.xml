@@ -1,0 +1,132 @@
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_X11_APP_NAME "Termux:X11">
+    ]>
+<resources>
+    <string name="lorie_app_name">&TERMUX_X11_APP_NAME;</string>
+
+    <string name="not_connected">연결되지 않음</string>
+    <string name="no_server_signal">X 서버가 멈췄습니다</string>
+    <string name="preferences_button_text">환경설정</string>
+    <string name="help_button_text">도움말</string>
+    <string name="exit_button_text">종료</string>
+    <string name="displays_button_text">디스플레이</string>
+    <string name="displays_dialog_title">디스플레이</string>
+    <string name="displays_dialog_empty">열린 다른 디스플레이가 없습니다</string>
+    <string name="extra_keys_config_desc">여기에서 Termux 앱처럼 extra-keys 변수 값을 설정할 수 있습니다 (<a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">이 문서</a> 참고) 등등 \n예: <b>META</b>는 <i>META 키</i>, \n<b>KEYBOARD</b>는 <i>소프트 키보드 전환 키</i>, \n<b>PREFERENCES</b>는 <i>환경설정 열기 키</i>, \n<b>MOUSE_HELPER</b>는 <i>마우스 헬퍼 전환 키</i>, \n<b>STYLUS_HELPER</b>는 <i>스타일러스 클릭 오버레이 전환 키</i>, \n<b>ZOOM_IN</b>는 <i>확대 키</i>, \n<b>ZOOM_OUT</b>는 <i>축소 키</i>, \n<b>ZOOM_RESET</b>는 <i>확대/축소 재설정 키</i>, \n<b>EXIT</b>는 <i>앱 종료 키</i>.</string>
+
+    <string name="lorie_notification_content_text">옵션을 표시하려면 아래로 당기세요</string>
+    <string name="lorie_notification_open_preferences">환경설정</string>
+    <string name="lorie_notification_exit">종료</string>
+    <string name="lorie_notification_restart_activity">다시 시작</string>
+    <string name="lorie_notification_toggle_soft_keyboard">IME 전환</string>
+    <string name="lorie_notification_toggle_additional_key_bar">추가 키보드 전환</string>
+    <string name="lorie_notification_release_pointer_and_keyboard_capture">캡처 해제</string>
+    <string name="lorie_notification_toggle_fullscreen">전체 화면 전환</string>
+
+    <string name="lorie_pref_main">환경설정</string>
+    <string name="lorie_pref_output">출력</string>
+    <string name="lorie_pref_pointer">포인터</string>
+    <string name="lorie_pref_kbd">키보드</string>
+    <string name="lorie_pref_other">기타</string>
+    <string name="lorie_pref_version">버전</string>
+    <string name="lorie_pref_ekbar">추가 키 바 환경설정</string>
+    <string name="lorie_pref_userActions">사용자 작업에 대한 응답</string>
+
+    <string name="lorie_pref_displayResolutionMode">디스플레이 해상도 모드</string>
+    <string name="lorie_pref_displayScale">디스플레이 배율, %</string>
+    <string name="lorie_pref_displayResolutionExact">디스플레이 해상도</string>
+    <string name="lorie_pref_displayResolutionCustom">디스플레이 해상도</string>
+    <string name="lorie_pref_displayFilteringMode">디스플레이 필터링 모드</string>
+    <string name="lorie_pref_adjustResolution">설정한 해상도를 화면 방향에 맞게 조정</string>
+    <string name="lorie_pref_displayStretch">디스플레이에 맞게 늘리기</string>
+    <string name="lorie_pref_Reseed">소프트 키보드가 열려 있을 때 화면 다시 설정</string>
+    <string name="lorie_pref_Reseed_summary">소프트 키보드가 열려 있을 때 화면 크기가 조정됩니다.</string>
+    <string name="lorie_pref_PIP">PIP 모드</string>
+    <string name="lorie_pref_PIP_summary">홈 버튼 또는 최근 앱 버튼을 누를 때 앱을 PIP 모드로 표시</string>
+    <string name="lorie_pref_fullscreen">전체 화면</string>
+    <string name="lorie_pref_fullscreen_summary">기기 디스플레이에서 몰입 모드 전환</string>
+    <string name="lorie_pref_forceOrientation">화면 방향</string>
+    <string name="lorie_pref_hideCutout">디스플레이 컷아웃 숨기기 (있는 경우)</string>
+    <string name="lorie_pref_screenIdleTimeout">화면 유휴 시간 제한</string>
+
+    <string name="lorie_pref_touchMode">터치스크린 입력 모드</string>
+    <string name="lorie_pref_scaleTouchpad">디스플레이 배율을 터치패드에 적용</string>
+    <string name="lorie_pref_showStylusClickOverride">스타일러스 클릭 옵션 표시</string>
+    <string name="lorie_pref_showStylusClickOverride_summary">스타일러스 터치 재정의, 왼쪽/가운데/오른쪽 클릭 (스타일러스만)</string>
+    <string name="lorie_pref_stylusIsMouse">스타일러스 마우스 모드 사용</string>
+    <string name="lorie_pref_stylusIsMouse_summary">스타일러스를 마우스처럼 사용합니다. 활성화하면 스타일러스는 커서를 이동하고 마우스 클릭만 보내며 압력, 각도, 기울기는 무시합니다.</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode">스타일러스 버튼 접촉 수정자 모드</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode_summary">버튼을 누른 상태에서 스타일러스가 화면을 터치할 때만 오른쪽 또는 가운데 마우스 버튼을 보내려면 이 옵션을 활성화하세요.</string>
+    <string name="lorie_pref_showMouseHelper">마우스 클릭 헬퍼 오버레이 표시</string>
+    <string name="lorie_pref_showMouseHelper_summary">터치패드와 함께 사용할 수 있는 화면상 마우스 버튼</string>
+    <string name="lorie_pref_pointerCapture">가능하면 외부 포인터 장치 캡처</string>
+    <string name="lorie_pref_pointerCapture_summary">모든 하드웨어 포인터 이벤트를 가로챕니다. Esc 키를 누르면 포인터가 Android로 돌아갑니다.</string>
+    <string name="lorie_pref_transformCapturedPointer">캡처된 포인터 움직임 변환</string>
+    <string name="lorie_pref_invertScrolling">스크롤 방향 반전</string>
+    <string name="lorie_pref_invertScrolling_summary">마우스 휠과 터치패드 스크롤 방향을 반전합니다.</string>
+    <string name="lorie_pref_capturedPointerSpeedFactor">캡처된 포인터 속도 계수, %</string>
+    <string name="lorie_pref_tapToMove">터치패드 탭하여 이동 사용</string>
+    <string name="lorie_pref_ignoreGamepadEvents">게임패드 입력 이벤트 무시</string>
+    <string name="lorie_pref_ignoreGamepadEvents_summary">게임패드 및 조이스틱 이벤트가 X 서버로 전달되지 않도록 방지</string>
+    <string name="lorie_pref_zoomFollowsCursor">확대 시 커서를 따라가도록 이동</string>
+
+    <string name="lorie_pref_showAdditionalKbd">추가 키보드 표시</string>
+    <string name="lorie_pref_showAdditionalKbd_summary">추가 키가 있는 키보드를 표시합니다.</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected">외부 키보드와 함께 IME 표시</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected_summary">하드웨어 키보드가 연결되어 있을 때 소프트 키보드 표시.</string>
+    <string name="lorie_pref_preferScancodes">가능하면 스캔코드 우선 사용</string>
+    <string name="lorie_pref_preferScancodes_summary">X 서버가 하드웨어 키보드 레이아웃을 처리하도록 허용 (DE 설정 또는 setxkbmap 사용).</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround">하드웨어 키보드 스캔코드 해결 방법</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround_summary">일부 기기에서 스캔코드를 수정합니다. 여러 레이아웃에서 문제가 발생할 수 있습니다.</string>
+    <string name="lorie_pref_dexMetaKeyCapture">시스템 단축키 가로채기</string>
+    <string name="lorie_pref_dexMetaKeyCapture_summary">Samsung Dex 전용. &quot;Alt+F4&quot;, &quot;Meta+D&quot;, &quot;Meta+E&quot; 등을 가로챌 수 있습니다.</string>
+    <string name="lorie_pref_enableAccessibilityService">시스템 단축키를 가로채도록 접근성 서비스를 수동으로 사용 설정합니다.</string>
+    <string name="lorie_pref_enableAccessibilityService_summary">접근성 설정 열기.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically">시스템 단축키를 가로채도록 접근성 서비스를 자동으로 사용 설정합니다.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically_summary">WRITE_SECURE_SETTINGS 권한이 필요합니다.</string>
+    <string name="lorie_pref_pauseKeyInterceptingWithEsc">Esc 키로 키 가로채기 일시 중지</string>
+    <string name="lorie_pref_filterOutWinkey">가로챈 Win (Meta/Mod4) 키 필터링.</string>
+    <string name="lorie_pref_filterOutWinkey_summary">가로채는 동안 Dex 단축키를 사용할 수 있습니다. 작동하려면 접근성 서비스가 필요합니다.</string>
+    <string name="lorie_pref_enforceCharBasedInput">문자 기반 입력 강제</string>
+    <string name="lorie_pref_enforceCharBasedInput_summary">제안, 예측 입력 및 CJK 언어 억제</string>
+
+    <string name="lorie_pref_clipboardEnable">클립보드 공유</string>
+    <string name="lorie_pref_requestNotificationPermission">알림 권한 요청</string>
+    <string name="lorie_pref_xrMode">Meta Oculus XR 모드</string>
+    <string name="lorie_pref_configureResponseToUserActions">사용자 작업에 대한 응답 구성</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately">보조 디스플레이 환경설정 별도 저장</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately_summary">구성하려는 디스플레이에서 이 화면을 여세요</string>
+
+    <string name="lorie_pref_adjustHeightForEK">추가 키 바가 디스플레이를 가리지 않도록 방지</string>
+    <string name="lorie_pref_hideEKBarWithoutIme">소프트 키보드와 함께 추가 키 바 숨기기</string>
+    <string name="lorie_pref_hideEKBarWithoutIme_summary">소프트 키보드가 표시될 때만 표시</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour">키를 누를 때마다 추가 키 바의 특수 키 비활성화</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour_summary">길게 눌러 특수 키 잠금</string>
+    <string name="lorie_pref_ekbarPosition">위치</string>
+    <string name="lorie_pref_ekbarPositionIgnoreOrientation">기기 방향과 관계없이 위치 유지</string>
+    <string name="lorie_pref_opacityEKBar">추가 키 바 불투명도, %</string>
+    <string name="lorie_pref_extra_keys_config">추가 키 구성</string>
+
+    <string name="lorie_pref_swipeUpAction">세 손가락 위로 스와이프</string>
+    <string name="lorie_pref_swipeDownAction">세 손가락 아래로 스와이프</string>
+    <string name="lorie_pref_volumeUpAction">볼륨 높이기</string>
+    <string name="lorie_pref_volumeDownAction">볼륨 낮추기</string>
+    <string name="lorie_pref_backButtonAction">뒤로 버튼</string>
+    <string name="lorie_pref_notificationTapAction">알림 탭</string>
+    <string name="lorie_pref_notificationButton0Action">알림 첫 번째 버튼</string>
+    <string name="lorie_pref_notificationButton1Action">알림 두 번째 버튼</string>
+    <string name="lorie_pref_mediaKeysAction">미디어 키</string>
+
+    <string name="lorie_pref_summary_requiresExactOrCustom">&quot;디스플레이 해상도 모드&quot;를 &quot;정확&quot; 또는 &quot;사용자 지정&quot;으로 설정해야 함</string>
+    <string name="lorie_pref_summary_requiresIntercepting">Dex 모드 또는 접근성 서비스로 시스템 단축키를 가로채야 함</string>
+    <string name="lorie_pref_summary_requiresTrackpadAndNative">&quot;터치스크린 입력 모드&quot;를 &quot;터치패드&quot;로, &quot;디스플레이 해상도 모드&quot;를 &quot;기본&quot;이 아니게 설정해야 함</string>
+    <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ 시스템 화면 시간 제한(%s)이 더 길어 우선 적용됩니다</string>
+    <string name="lorie_pref_screenIdleTimeoutSystem">시스템(%s)</string>
+    <string name="lorie_pref_summary_followsReseed">바가 소프트 키보드와 함께 표시될 때 &quot;소프트 키보드가 열려 있을 때 화면 다시 설정&quot;을 따름</string>
+
+    <string name="lorie_key_interceptor_label">Termux:X11 키 가로채기</string>
+    <string name="lorie_dialog_permission_denied_title">권한 거부됨</string>
+    <string name="lorie_dialog_permission_denied_message">Android에서 접근성 서비스를 자동으로 시작하려면 WRITE_SECURE_SETTINGS 권한이 필요합니다.\nADB를 사용하여 다음 명령을 실행하세요:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>

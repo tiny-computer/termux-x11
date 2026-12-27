@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>Skārienpaliktnis</item>
+        <item>Simulēts skārienekrāns</item>
+        <item>Tiešs skāriens</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>Nekad (turēt ekrānu ieslēgtu)</item>
+        <item>1 minūte</item>
+        <item>5 minūtes</item>
+        <item>10 minūtes</item>
+        <item>20 minūtes</item>
+        <item>1 stunda</item>
+        <item>Sistēma</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>Nē</item>
+        <item>Pulksteņrādītāja virzienā</item>
+        <item>Pretēji pulksteņrādītāja virzienam</item>
+        <item>Ar kājām gaisā</item>
+        <item>Automātiski (skārienpaliktnim)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>Dzimtais</item>
+        <item>Mērogots</item>
+        <item>Precīzs</item>
+        <item>Pielāgots</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>Bilineārs</item>
+        <item>Tuvākais</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>Automātiski</item>
+        <item>Portrets</item>
+        <item>Ainava</item>
+        <item>Apgriezts portrets</item>
+        <item>Apgriezta ainava</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>Augšā</item>
+        <item>Apakšā</item>
+        <item>Pa kreisi</item>
+        <item>Pa labi</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>Nav darbības</item>
+        <item>Pārslēgt programmatūras tastatūru</item>
+        <item>Pārslēgt papildu taustiņu joslu</item>
+        <item>Atvērt iestatījumus</item>
+        <item>Atbrīvot rādītāja un tastatūras uztveršanu</item>
+        <item>Pārslēgt pilnekrāna režīmu</item>
+        <item>Restartēt aktivitāti</item>
+        <item>Iziet</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Nosūtīt samazināt skaļumu</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Nosūtīt palielināt skaļumu</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Nosūtīt multivides darbību</item>
+    </string-array>
+</resources>

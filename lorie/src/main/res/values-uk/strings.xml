@@ -1,0 +1,132 @@
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_X11_APP_NAME "Termux:X11">
+    ]>
+<resources>
+    <string name="lorie_app_name">&TERMUX_X11_APP_NAME;</string>
+
+    <string name="not_connected">Не підключено</string>
+    <string name="no_server_signal">X-сервер завис</string>
+    <string name="preferences_button_text">Налаштування</string>
+    <string name="help_button_text">Довідка</string>
+    <string name="exit_button_text">Вихід</string>
+    <string name="displays_button_text">Дисплеї</string>
+    <string name="displays_dialog_title">Дисплеї</string>
+    <string name="displays_dialog_empty">Немає інших відкритих дисплеїв</string>
+    <string name="extra_keys_config_desc">Тут можна задати значення змінної extra-keys, як у застосунку Termux (прочитайте <a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">це</a>), і не тільки \nНаприклад, <b>META</b> — <i>клавіша META</i>, \n<b>KEYBOARD</b> — <i>клавіша перемикання екранної клавіатури</i>, \n<b>PREFERENCES</b> — <i>клавіша відкриття налаштувань</i>, \n<b>MOUSE_HELPER</b> — <i>клавіша перемикання помічника миші</i>, \n<b>STYLUS_HELPER</b> — <i>клавіша перемикання оверлею кліку стилуса</i>, \n<b>ZOOM_IN</b> — <i>клавіша збільшення</i>, \n<b>ZOOM_OUT</b> — <i>клавіша зменшення</i>, \n<b>ZOOM_RESET</b> — <i>клавіша скидання масштабу</i>, \n<b>EXIT</b> — <i>клавіша виходу із застосунку</i>.</string>
+
+    <string name="lorie_notification_content_text">Потягніть униз, щоб показати параметри</string>
+    <string name="lorie_notification_open_preferences">Налаштування</string>
+    <string name="lorie_notification_exit">Вихід</string>
+    <string name="lorie_notification_restart_activity">Перезапустити</string>
+    <string name="lorie_notification_toggle_soft_keyboard">Перемкнути IME</string>
+    <string name="lorie_notification_toggle_additional_key_bar">Перемкнути додаткову клавіатуру</string>
+    <string name="lorie_notification_release_pointer_and_keyboard_capture">Звільнити захоплення</string>
+    <string name="lorie_notification_toggle_fullscreen">Перемкнути повноекранний режим</string>
+
+    <string name="lorie_pref_main">Налаштування</string>
+    <string name="lorie_pref_output">Вивід</string>
+    <string name="lorie_pref_pointer">Вказівник</string>
+    <string name="lorie_pref_kbd">Клавіатура</string>
+    <string name="lorie_pref_other">Інше</string>
+    <string name="lorie_pref_version">Версія</string>
+    <string name="lorie_pref_ekbar">Налаштування панелі додаткових клавіш</string>
+    <string name="lorie_pref_userActions">Реакція на дії користувача</string>
+
+    <string name="lorie_pref_displayResolutionMode">Режим роздільності дисплея</string>
+    <string name="lorie_pref_displayScale">Масштаб дисплея, %</string>
+    <string name="lorie_pref_displayResolutionExact">Роздільність дисплея</string>
+    <string name="lorie_pref_displayResolutionCustom">Роздільність дисплея</string>
+    <string name="lorie_pref_displayFilteringMode">Режим фільтрації дисплея</string>
+    <string name="lorie_pref_adjustResolution">Підганяти задану роздільність під орієнтацію екрана</string>
+    <string name="lorie_pref_displayStretch">Розтягнути на весь дисплей</string>
+    <string name="lorie_pref_Reseed">Перестворювати екран при відкритій екранній клавіатурі</string>
+    <string name="lorie_pref_Reseed_summary">Розмір екрана буде змінюватися, поки відкрита екранна клавіатура.</string>
+    <string name="lorie_pref_PIP">Режим PIP</string>
+    <string name="lorie_pref_PIP_summary">Показувати застосунок у режимі «картинка в картинці» при натисканні кнопки «Додому» або кнопки останніх застосунків</string>
+    <string name="lorie_pref_fullscreen">Повний екран</string>
+    <string name="lorie_pref_fullscreen_summary">Перемкнути імерсивний режим на дисплеї пристрою</string>
+    <string name="lorie_pref_forceOrientation">Орієнтація екрана</string>
+    <string name="lorie_pref_hideCutout">Сховати виріз дисплея (якщо є)</string>
+    <string name="lorie_pref_screenIdleTimeout">Час очікування неактивності екрана</string>
+
+    <string name="lorie_pref_touchMode">Режим вводу сенсорного екрана</string>
+    <string name="lorie_pref_scaleTouchpad">Застосовувати масштаб дисплея до тачпада</string>
+    <string name="lorie_pref_showStylusClickOverride">Показати параметри кліку стилуса</string>
+    <string name="lorie_pref_showStylusClickOverride_summary">Перевизначення торкання стилусом, лівий, середній або правий клік (лише стилус)</string>
+    <string name="lorie_pref_stylusIsMouse">Увімкнути режим миші для стилуса</string>
+    <string name="lorie_pref_stylusIsMouse_summary">Зробити стилус схожим на мишу. Коли ввімкнено, стилус лише переміщує курсор і надсилає кліки миші, ігноруючи тиск, кут і нахил.</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode">Режим модифікатора контакту кнопки стилуса</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode_summary">Увімкніть цю опцію, щоб надсилати праву або середню кнопку миші лише тоді, коли стилус торкається екрана під час натискання кнопки.</string>
+    <string name="lorie_pref_showMouseHelper">Показати оверлей помічника кліку миші</string>
+    <string name="lorie_pref_showMouseHelper_summary">Екранні кнопки миші для використання з тачпадом</string>
+    <string name="lorie_pref_pointerCapture">Захоплювати зовнішні вказівні пристрої, коли можливо</string>
+    <string name="lorie_pref_pointerCapture_summary">Перехоплювати всі події апаратних вказівників. Після натискання клавіші Esc вказівник повертається в Android.</string>
+    <string name="lorie_pref_transformCapturedPointer">Перетворювати рухи захопленого вказівника</string>
+    <string name="lorie_pref_invertScrolling">Інвертувати напрямок прокручування</string>
+    <string name="lorie_pref_invertScrolling_summary">Інвертувати напрямок прокручування колеса миші та тачпада.</string>
+    <string name="lorie_pref_capturedPointerSpeedFactor">Коефіцієнт швидкості захопленого вказівника, %</string>
+    <string name="lorie_pref_tapToMove">Увімкнути «торкання для переміщення» для тачпадів</string>
+    <string name="lorie_pref_ignoreGamepadEvents">Ігнорувати події вводу геймпада</string>
+    <string name="lorie_pref_ignoreGamepadEvents_summary">Не допускати пересилання подій геймпада та джойстика на X-сервер</string>
+    <string name="lorie_pref_zoomFollowsCursor">Панорамувати для слідування за курсором під час збільшення</string>
+
+    <string name="lorie_pref_showAdditionalKbd">Показати додаткову клавіатуру</string>
+    <string name="lorie_pref_showAdditionalKbd_summary">Показати клавіатуру з додатковими клавішами.</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected">Показати IME із зовнішньою клавіатурою</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected_summary">Показувати екранну клавіатуру, коли підключено апаратну клавіатуру.</string>
+    <string name="lorie_pref_preferScancodes">Надавати перевагу скан-кодам, коли можливо</string>
+    <string name="lorie_pref_preferScancodes_summary">Дозволити X-серверу обробляти розкладку апаратної клавіатури (з налаштуваннями DE або setxkbmap).</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround">Обхід проблеми скан-кодів апаратної клавіатури</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround_summary">Виправляє скан-коди на деяких пристроях. Може спричиняти проблеми з кількома розкладками.</string>
+    <string name="lorie_pref_dexMetaKeyCapture">Перехоплювати системні сполучення клавіш</string>
+    <string name="lorie_pref_dexMetaKeyCapture_summary">Лише Samsung Dex. Дозволяє перехоплювати &quot;Alt+F4&quot;, &quot;Meta+D&quot;, &quot;Meta+E&quot; тощо.</string>
+    <string name="lorie_pref_enableAccessibilityService">Вручну увімкнути службу спеціальних можливостей для перехоплення системних сполучень клавіш.</string>
+    <string name="lorie_pref_enableAccessibilityService_summary">Відкрити налаштування спеціальних можливостей.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically">Автоматично увімкнути службу спеціальних можливостей для перехоплення системних сполучень клавіш.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically_summary">Потрібен дозвіл WRITE_SECURE_SETTINGS.</string>
+    <string name="lorie_pref_pauseKeyInterceptingWithEsc">Призупинити перехоплення клавіш клавішею Esc</string>
+    <string name="lorie_pref_filterOutWinkey">Відфільтрувати перехоплену клавішу Win (Meta/Mod4).</string>
+    <string name="lorie_pref_filterOutWinkey_summary">Дозволяє використовувати сполучення Dex під час перехоплення. Для роботи потрібна служба спеціальних можливостей.</string>
+    <string name="lorie_pref_enforceCharBasedInput">Примусовий посимвольний ввід</string>
+    <string name="lorie_pref_enforceCharBasedInput_summary">Придушує підказки, предиктивний ввід і мови CJK</string>
+
+    <string name="lorie_pref_clipboardEnable">Спільний доступ до буфера обміну</string>
+    <string name="lorie_pref_requestNotificationPermission">Запросити дозвіл на сповіщення</string>
+    <string name="lorie_pref_xrMode">Режим Meta Oculus XR</string>
+    <string name="lorie_pref_configureResponseToUserActions">Налаштувати реакцію на дії користувача</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately">Зберігати налаштування вторинних дисплеїв окремо</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately_summary">Відкрийте цей екран на дисплеї, який хочете налаштувати</string>
+
+    <string name="lorie_pref_adjustHeightForEK">Не допускати перекриття дисплея панеллю додаткових клавіш</string>
+    <string name="lorie_pref_hideEKBarWithoutIme">Ховати панель додаткових клавіш разом з екранною клавіатурою</string>
+    <string name="lorie_pref_hideEKBarWithoutIme_summary">Показувати її лише під час відображення екранної клавіатури</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour">Деактивувати спеціальні клавіші на панелі додаткових клавіш після кожного натискання</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour_summary">Використовуйте довге натискання для фіксації спеціальних клавіш</string>
+    <string name="lorie_pref_ekbarPosition">Положення</string>
+    <string name="lorie_pref_ekbarPositionIgnoreOrientation">Зберігати положення незалежно від орієнтації пристрою</string>
+    <string name="lorie_pref_opacityEKBar">Непрозорість панелі додаткових клавіш, %</string>
+    <string name="lorie_pref_extra_keys_config">Налаштування додаткових клавіш</string>
+
+    <string name="lorie_pref_swipeUpAction">Свайп трьома пальцями вгору</string>
+    <string name="lorie_pref_swipeDownAction">Свайп трьома пальцями вниз</string>
+    <string name="lorie_pref_volumeUpAction">Збільшити гучність</string>
+    <string name="lorie_pref_volumeDownAction">Зменшити гучність</string>
+    <string name="lorie_pref_backButtonAction">Кнопка «Назад»</string>
+    <string name="lorie_pref_notificationTapAction">Натискання на сповіщення</string>
+    <string name="lorie_pref_notificationButton0Action">Перша кнопка сповіщення</string>
+    <string name="lorie_pref_notificationButton1Action">Друга кнопка сповіщення</string>
+    <string name="lorie_pref_mediaKeysAction">Медіаклавіші</string>
+
+    <string name="lorie_pref_summary_requiresExactOrCustom">Потрібно встановити &quot;режим роздільності дисплея&quot; у &quot;точний&quot; або &quot;користувацький&quot;</string>
+    <string name="lorie_pref_summary_requiresIntercepting">Потрібне перехоплення системних сполучень клавіш у режимі Dex або через службу спеціальних можливостей</string>
+    <string name="lorie_pref_summary_requiresTrackpadAndNative">Потрібно встановити &quot;режим вводу сенсорного екрана&quot; у &quot;тачпад&quot;, а &quot;режим роздільності дисплея&quot; — не в &quot;нативний&quot;</string>
+    <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ Системний час очікування екрана (%s) довший і має пріоритет</string>
+    <string name="lorie_pref_screenIdleTimeoutSystem">Система (%s)</string>
+    <string name="lorie_pref_summary_followsReseed">Дотримується налаштування &quot;Перестворювати екран при відкритій екранній клавіатурі&quot;, коли панель відображається з екранною клавіатурою</string>
+
+    <string name="lorie_key_interceptor_label">Перехоплювач клавіш Termux:X11</string>
+    <string name="lorie_dialog_permission_denied_title">Доступ заборонено</string>
+    <string name="lorie_dialog_permission_denied_message">Android потребує дозволу WRITE_SECURE_SETTINGS для автоматичного запуску служби спеціальних можливостей.\nВиконайте цю команду через ADB:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>

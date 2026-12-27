@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>Pad sentuh</item>
+        <item>Skrin sentuh simulasi</item>
+        <item>Sentuhan langsung</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>Tidak pernah (biarkan skrin hidup)</item>
+        <item>1 minit</item>
+        <item>5 minit</item>
+        <item>10 minit</item>
+        <item>20 minit</item>
+        <item>1 jam</item>
+        <item>Sistem</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>Tidak</item>
+        <item>Ikut arah jam</item>
+        <item>Lawan arah jam</item>
+        <item>Terbalik</item>
+        <item>Automatik (untuk pad sentuh)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>Asli</item>
+        <item>Diskala</item>
+        <item>Tepat</item>
+        <item>Tersuai</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>Bilinear</item>
+        <item>Terdekat</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>Automatik</item>
+        <item>Potret</item>
+        <item>Landskap</item>
+        <item>Potret terbalik</item>
+        <item>Landskap terbalik</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>Atas</item>
+        <item>Bawah</item>
+        <item>Kiri</item>
+        <item>Kanan</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>Tiada tindakan</item>
+        <item>Togol papan kekunci lembut</item>
+        <item>Togol bar kekunci tambahan</item>
+        <item>Buka keutamaan</item>
+        <item>Lepaskan tangkapan penunjuk dan papan kekunci</item>
+        <item>Togol skrin penuh</item>
+        <item>Mulakan semula aktiviti</item>
+        <item>Keluar</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Hantar turunkan volum</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Hantar naikkan volum</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Hantar tindakan media</item>
+    </string-array>
+</resources>

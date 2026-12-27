@@ -1,0 +1,132 @@
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_X11_APP_NAME "Termux:X11">
+    ]>
+<resources>
+    <string name="lorie_app_name">&TERMUX_X11_APP_NAME;</string>
+
+    <string name="not_connected">Inte ansluten</string>
+    <string name="no_server_signal">X-servern har fastnat</string>
+    <string name="preferences_button_text">Inställningar</string>
+    <string name="help_button_text">Hjälp</string>
+    <string name="exit_button_text">Avsluta</string>
+    <string name="displays_button_text">Skärmar</string>
+    <string name="displays_dialog_title">Skärmar</string>
+    <string name="displays_dialog_empty">Inga andra skärmar är öppna</string>
+    <string name="extra_keys_config_desc">Här kan du ange värdet för variabeln extra-keys som i Termux-appen (läs <a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">detta</a>) och mer \nT.ex. <b>META</b> för <i>META-tangent</i>, \n<b>KEYBOARD</b> för <i>tangent för att växla skärmtangentbord</i>, \n<b>PREFERENCES</b> för <i>tangent för att öppna inställningar</i>, \n<b>MOUSE_HELPER</b> för <i>tangent för att växla mushjälp</i>, \n<b>STYLUS_HELPER</b> för <i>tangent för att växla stylusklikkoverlägg</i>, \n<b>ZOOM_IN</b> för <i>zoom in-tangent</i>, \n<b>ZOOM_OUT</b> för <i>zoom ut-tangent</i>, \n<b>ZOOM_RESET</b> för <i>zoom återställ-tangent</i>, \n<b>EXIT</b> för <i>avsluta app-tangent</i>.</string>
+
+    <string name="lorie_notification_content_text">Dra ned för att visa alternativ</string>
+    <string name="lorie_notification_open_preferences">Inställningar</string>
+    <string name="lorie_notification_exit">Avsluta</string>
+    <string name="lorie_notification_restart_activity">Starta om</string>
+    <string name="lorie_notification_toggle_soft_keyboard">Växla IME</string>
+    <string name="lorie_notification_toggle_additional_key_bar">Växla extra tangentbord</string>
+    <string name="lorie_notification_release_pointer_and_keyboard_capture">Släpp fångster</string>
+    <string name="lorie_notification_toggle_fullscreen">Växla helskärm</string>
+
+    <string name="lorie_pref_main">Inställningar</string>
+    <string name="lorie_pref_output">Utdata</string>
+    <string name="lorie_pref_pointer">Pekare</string>
+    <string name="lorie_pref_kbd">Tangentbord</string>
+    <string name="lorie_pref_other">Övrigt</string>
+    <string name="lorie_pref_version">Version</string>
+    <string name="lorie_pref_ekbar">Inställningar för extra tangentrad</string>
+    <string name="lorie_pref_userActions">Reaktion på användaråtgärder</string>
+
+    <string name="lorie_pref_displayResolutionMode">Skärmupplösningsläge</string>
+    <string name="lorie_pref_displayScale">Skärmskalning, %</string>
+    <string name="lorie_pref_displayResolutionExact">Skärmupplösning</string>
+    <string name="lorie_pref_displayResolutionCustom">Skärmupplösning</string>
+    <string name="lorie_pref_displayFilteringMode">Skärmfiltreringsläge</string>
+    <string name="lorie_pref_adjustResolution">Justera den inställda upplösningen efter skärmens orientering</string>
+    <string name="lorie_pref_displayStretch">Sträck ut för att fylla skärmen</string>
+    <string name="lorie_pref_Reseed">Återställ skärmen när skärmtangentbordet är öppet</string>
+    <string name="lorie_pref_Reseed_summary">Skärmstorleken justeras medan skärmtangentbordet är öppet.</string>
+    <string name="lorie_pref_PIP">PIP-läge</string>
+    <string name="lorie_pref_PIP_summary">Visa appen i bild-i-bild-läge när hemknappen eller senaste-appar-knappen trycks ned</string>
+    <string name="lorie_pref_fullscreen">Helskärm</string>
+    <string name="lorie_pref_fullscreen_summary">Växla fördjupat läge på enhetens skärm</string>
+    <string name="lorie_pref_forceOrientation">Skärmorientering</string>
+    <string name="lorie_pref_hideCutout">Dölj skärmutskärning (om någon)</string>
+    <string name="lorie_pref_screenIdleTimeout">Tidsgräns för skärminaktivitet</string>
+
+    <string name="lorie_pref_touchMode">Inmatningsläge för pekskärm</string>
+    <string name="lorie_pref_scaleTouchpad">Tillämpa skärmskalningsfaktor på styrplattan</string>
+    <string name="lorie_pref_showStylusClickOverride">Visa stylusklickalternativ</string>
+    <string name="lorie_pref_showStylusClickOverride_summary">Åsidosättning för stylusberöring, vänster-, mitt- eller högerklick (endast stylus)</string>
+    <string name="lorie_pref_stylusIsMouse">Aktivera stylusens musläge</string>
+    <string name="lorie_pref_stylusIsMouse_summary">Få stylusen att fungera som en mus. När den är aktiverad flyttar stylusen bara markören och skickar musklick, och ignorerar tryck, vinkel och lutning.</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode">Kontaktmodifierarläge för stylusknapp</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode_summary">Aktivera det här alternativet för att skicka höger eller mitten musknapp endast när stylusen rör vid skärmen medan knappen är nedtryckt.</string>
+    <string name="lorie_pref_showMouseHelper">Visa hjälpoverlägg för musklick</string>
+    <string name="lorie_pref_showMouseHelper_summary">Musknappar på skärmen som kan användas med styrplattan</string>
+    <string name="lorie_pref_pointerCapture">Fånga externa pekdon när det är möjligt</string>
+    <string name="lorie_pref_pointerCapture_summary">Avlyssna alla hårdvarupekarens händelser. Pekaren återgår till Android efter att Esc-tangenten har tryckts ned.</string>
+    <string name="lorie_pref_transformCapturedPointer">Omvandla fångade pekarrörelser</string>
+    <string name="lorie_pref_invertScrolling">Invertera rullningsriktning</string>
+    <string name="lorie_pref_invertScrolling_summary">Invertera rullningsriktningen för mushjulet och styrplattan.</string>
+    <string name="lorie_pref_capturedPointerSpeedFactor">Hastighetsfaktor för fångad pekare, %</string>
+    <string name="lorie_pref_tapToMove">Aktivera tryck-för-att-flytta för styrplattor</string>
+    <string name="lorie_pref_ignoreGamepadEvents">Ignorera inmatningshändelser från spelkontroller</string>
+    <string name="lorie_pref_ignoreGamepadEvents_summary">Förhindra att händelser från spelkontroller och styrspakar vidarebefordras till X-servern</string>
+    <string name="lorie_pref_zoomFollowsCursor">Panorera för att följa markören vid inzoomning</string>
+
+    <string name="lorie_pref_showAdditionalKbd">Visa extra tangentbord</string>
+    <string name="lorie_pref_showAdditionalKbd_summary">Visa tangentbord med extra tangenter.</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected">Visa IME med externt tangentbord</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected_summary">Visa skärmtangentbord medan ett fysiskt tangentbord är anslutet.</string>
+    <string name="lorie_pref_preferScancodes">Föredra skannkoder när det är möjligt</string>
+    <string name="lorie_pref_preferScancodes_summary">Låt X-servern hantera hårdvarutangentbordets layout (med DE-inställningar eller setxkbmap).</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround">Arbetslösning för skannkoder för hårdvarutangentbord</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround_summary">Åtgärdar skannkoder på vissa enheter. Kan orsaka problem med flera layouter.</string>
+    <string name="lorie_pref_dexMetaKeyCapture">Avlyssna systemgenvägar</string>
+    <string name="lorie_pref_dexMetaKeyCapture_summary">Endast Samsung Dex. Gör det möjligt att avlyssna &quot;Alt+F4&quot;, &quot;Meta+D&quot;, &quot;Meta+E&quot;, m.fl.</string>
+    <string name="lorie_pref_enableAccessibilityService">Aktivera tillgänglighetstjänsten manuellt för att avlyssna systemgenvägar.</string>
+    <string name="lorie_pref_enableAccessibilityService_summary">Öppna tillgänglighetsinställningar.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically">Aktivera tillgänglighetstjänsten automatiskt för att avlyssna systemgenvägar.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically_summary">Kräver behörigheten WRITE_SECURE_SETTINGS.</string>
+    <string name="lorie_pref_pauseKeyInterceptingWithEsc">Pausa tangentavlyssning med Esc-tangenten</string>
+    <string name="lorie_pref_filterOutWinkey">Filtrera bort avlyssnad Win-tangent (Meta/Mod4).</string>
+    <string name="lorie_pref_filterOutWinkey_summary">Låter dig använda Dex-genvägar medan avlyssning pågår. Kräver tillgänglighetstjänsten för att fungera.</string>
+    <string name="lorie_pref_enforceCharBasedInput">Tvinga teckenbaserad inmatning</string>
+    <string name="lorie_pref_enforceCharBasedInput_summary">Undertrycker förslag, prediktiv skrivning och CJK-språk</string>
+
+    <string name="lorie_pref_clipboardEnable">Delning av urklipp</string>
+    <string name="lorie_pref_requestNotificationPermission">Begär aviseringsbehörighet</string>
+    <string name="lorie_pref_xrMode">Meta Oculus XR-läge</string>
+    <string name="lorie_pref_configureResponseToUserActions">Konfigurera reaktion på användaråtgärder</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately">Lagra inställningar för sekundära skärmar separat</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately_summary">Öppna den här skärmen på skärmen du vill konfigurera</string>
+
+    <string name="lorie_pref_adjustHeightForEK">Förhindra att den extra tangentraden täcker skärmen</string>
+    <string name="lorie_pref_hideEKBarWithoutIme">Dölj extra tangentrad tillsammans med skärmtangentbordet</string>
+    <string name="lorie_pref_hideEKBarWithoutIme_summary">Visa den bara medan skärmtangentbordet visas</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour">Inaktivera specialtangenter på den extra tangentraden efter varje tangenttryck</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour_summary">Använd långt tryck för att låsa specialtangenter</string>
+    <string name="lorie_pref_ekbarPosition">Position</string>
+    <string name="lorie_pref_ekbarPositionIgnoreOrientation">Behåll positionen oavsett enhetens orientering</string>
+    <string name="lorie_pref_opacityEKBar">Opacitet för extra tangentrad, %</string>
+    <string name="lorie_pref_extra_keys_config">Konfiguration för extra tangenter</string>
+
+    <string name="lorie_pref_swipeUpAction">Svep uppåt med tre fingrar</string>
+    <string name="lorie_pref_swipeDownAction">Svep nedåt med tre fingrar</string>
+    <string name="lorie_pref_volumeUpAction">Höj volymen</string>
+    <string name="lorie_pref_volumeDownAction">Sänk volymen</string>
+    <string name="lorie_pref_backButtonAction">Bakåtknapp</string>
+    <string name="lorie_pref_notificationTapAction">Tryck på avisering</string>
+    <string name="lorie_pref_notificationButton0Action">Första aviseringsknappen</string>
+    <string name="lorie_pref_notificationButton1Action">Andra aviseringsknappen</string>
+    <string name="lorie_pref_mediaKeysAction">Medietangenter</string>
+
+    <string name="lorie_pref_summary_requiresExactOrCustom">Kräver att &quot;skärmupplösningsläge&quot; är &quot;exakt&quot; eller &quot;anpassat&quot;</string>
+    <string name="lorie_pref_summary_requiresIntercepting">Kräver avlyssning av systemgenvägar med Dex-läge eller med tillgänglighetstjänsten</string>
+    <string name="lorie_pref_summary_requiresTrackpadAndNative">Kräver att &quot;inmatningsläge för pekskärm&quot; är &quot;styrplatta&quot; och att &quot;skärmupplösningsläge&quot; inte är &quot;inbyggt&quot;</string>
+    <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ Systemets skärmtidsgräns (%s) är längre och har prioritet</string>
+    <string name="lorie_pref_screenIdleTimeoutSystem">System (%s)</string>
+    <string name="lorie_pref_summary_followsReseed">Följer &quot;Återställ skärmen när skärmtangentbordet är öppet&quot; när raden visas med skärmtangentbordet</string>
+
+    <string name="lorie_key_interceptor_label">Termux:X11 tangentavlyssnare</string>
+    <string name="lorie_dialog_permission_denied_title">Behörighet nekad</string>
+    <string name="lorie_dialog_permission_denied_message">Android kräver behörigheten WRITE_SECURE_SETTINGS för att starta tillgänglighetstjänsten automatiskt.\nKör det här kommandot med ADB:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>

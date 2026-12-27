@@ -1,0 +1,132 @@
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_X11_APP_NAME "Termux:X11">
+    ]>
+<resources>
+    <string name="lorie_app_name">&TERMUX_X11_APP_NAME;</string>
+
+    <string name="not_connected">پەیوەست نییە</string>
+    <string name="no_server_signal">ڕاژەی X وەستا</string>
+    <string name="preferences_button_text">ڕێکخستنەکان</string>
+    <string name="help_button_text">یارمەتی</string>
+    <string name="exit_button_text">چوونەدەرەوە</string>
+    <string name="displays_button_text">شاشەکان</string>
+    <string name="displays_dialog_title">شاشەکان</string>
+    <string name="displays_dialog_empty">هیچ شاشەیەکی دیکە کراوە نییە</string>
+    <string name="extra_keys_config_desc">لێرەدا دەتوانیت نرخی گۆڕاوی extra-keys وەک لە ئەپی Termux دابنێیت (بخوێنەوە <a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">ئەمە</a>) و زیاتریش \nبۆ نموونە <b>META</b> بۆ <i>کلیلی META</i>، \n<b>KEYBOARD</b> بۆ <i>کلیلی گۆڕینی کیبۆردی نەرم</i>، \n<b>PREFERENCES</b> بۆ <i>کلیلی کردنەوەی ڕێکخستنەکان</i>، \n<b>MOUSE_HELPER</b> بۆ <i>کلیلی گۆڕینی یاریدەدەری ماوس</i>، \n<b>STYLUS_HELPER</b> بۆ <i>کلیلی گۆڕینی ئۆڤەرلەی جێگرتنەوەی کلیکی ستایلەس</i>، \n<b>ZOOM_IN</b> بۆ <i>کلیلی گەورەکردن</i>، \n<b>ZOOM_OUT</b> بۆ <i>کلیلی بچووککردن</i>، \n<b>ZOOM_RESET</b> بۆ <i>کلیلی دووبارە ڕێکخستنی گەورەکردن</i>، \n<b>EXIT</b> بۆ <i>کلیلی چوونەدەرەوەی ئەپ</i>.</string>
+
+    <string name="lorie_notification_content_text">بە خوارەوە ڕابکێشە بۆ پیشاندانی هەڵبژاردەکان</string>
+    <string name="lorie_notification_open_preferences">ڕێکخستنەکان</string>
+    <string name="lorie_notification_exit">چوونەدەرەوە</string>
+    <string name="lorie_notification_restart_activity">دووبارە دەستپێکردنەوە</string>
+    <string name="lorie_notification_toggle_soft_keyboard">گۆڕینی کیبۆردی نەرم</string>
+    <string name="lorie_notification_toggle_additional_key_bar">گۆڕینی شرتی کلیلی زیادە</string>
+    <string name="lorie_notification_release_pointer_and_keyboard_capture">بەرەڵاکردنی گرتنەکان</string>
+    <string name="lorie_notification_toggle_fullscreen">گۆڕینی شاشەی تەواو</string>
+
+    <string name="lorie_pref_main">ڕێکخستنەکان</string>
+    <string name="lorie_pref_output">دەرچوون</string>
+    <string name="lorie_pref_pointer">نیشانەگر</string>
+    <string name="lorie_pref_kbd">کیبۆرد</string>
+    <string name="lorie_pref_other">تر</string>
+    <string name="lorie_pref_version">وەشان</string>
+    <string name="lorie_pref_ekbar">ڕێکخستنەکانی شرتی کلیلی زیادە</string>
+    <string name="lorie_pref_userActions">وەڵامدانەوە بە کردارەکانی بەکارهێنەر</string>
+
+    <string name="lorie_pref_displayResolutionMode">دۆخی وردی شاشە</string>
+    <string name="lorie_pref_displayScale">پێوەری شاشە، %</string>
+    <string name="lorie_pref_displayResolutionExact">وردی شاشە</string>
+    <string name="lorie_pref_displayResolutionCustom">وردی شاشە</string>
+    <string name="lorie_pref_displayFilteringMode">دۆخی فلتەرکردنی شاشە</string>
+    <string name="lorie_pref_adjustResolution">ڕێکخستنی وردی دیاریکراو بۆ گونجان لەگەڵ ئاراستەی شاشە</string>
+    <string name="lorie_pref_displayStretch">کشاندن بۆ گونجان لەگەڵ شاشە</string>
+    <string name="lorie_pref_Reseed">دووبارە ڕێکخستنی شاشە کاتێک کیبۆردی نەرم کراوەیە</string>
+    <string name="lorie_pref_Reseed_summary">قەبارەی شاشە ڕێکدەخرێت کاتێک کیبۆردی نەرم کراوەیە.</string>
+    <string name="lorie_pref_PIP">دۆخی وێنە-لە-ناو-وێنە</string>
+    <string name="lorie_pref_PIP_summary">پیشاندانی ئەپ لە دۆخی وێنە-لە-ناو-وێنە کاتێک دوگمەی ماڵەوە یان دوگمەی نوێترینەکان دەچەسپێت</string>
+    <string name="lorie_pref_fullscreen">شاشەی تەواو</string>
+    <string name="lorie_pref_fullscreen_summary">گۆڕینی دۆخی immersive لە شاشەی ئامێرەکەت</string>
+    <string name="lorie_pref_forceOrientation">ئاراستەی شاشە</string>
+    <string name="lorie_pref_hideCutout">شاردنەوەی بڕینی شاشە (ئەگەر هەبێت)</string>
+    <string name="lorie_pref_screenIdleTimeout">کاتی بێکاری شاشە</string>
+
+    <string name="lorie_pref_touchMode">دۆخی چوونەناوەوەی شاشەی دەستلێدان</string>
+    <string name="lorie_pref_scaleTouchpad">جێبەجێکردنی هۆکاری پێوەری شاشە لەسەر تەختەی دەستلێدان</string>
+    <string name="lorie_pref_showStylusClickOverride">پیشاندانی هەڵبژاردەکانی کلیکی ستایلەس</string>
+    <string name="lorie_pref_showStylusClickOverride_summary">جێگرتنەوەی دەستلێدانی ستایلەس، کلیکی چەپ، ناوەڕاست یان ڕاست (تەنها ستایلەس)</string>
+    <string name="lorie_pref_stylusIsMouse">چالاککردنی دۆخی ماوسی ستایلەس</string>
+    <string name="lorie_pref_stylusIsMouse_summary">ستایلەسەکەت وەک ماوس کار بکات. کاتێک چالاک دەکرێت، ستایلەس تەنها نیشانەگر دەجوڵێنێت و کلیکی ماوس دەنێرێت، پەستان، گۆشە و لارەبوون پشتگوێ دەخات.</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode">دۆخی گۆڕەری پەیوەندی دوگمەی ستایلەس</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode_summary">ئەم هەڵبژاردە چالاک بکە بۆ ناردنی کلیکی ڕاست یان ناوەڕاستی ماوس تەنها کاتێک ستایلەس دەستی لە شاشە دەنێت لە کاتێک دوگمەکە چەسپێنراوە.</string>
+    <string name="lorie_pref_showMouseHelper">پیشاندانی ئۆڤەرلەی یاریدەدەری کلیکی ماوس</string>
+    <string name="lorie_pref_showMouseHelper_summary">دوگمەکانی ماوس لەسەر شاشە کە لەگەڵ تەختەی دەستلێدان بەکاردێن</string>
+    <string name="lorie_pref_pointerCapture">گرتنی ئامێرەکانی نیشانەگری دەرەکی کاتێک دەکرێت</string>
+    <string name="lorie_pref_pointerCapture_summary">ڕێگریکردن لە هەموو ڕووداوەکانی نیشانەگری سختەوارە. دوای چەسپاندنی کلیلی Esc نیشانەگر دەگەڕێتەوە بۆ Android.</string>
+    <string name="lorie_pref_transformCapturedPointer">گۆڕینی جوڵەکانی نیشانەگری گیراو</string>
+    <string name="lorie_pref_invertScrolling">پێچەوانەکردنەوەی ئاراستەی ڕۆڵکردن</string>
+    <string name="lorie_pref_invertScrolling_summary">پێچەوانەکردنەوەی ئاراستەی ڕۆڵکردنی چەرخی ماوس و تەختەی دەستلێدان.</string>
+    <string name="lorie_pref_capturedPointerSpeedFactor">هۆکاری خێرایی نیشانەگری گیراو، %</string>
+    <string name="lorie_pref_tapToMove">چالاککردنی کلیک-بۆ-جوڵان بۆ تەختەی دەستلێدان</string>
+    <string name="lorie_pref_ignoreGamepadEvents">پشتگوێخستنی ڕووداوەکانی چوونەناوەوەی گەیمپاد</string>
+    <string name="lorie_pref_ignoreGamepadEvents_summary">ڕێگریکردن لە ناردنی ڕووداوەکانی گەیمپاد و جۆیستیک بۆ ڕاژەی X</string>
+    <string name="lorie_pref_zoomFollowsCursor">پانکردن بۆ شوێنکەوتنی نیشانەگر لە کاتی گەورەکردنەوە</string>
+
+    <string name="lorie_pref_showAdditionalKbd">پیشاندانی کیبۆردی زیادە</string>
+    <string name="lorie_pref_showAdditionalKbd_summary">پیشاندانی کیبۆرد لەگەڵ کلیلی زیادە.</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected">پیشاندانی IME لەگەڵ کیبۆردی دەرەکی</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected_summary">پیشاندانی کیبۆردی نەرم کاتێک کیبۆردی سختەوارە پەیوەستە.</string>
+    <string name="lorie_pref_preferScancodes">پێشینەکردنی سکانکۆدەکان کاتێک دەکرێت</string>
+    <string name="lorie_pref_preferScancodes_summary">ڕێگەدان بە ڕاژەی X بۆ مامەڵەکردن لەگەڵ ڕووکاری کیبۆردی سختەوارە (بە ڕێکخستنەکانی DE یان setxkbmap).</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround">چارەسەری کێشەی سکانکۆدی کیبۆردی سختەوارە</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround_summary">سکانکۆدەکان لەسەر هەندێک ئامێر چاکدەکاتەوە. لەوانەیە لەگەڵ چەند ڕووکار کێشە دروست بکات.</string>
+    <string name="lorie_pref_dexMetaKeyCapture">ڕێگریکردن لە شۆرتکەتەکانی سیستەم</string>
+    <string name="lorie_pref_dexMetaKeyCapture_summary">تەنها بۆ Samsung Dex. ڕێگە بە ڕێگریکردن لە &quot;Alt+F4&quot;، &quot;Meta+D&quot;، &quot;Meta+E&quot; و هتد دەدات.</string>
+    <string name="lorie_pref_enableAccessibilityService">چالاککردنی خزمەتگوزاری Accessibility بە دەستی بۆ ڕێگریکردن لە شۆرتکەتەکانی سیستەم.</string>
+    <string name="lorie_pref_enableAccessibilityService_summary">کردنەوەی ڕێکخستنەکانی Accessibility.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically">چالاککردنی خزمەتگوزاری Accessibility بە شێوەی خۆکار بۆ ڕێگریکردن لە شۆرتکەتەکانی سیستەم.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically_summary">مۆڵەتی WRITE_SECURE_SETTINGS پێویستە.</string>
+    <string name="lorie_pref_pauseKeyInterceptingWithEsc">وەستاندنی ڕێگریکردنی کلیل بە کلیلی Esc</string>
+    <string name="lorie_pref_filterOutWinkey">فلتەرکردنی کلیلی Win (Meta/Mod4) ی ڕێگیراو.</string>
+    <string name="lorie_pref_filterOutWinkey_summary">ڕێگەت پێدەدات شۆرتکەتەکانی Dex بەکاربهێنیت لە کاتی ڕێگریکردن. بۆ کارکردن خزمەتگوزاری Accessibility پێویستە.</string>
+    <string name="lorie_pref_enforceCharBasedInput">بەسەپاندنی چوونەناوەوەی بنەمای پیت</string>
+    <string name="lorie_pref_enforceCharBasedInput_summary">پێشنیارەکان، نووسینی پێشبینیکراو و زمانەکانی CJK کپ دەکات</string>
+
+    <string name="lorie_pref_clipboardEnable">هاوبەشکردنی کلیپبۆرد</string>
+    <string name="lorie_pref_requestNotificationPermission">داواکردنی مۆڵەتی ئاگادارکردنەوە</string>
+    <string name="lorie_pref_xrMode">دۆخی Meta Oculus XR</string>
+    <string name="lorie_pref_configureResponseToUserActions">ڕێکخستنی وەڵامدانەوە بە کردارەکانی بەکارهێنەر</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately">هەڵگرتنی ڕێکخستنەکانی شاشەی لاوەکی بە جیا</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately_summary">ئەم شاشەیە بکەرەوە لەسەر ئەو شاشەیەی کە دەتەوێت ڕێکی بخەیت</string>
+
+    <string name="lorie_pref_adjustHeightForEK">ڕێگریکردن لە شرتی کلیلی زیادە لە داپۆشینی شاشە</string>
+    <string name="lorie_pref_hideEKBarWithoutIme">شاردنەوەی شرتی کلیلی زیادە لەگەڵ کیبۆردی نەرم</string>
+    <string name="lorie_pref_hideEKBarWithoutIme_summary">تەنها کاتێک کیبۆردی نەرم پیشان دەدرێت پیشانی بدە</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour">ناکارکردنی کلیلە تایبەتەکان لەسەر شرتی کلیلی زیادە دوای هەر چەسپاندنی کلیلێک</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour_summary">بەکارهێنانی دەستلێدانی درێژ بۆ داخستنی کلیلە تایبەتەکان</string>
+    <string name="lorie_pref_ekbarPosition">شوێن</string>
+    <string name="lorie_pref_ekbarPositionIgnoreOrientation">شوێنەکە بپارێزە بەبێ گوێدانە ئاراستەی ئامێرەکە</string>
+    <string name="lorie_pref_opacityEKBar">ناسکی شرتی کلیلی زیادە، %</string>
+    <string name="lorie_pref_extra_keys_config">ڕێکخستنی کلیلی زیادە</string>
+
+    <string name="lorie_pref_swipeUpAction">ڕابکێشانی سێ پەنجە بۆ سەرەوە</string>
+    <string name="lorie_pref_swipeDownAction">ڕابکێشانی سێ پەنجە بۆ خوارەوە</string>
+    <string name="lorie_pref_volumeUpAction">بەرزکردنەوەی دەنگ</string>
+    <string name="lorie_pref_volumeDownAction">نزمکردنەوەی دەنگ</string>
+    <string name="lorie_pref_backButtonAction">دوگمەی گەڕانەوە</string>
+    <string name="lorie_pref_notificationTapAction">کلیک لەسەر ئاگادارکردنەوە</string>
+    <string name="lorie_pref_notificationButton0Action">یەکەم دوگمەی ئاگادارکردنەوە</string>
+    <string name="lorie_pref_notificationButton1Action">دووەم دوگمەی ئاگادارکردنەوە</string>
+    <string name="lorie_pref_mediaKeysAction">کلیلەکانی میدیا</string>
+
+    <string name="lorie_pref_summary_requiresExactOrCustom">پێویستە &quot;دۆخی وردی شاشە&quot; ببێت بە &quot;ورد&quot; یان &quot;تایبەت&quot;</string>
+    <string name="lorie_pref_summary_requiresIntercepting">پێویستە ڕێگریکردن لە شۆرتکەتەکانی سیستەم بە دۆخی Dex یان خزمەتگوزاری Accessibility</string>
+    <string name="lorie_pref_summary_requiresTrackpadAndNative">پێویستە &quot;دۆخی چوونەناوەوەی شاشەی دەستلێدان&quot; &quot;تەختەی دەستلێدان&quot; بێت و &quot;دۆخی وردی شاشە&quot; &quot;ڕەسەن&quot; نەبێت</string>
+    <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ کاتی شاشەی سیستەم (%s) درێژترە و پێشینەی هەیە</string>
+    <string name="lorie_pref_screenIdleTimeoutSystem">سیستەم (%s)</string>
+    <string name="lorie_pref_summary_followsReseed">شوێن دەکەوێت لە &quot;دووبارە ڕێکخستنی شاشە کاتێک کیبۆردی نەرم کراوەیە&quot; کاتێک شریتەکە لەگەڵ کیبۆردی نەرم پیشان دەدرێت</string>
+
+    <string name="lorie_key_interceptor_label">ڕێگریکەری کلیلی Termux:X11</string>
+    <string name="lorie_dialog_permission_denied_title">مۆڵەت ڕەتکرایەوە</string>
+    <string name="lorie_dialog_permission_denied_message">Android مۆڵەتی WRITE_SECURE_SETTINGS پێویستە بۆ دەستپێکردنی خۆکاری خزمەتگوزاری Accessibility.\nتکایە ئەم فەرمانە بە ADB جێبەجێ بکە:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>

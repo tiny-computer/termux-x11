@@ -1,0 +1,132 @@
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_X11_APP_NAME "Termux:X11">
+    ]>
+<resources>
+    <string name="lorie_app_name">&TERMUX_X11_APP_NAME;</string>
+
+    <string name="not_connected">இணைக்கப்படவில்லை</string>
+    <string name="no_server_signal">X சேவையகம் தேங்கியது</string>
+    <string name="preferences_button_text">விருப்பத்தேர்வுகள்</string>
+    <string name="help_button_text">உதவி</string>
+    <string name="exit_button_text">வெளியேறு</string>
+    <string name="displays_button_text">திரைகள்</string>
+    <string name="displays_dialog_title">திரைகள்</string>
+    <string name="displays_dialog_empty">வேறு திரைகள் எதுவும் திறந்திருக்கவில்லை</string>
+    <string name="extra_keys_config_desc">இங்கே Termux செயலியில் உள்ளதைப் போல extra-keys மாறியின் மதிப்பை அமைக்கலாம் (<a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">இதை</a> படிக்கவும்) மேலும் பல \nஎ.கா. <b>META</b> என்பது <i>META விசை</i>, \n<b>KEYBOARD</b> என்பது <i>மென்தட்டச்சு மாற்றும் விசை</i>, \n<b>PREFERENCES</b> என்பது <i>விருப்பங்களைத் திறக்கும் விசை</i>, \n<b>MOUSE_HELPER</b> என்பது <i>சுட்டி உதவியாளர் மாற்றும் விசை</i>, \n<b>STYLUS_HELPER</b> என்பது <i>ஸ்டைலஸ் கிளிக் மேலடுக்கு மாற்றும் விசை</i>, \n<b>ZOOM_IN</b> என்பது <i>பெரிதாக்கு விசை</i>, \n<b>ZOOM_OUT</b> என்பது <i>சிறிதாக்கு விசை</i>, \n<b>ZOOM_RESET</b> என்பது <i>பெரிதாக்கத்தை மீட்டமை விசை</i>, \n<b>EXIT</b> என்பது <i>செயலியை மூடும் விசை</i>.</string>
+
+    <string name="lorie_notification_content_text">விருப்பங்களைக் காட்ட கீழே இழுக்கவும்</string>
+    <string name="lorie_notification_open_preferences">விருப்பத்தேர்வுகள்</string>
+    <string name="lorie_notification_exit">வெளியேறு</string>
+    <string name="lorie_notification_restart_activity">மறுதொடக்கம்</string>
+    <string name="lorie_notification_toggle_soft_keyboard">IME மாற்று</string>
+    <string name="lorie_notification_toggle_additional_key_bar">கூடுதல் விசைப்பலகையை மாற்று</string>
+    <string name="lorie_notification_release_pointer_and_keyboard_capture">பிடிப்புகளை விடுவி</string>
+    <string name="lorie_notification_toggle_fullscreen">முழுத்திரையை மாற்று</string>
+
+    <string name="lorie_pref_main">விருப்பத்தேர்வுகள்</string>
+    <string name="lorie_pref_output">வெளியீடு</string>
+    <string name="lorie_pref_pointer">காட்டி</string>
+    <string name="lorie_pref_kbd">விசைப்பலகை</string>
+    <string name="lorie_pref_other">பிற</string>
+    <string name="lorie_pref_version">பதிப்பு</string>
+    <string name="lorie_pref_ekbar">கூடுதல் விசைப் பட்டி விருப்பத்தேர்வுகள்</string>
+    <string name="lorie_pref_userActions">பயனர் செயல்களுக்கான பதில்</string>
+
+    <string name="lorie_pref_displayResolutionMode">திரை தெளிவுத்திறன் பயன்முறை</string>
+    <string name="lorie_pref_displayScale">திரை அளவுகோல், %</string>
+    <string name="lorie_pref_displayResolutionExact">திரை தெளிவுத்திறன்</string>
+    <string name="lorie_pref_displayResolutionCustom">திரை தெளிவுத்திறன்</string>
+    <string name="lorie_pref_displayFilteringMode">திரை வடிகட்டுதல் பயன்முறை</string>
+    <string name="lorie_pref_adjustResolution">அமைக்கப்பட்ட தெளிவுத்திறனை திரை நோக்குநிலைக்கு ஏற்ப சரிசெய்</string>
+    <string name="lorie_pref_displayStretch">திரையை நிரப்ப விரிக்கவும்</string>
+    <string name="lorie_pref_Reseed">மென்தட்டச்சு திறந்திருக்கும்போது திரையை மீண்டும் அமை</string>
+    <string name="lorie_pref_Reseed_summary">மென்தட்டச்சு திறந்திருக்கும்போது திரை அளவு சரிசெய்யப்படும்.</string>
+    <string name="lorie_pref_PIP">PIP பயன்முறை</string>
+    <string name="lorie_pref_PIP_summary">முகப்பு பொத்தான் அல்லது சமீபத்திய செயலிகள் பொத்தானை அழுத்தும்போது செயலியை படம்-உள்ளே-படம் பயன்முறையில் காட்டு</string>
+    <string name="lorie_pref_fullscreen">முழுத்திரை</string>
+    <string name="lorie_pref_fullscreen_summary">சாதன திரையில் மூழ்கு பயன்முறையை மாற்று</string>
+    <string name="lorie_pref_forceOrientation">திரை நோக்குநிலை</string>
+    <string name="lorie_pref_hideCutout">திரை வெட்டை மறை (இருந்தால்)</string>
+    <string name="lorie_pref_screenIdleTimeout">திரை செயலற்ற நேர வரம்பு</string>
+
+    <string name="lorie_pref_touchMode">தொடுதிரை உள்ளீட்டு பயன்முறை</string>
+    <string name="lorie_pref_scaleTouchpad">திரை அளவுகோல் காரணியை டச்பேடுக்குப் பயன்படுத்து</string>
+    <string name="lorie_pref_showStylusClickOverride">ஸ்டைலஸ் கிளிக் விருப்பங்களைக் காட்டு</string>
+    <string name="lorie_pref_showStylusClickOverride_summary">ஸ்டைலஸ் தொடுதல் மேலெழுதல், இடது, நடு அல்லது வலது கிளிக் (ஸ்டைலஸ் மட்டும்)</string>
+    <string name="lorie_pref_stylusIsMouse">ஸ்டைலஸ் சுட்டி பயன்முறையை இயக்கு</string>
+    <string name="lorie_pref_stylusIsMouse_summary">உங்கள் ஸ்டைலஸை சுட்டியைப் போல செயல்படச் செய்யுங்கள். செயல்படுத்தப்பட்டால், ஸ்டைலஸ் காட்டியை மட்டுமே நகர்த்தி சுட்டி கிளிக்குகளை அனுப்பும், அழுத்தம், கோணம் மற்றும் சாய்வைப் புறக்கணிக்கும்.</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode">ஸ்டைலஸ் பொத்தான் தொடுதல் மாற்றி பயன்முறை</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode_summary">பொத்தான் அழுத்தப்பட்டிருக்கும்போது ஸ்டைலஸ் திரையைத் தொடும்போது மட்டுமே வலது அல்லது நடு சுட்டி பொத்தானை அனுப்ப இந்த விருப்பத்தை இயக்கவும்.</string>
+    <string name="lorie_pref_showMouseHelper">சுட்டி கிளிக் உதவியாளர் மேலடுக்கைக் காட்டு</string>
+    <string name="lorie_pref_showMouseHelper_summary">டச்பேடுடன் பயன்படுத்தக்கூடிய திரையில் உள்ள சுட்டி பொத்தான்கள்</string>
+    <string name="lorie_pref_pointerCapture">முடிந்தால் வெளிப்புற காட்டி சாதனங்களைப் பிடி</string>
+    <string name="lorie_pref_pointerCapture_summary">அனைத்து வன்பொருள் காட்டி நிகழ்வுகளையும் இடைமறி. Esc விசையை அழுத்திய பிறகு காட்டி Android-க்கு திரும்பும்.</string>
+    <string name="lorie_pref_transformCapturedPointer">பிடிக்கப்பட்ட காட்டி இயக்கங்களை மாற்று</string>
+    <string name="lorie_pref_invertScrolling">ஸ்க்ரோல் திசையை தலைகீழாக மாற்று</string>
+    <string name="lorie_pref_invertScrolling_summary">சுட்டி சக்கரம் மற்றும் டச்பேட் ஸ்க்ரோலிங் திசையை தலைகீழாக மாற்று.</string>
+    <string name="lorie_pref_capturedPointerSpeedFactor">பிடிக்கப்பட்ட காட்டி வேகக் காரணி, %</string>
+    <string name="lorie_pref_tapToMove">டச்பேடுகளுக்கு தட்டி-நகர்த்து இயக்கு</string>
+    <string name="lorie_pref_ignoreGamepadEvents">கேம்பேட் உள்ளீட்டு நிகழ்வுகளைப் புறக்கணி</string>
+    <string name="lorie_pref_ignoreGamepadEvents_summary">கேம்பேட் மற்றும் ஜாய்ஸ்டிக் நிகழ்வுகள் X சேவையகத்திற்கு அனுப்பப்படுவதைத் தடு</string>
+    <string name="lorie_pref_zoomFollowsCursor">பெரிதாக்கும்போது காட்டியைப் பின்பற்ற பான் செய்</string>
+
+    <string name="lorie_pref_showAdditionalKbd">கூடுதல் விசைப்பலகையைக் காட்டு</string>
+    <string name="lorie_pref_showAdditionalKbd_summary">கூடுதல் விசைகளுடன் விசைப்பலகையைக் காட்டு.</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected">வெளிப்புற விசைப்பலகையுடன் IME காட்டு</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected_summary">வன்பொருள் விசைப்பலகை இணைக்கப்பட்டிருக்கும்போது மென்தட்டச்சைக் காட்டு.</string>
+    <string name="lorie_pref_preferScancodes">முடிந்தால் ஸ்கேன் குறியீடுகளுக்கு முன்னுரிமை தரவும்</string>
+    <string name="lorie_pref_preferScancodes_summary">வன்பொருள் விசைப்பலகை அமைப்பை X சேவையகம் கையாள அனுமதி (DE அமைப்புகள் அல்லது setxkbmap உடன்).</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround">வன்பொருள் விசைப்பலகை ஸ்கேன் குறியீடு தீர்வு</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround_summary">சில சாதனங்களில் ஸ்கேன் குறியீடுகளை சரிசெய்கிறது. பல அமைப்புகளுடன் சிக்கல்களை ஏற்படுத்தலாம்.</string>
+    <string name="lorie_pref_dexMetaKeyCapture">கணினி குறுக்குவழிகளை இடைமறி</string>
+    <string name="lorie_pref_dexMetaKeyCapture_summary">Samsung Dex மட்டும். &quot;Alt+F4&quot;, &quot;Meta+D&quot;, &quot;Meta+E&quot; போன்றவற்றை இடைமறிக்க அனுமதிக்கும்.</string>
+    <string name="lorie_pref_enableAccessibilityService">கணினி குறுக்குவழிகளை கைமுறையாக இடைமறிக்க அணுகல்தன்மை சேவையை இயக்குக.</string>
+    <string name="lorie_pref_enableAccessibilityService_summary">அணுகல்தன்மை அமைப்புகளைத் திற.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically">கணினி குறுக்குவழிகளை தானாக இடைமறிக்க அணுகல்தன்மை சேவையை இயக்குக.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically_summary">WRITE_SECURE_SETTINGS அனுமதி தேவை.</string>
+    <string name="lorie_pref_pauseKeyInterceptingWithEsc">Esc விசையுடன் விசை இடைமறிப்பை இடைநிறுத்து</string>
+    <string name="lorie_pref_filterOutWinkey">இடைமறிக்கப்பட்ட Win (Meta/Mod4) விசையை வடிகட்டு.</string>
+    <string name="lorie_pref_filterOutWinkey_summary">இடைமறிக்கும்போது Dex குறுக்குவழிகளைப் பயன்படுத்த அனுமதிக்கும். வேலை செய்ய அணுகல்தன்மை சேவை தேவை.</string>
+    <string name="lorie_pref_enforceCharBasedInput">எழுத்து அடிப்படையிலான உள்ளீட்டை கட்டாயப்படுத்து</string>
+    <string name="lorie_pref_enforceCharBasedInput_summary">பரிந்துரைகள், முன்கணிப்பு தட்டச்சு மற்றும் CJK மொழிகளை அடக்குகிறது</string>
+
+    <string name="lorie_pref_clipboardEnable">கிளிப்போர்டு பகிர்வு</string>
+    <string name="lorie_pref_requestNotificationPermission">அறிவிப்பு அனுமதியைக் கோரு</string>
+    <string name="lorie_pref_xrMode">Meta Oculus XR பயன்முறை</string>
+    <string name="lorie_pref_configureResponseToUserActions">பயனர் செயல்களுக்கான பதிலை அமை</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately">இரண்டாம் நிலை திரை விருப்பங்களை தனித்தனியாக சேமி</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately_summary">நீங்கள் அமைக்க விரும்பும் திரையில் இந்தத் திரையைத் திறக்கவும்</string>
+
+    <string name="lorie_pref_adjustHeightForEK">கூடுதல் விசைப் பட்டி திரையை மறைப்பதைத் தடு</string>
+    <string name="lorie_pref_hideEKBarWithoutIme">மென்தட்டச்சுடன் கூடுதல் விசைப் பட்டியை மறை</string>
+    <string name="lorie_pref_hideEKBarWithoutIme_summary">மென்தட்டச்சு காட்டப்படும்போது மட்டும் காட்டு</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour">ஒவ்வொரு விசை அழுத்தத்திற்கும் பிறகு கூடுதல் விசைப் பட்டியில் சிறப்பு விசைகளை முடக்கு</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour_summary">சிறப்பு விசைகளை பூட்ட நீண்ட அழுத்தத்தைப் பயன்படுத்து</string>
+    <string name="lorie_pref_ekbarPosition">நிலை</string>
+    <string name="lorie_pref_ekbarPositionIgnoreOrientation">சாதன நோக்குநிலையைப் பொருட்படுத்தாமல் நிலையை வைத்திரு</string>
+    <string name="lorie_pref_opacityEKBar">கூடுதல் விசைப் பட்டி ஒளிபுகாநிலை, %</string>
+    <string name="lorie_pref_extra_keys_config">கூடுதல் விசை உள்ளமைவு</string>
+
+    <string name="lorie_pref_swipeUpAction">மூன்று விரல் மேலே ஸ்வைப்</string>
+    <string name="lorie_pref_swipeDownAction">மூன்று விரல் கீழே ஸ்வைப்</string>
+    <string name="lorie_pref_volumeUpAction">ஒலியைக் கூட்டு</string>
+    <string name="lorie_pref_volumeDownAction">ஒலியைக் குறை</string>
+    <string name="lorie_pref_backButtonAction">பின்செல் பொத்தான்</string>
+    <string name="lorie_pref_notificationTapAction">அறிவிப்பைத் தட்டு</string>
+    <string name="lorie_pref_notificationButton0Action">அறிவிப்பின் முதல் பொத்தான்</string>
+    <string name="lorie_pref_notificationButton1Action">அறிவிப்பின் இரண்டாம் பொத்தான்</string>
+    <string name="lorie_pref_mediaKeysAction">ஊடக விசைகள்</string>
+
+    <string name="lorie_pref_summary_requiresExactOrCustom">&quot;திரை தெளிவுத்திறன் பயன்முறை&quot; &quot;துல்லியம்&quot; அல்லது &quot;தனிப்பயன்&quot; ஆக இருக்க வேண்டும்</string>
+    <string name="lorie_pref_summary_requiresIntercepting">Dex பயன்முறை அல்லது அணுகல்தன்மை சேவையுடன் கணினி குறுக்குவழிகளை இடைமறிக்க வேண்டும்</string>
+    <string name="lorie_pref_summary_requiresTrackpadAndNative">&quot;தொடுதிரை உள்ளீட்டு பயன்முறை&quot; &quot;டச்பேட்&quot; ஆகவும், &quot;திரை தெளிவுத்திறன் பயன்முறை&quot; &quot;சொந்த&quot; அல்லாததாகவும் இருக்க வேண்டும்</string>
+    <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ கணினி திரை நேர வரம்பு (%s) நீளமானது மற்றும் முன்னுரிமை பெறுகிறது</string>
+    <string name="lorie_pref_screenIdleTimeoutSystem">கணினி (%s)</string>
+    <string name="lorie_pref_summary_followsReseed">பட்டி மென்தட்டச்சுடன் காட்டப்படும்போது &quot;மென்தட்டச்சு திறந்திருக்கும்போது திரையை மீண்டும் அமை&quot; என்பதைப் பின்பற்றுகிறது</string>
+
+    <string name="lorie_key_interceptor_label">Termux:X11 விசை இடைமறிப்பான்</string>
+    <string name="lorie_dialog_permission_denied_title">அனுமதி மறுக்கப்பட்டது</string>
+    <string name="lorie_dialog_permission_denied_message">அணுகல்தன்மை சேவையை தானாகத் தொடங்க Android க்கு WRITE_SECURE_SETTINGS அனுமதி தேவை.\nADB ஐப் பயன்படுத்தி இந்தக் கட்டளையை இயக்கவும்:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>

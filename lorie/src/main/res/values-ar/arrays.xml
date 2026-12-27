@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>لوحة اللمس</item>
+        <item>شاشة لمس محاكاة</item>
+        <item>لمس مباشر</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>أبدًا (إبقاء الشاشة مضاءة)</item>
+        <item>دقيقة واحدة</item>
+        <item>5 دقائق</item>
+        <item>10 دقائق</item>
+        <item>20 دقيقة</item>
+        <item>ساعة واحدة</item>
+        <item>النظام</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>لا</item>
+        <item>باتجاه عقارب الساعة</item>
+        <item>عكس اتجاه عقارب الساعة</item>
+        <item>مقلوب</item>
+        <item>تلقائي (للوحة اللمس)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>أصلي</item>
+        <item>مقياس</item>
+        <item>دقيق</item>
+        <item>مخصص</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>خطي</item>
+        <item>أقرب</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>تلقائي</item>
+        <item>عمودي</item>
+        <item>أفقي</item>
+        <item>عمودي معكوس</item>
+        <item>أفقي معكوس</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>أعلى</item>
+        <item>أسفل</item>
+        <item>يسار</item>
+        <item>يمين</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>لا إجراء</item>
+        <item>تبديل لوحة المفاتيح البرمجية</item>
+        <item>تبديل شريط المفاتيح الإضافية</item>
+        <item>فتح التفضيلات</item>
+        <item>تحرير التقاط المؤشر ولوحة المفاتيح</item>
+        <item>تبديل ملء الشاشة</item>
+        <item>إعادة تشغيل النشاط</item>
+        <item>خروج</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>إرسال خفض الصوت</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>إرسال رفع الصوت</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>إرسال إجراء الوسائط</item>
+    </string-array>
+</resources>

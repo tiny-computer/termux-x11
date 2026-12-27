@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>டச்பேட்</item>
+        <item>உருவகப்படுத்தப்பட்ட தொடுதிரை</item>
+        <item>நேரடி தொடுதல்</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>ஒருபோதும் (திரையை இயக்கத்தில் வைக்கவும்)</item>
+        <item>1 நிமிடம்</item>
+        <item>5 நிமிடங்கள்</item>
+        <item>10 நிமிடங்கள்</item>
+        <item>20 நிமிடங்கள்</item>
+        <item>1 மணிநேரம்</item>
+        <item>கணினி</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>இல்லை</item>
+        <item>கடிகார திசையில்</item>
+        <item>எதிர் கடிகார திசையில்</item>
+        <item>தலைகீழ்</item>
+        <item>தானாக (டச்பேடுக்கு)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>சொந்த</item>
+        <item>அளவிடப்பட்ட</item>
+        <item>துல்லியம்</item>
+        <item>தனிப்பயன்</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>இருநேரியல்</item>
+        <item>அருகிலுள்ளது</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>தானாக</item>
+        <item>செங்குத்து</item>
+        <item>கிடைமட்டம்</item>
+        <item>தலைகீழ் செங்குத்து</item>
+        <item>தலைகீழ் கிடைமட்டம்</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>மேல்</item>
+        <item>கீழ்</item>
+        <item>இடது</item>
+        <item>வலது</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>எந்த செயலும் இல்லை</item>
+        <item>மென்தட்டச்சை மாற்று</item>
+        <item>கூடுதல் விசைப் பட்டியை மாற்று</item>
+        <item>விருப்பங்களைத் திற</item>
+        <item>காட்டி மற்றும் விசைப்பலகை பிடிப்பை விடுவி</item>
+        <item>முழுத்திரையை மாற்று</item>
+        <item>செயல்பாட்டை மீண்டும் தொடங்கு</item>
+        <item>வெளியேறு</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>ஒலிக் குறைப்பை அனுப்பு</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>ஒலிக் கூட்டலை அனுப்பு</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>ஊடக செயலை அனுப்பு</item>
+    </string-array>
+</resources>

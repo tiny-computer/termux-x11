@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>터치패드</item>
+        <item>시뮬레이션된 터치스크린</item>
+        <item>직접 터치</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>안 함 (화면 켜짐 유지)</item>
+        <item>1분</item>
+        <item>5분</item>
+        <item>10분</item>
+        <item>20분</item>
+        <item>1시간</item>
+        <item>시스템</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>아니요</item>
+        <item>시계 방향</item>
+        <item>시계 반대 방향</item>
+        <item>상하 반전</item>
+        <item>자동 (터치패드용)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>기본</item>
+        <item>크기 조정</item>
+        <item>정확</item>
+        <item>사용자 지정</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>쌍선형</item>
+        <item>최근접</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>자동</item>
+        <item>세로</item>
+        <item>가로</item>
+        <item>세로 반전</item>
+        <item>가로 반전</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>위</item>
+        <item>아래</item>
+        <item>왼쪽</item>
+        <item>오른쪽</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>작업 없음</item>
+        <item>소프트 키보드 전환</item>
+        <item>추가 키 바 전환</item>
+        <item>환경설정 열기</item>
+        <item>포인터 및 키보드 캡처 해제</item>
+        <item>전체 화면 전환</item>
+        <item>액티비티 다시 시작</item>
+        <item>종료</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>볼륨 낮추기 보내기</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>볼륨 높이기 보내기</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>미디어 작업 보내기</item>
+    </string-array>
+</resources>

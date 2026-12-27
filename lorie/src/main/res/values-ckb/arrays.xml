@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>تەختەی دەستلێدان</item>
+        <item>شاشەی دەستلێدانی هاوشێوە</item>
+        <item>دەستلێدانی ڕاستەوخۆ</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>هەرگیز (شاشەکە ڕووناک بهێڵە)</item>
+        <item>١ خولەک</item>
+        <item>٥ خولەک</item>
+        <item>١٠ خولەک</item>
+        <item>٢٠ خولەک</item>
+        <item>١ کاتژمێر</item>
+        <item>سیستەم</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>نەخێر</item>
+        <item>بە ئاراستەی کاتژمێر</item>
+        <item>پێچەوانەی ئاراستەی کاتژمێر</item>
+        <item>سەرەوژێر</item>
+        <item>خۆکار (بۆ تەختەی دەستلێدان)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>ڕەسەن</item>
+        <item>پێواو</item>
+        <item>ورد</item>
+        <item>تایبەت</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>بیلینیەر</item>
+        <item>نزیکترین</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>خۆکار</item>
+        <item>ستوونی</item>
+        <item>ئاسۆیی</item>
+        <item>ستوونی پێچەوانە</item>
+        <item>ئاسۆیی پێچەوانە</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>سەرەوە</item>
+        <item>خوارەوە</item>
+        <item>چەپ</item>
+        <item>ڕاست</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>هیچ کردارێک</item>
+        <item>گۆڕینی کیبۆردی نەرم</item>
+        <item>گۆڕینی شرتی کلیلی زیادە</item>
+        <item>کردنەوەی ڕێکخستنەکان</item>
+        <item>بەرەڵاکردنی گرتنی نیشانەگر و کیبۆرد</item>
+        <item>گۆڕینی شاشەی تەواو</item>
+        <item>دووبارە دەستپێکردنەوەی چالاکی</item>
+        <item>چوونەدەرەوە</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>ناردنی نزمکردنەوەی دەنگ</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>ناردنی بەرزکردنەوەی دەنگ</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>ناردنی کرداری میدیا</item>
+    </string-array>
+</resources>

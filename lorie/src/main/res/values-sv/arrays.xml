@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>Styrplatta</item>
+        <item>Simulerad pekskärm</item>
+        <item>Direkt beröring</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>Aldrig (håll skärmen på)</item>
+        <item>1 minut</item>
+        <item>5 minuter</item>
+        <item>10 minuter</item>
+        <item>20 minuter</item>
+        <item>1 timme</item>
+        <item>System</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>Nej</item>
+        <item>Medurs</item>
+        <item>Moturs</item>
+        <item>Upp och ned</item>
+        <item>Automatiskt (för styrplatta)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>Inbyggd</item>
+        <item>Skalad</item>
+        <item>Exakt</item>
+        <item>Anpassad</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>Bilinjär</item>
+        <item>Närmaste</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>Automatisk</item>
+        <item>Stående</item>
+        <item>Liggande</item>
+        <item>Omvänd stående</item>
+        <item>Omvänd liggande</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>Överst</item>
+        <item>Nederst</item>
+        <item>Vänster</item>
+        <item>Höger</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>Ingen åtgärd</item>
+        <item>Växla skärmtangentbord</item>
+        <item>Växla extra tangentrad</item>
+        <item>Öppna inställningar</item>
+        <item>Släpp pekar- och tangentbordsfångst</item>
+        <item>Växla helskärm</item>
+        <item>Starta om aktiviteten</item>
+        <item>Avsluta</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Skicka sänk volym</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Skicka höj volym</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Skicka mediaåtgärd</item>
+    </string-array>
+</resources>

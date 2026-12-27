@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>টাচপ্যাড</item>
+        <item>সিমুলেটেড টাচস্ক্রিন</item>
+        <item>সরাসরি স্পর্শ</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>কখনই নয় (স্ক্রিন চালু রাখুন)</item>
+        <item>১ মিনিট</item>
+        <item>৫ মিনিট</item>
+        <item>১০ মিনিট</item>
+        <item>২০ মিনিট</item>
+        <item>১ ঘণ্টা</item>
+        <item>সিস্টেম</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>না</item>
+        <item>ঘড়ির কাঁটার দিকে</item>
+        <item>ঘড়ির কাঁটার বিপরীত দিকে</item>
+        <item>উল্টো</item>
+        <item>স্বয়ংক্রিয় (টাচপ্যাডের জন্য)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>নেটিভ</item>
+        <item>স্কেলড</item>
+        <item>সঠিক</item>
+        <item>কাস্টম</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>বিলিনিয়ার</item>
+        <item>নিকটতম</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>স্বয়ংক্রিয়</item>
+        <item>পোর্ট্রেট</item>
+        <item>ল্যান্ডস্কেপ</item>
+        <item>উল্টো পোর্ট্রেট</item>
+        <item>উল্টো ল্যান্ডস্কেপ</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>উপরে</item>
+        <item>নিচে</item>
+        <item>বামে</item>
+        <item>ডানে</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>কোনো কাজ নয়</item>
+        <item>সফট কিবোর্ড টগল</item>
+        <item>অতিরিক্ত কী বার টগল</item>
+        <item>পছন্দসমূহ খুলুন</item>
+        <item>পয়েন্টার ও কিবোর্ড ক্যাপচার ছাড়ুন</item>
+        <item>ফুলস্ক্রিন টগল</item>
+        <item>অ্যাক্টিভিটি পুনরায় চালু করুন</item>
+        <item>প্রস্থান</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>ভলিউম কমান পাঠান</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>ভলিউম বাড়ান পাঠান</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>মিডিয়া কাজ পাঠান</item>
+    </string-array>
+</resources>

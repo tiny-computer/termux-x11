@@ -1,0 +1,132 @@
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_X11_APP_NAME "Termux:X11">
+    ]>
+<resources>
+    <string name="lorie_app_name">&TERMUX_X11_APP_NAME;</string>
+
+    <string name="not_connected">Hakuna muunganisho</string>
+    <string name="no_server_signal">Seva ya X imekwama</string>
+    <string name="preferences_button_text">Mapendeleo</string>
+    <string name="help_button_text">Msaada</string>
+    <string name="exit_button_text">Toka</string>
+    <string name="displays_button_text">Skrini</string>
+    <string name="displays_dialog_title">Skrini</string>
+    <string name="displays_dialog_empty">Hakuna skrini nyingine iliyo wazi</string>
+    <string name="extra_keys_config_desc">Hapa unaweza kuweka thamani ya kigezo cha extra-keys kama katika programu ya Termux (soma <a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">hii</a>) na zaidi \nK.m. <b>META</b> kwa <i>kitufe cha META</i>, \n<b>KEYBOARD</b> kwa <i>kitufe cha kubadilisha kibodi laini</i>, \n<b>PREFERENCES</b> kwa <i>kitufe cha kufungua mapendeleo</i>, \n<b>MOUSE_HELPER</b> kwa <i>kitufe cha kubadilisha msaidizi wa panya</i>, \n<b>STYLUS_HELPER</b> kwa <i>kitufe cha kubadilisha tabaka la kubofya kalamu</i>, \n<b>ZOOM_IN</b> kwa <i>kitufe cha kukuza</i>, \n<b>ZOOM_OUT</b> kwa <i>kitufe cha kupunguza</i>, \n<b>ZOOM_RESET</b> kwa <i>kitufe cha kurejesha ukubwa</i>, \n<b>EXIT</b> kwa <i>kitufe cha kutoka kwenye programu</i>.</string>
+
+    <string name="lorie_notification_content_text">Vuta chini ili kuonyesha chaguo</string>
+    <string name="lorie_notification_open_preferences">Mapendeleo</string>
+    <string name="lorie_notification_exit">Toka</string>
+    <string name="lorie_notification_restart_activity">Anzisha upya</string>
+    <string name="lorie_notification_toggle_soft_keyboard">Badilisha IME</string>
+    <string name="lorie_notification_toggle_additional_key_bar">Badilisha kibodi ya ziada</string>
+    <string name="lorie_notification_release_pointer_and_keyboard_capture">Achilia kunasa</string>
+    <string name="lorie_notification_toggle_fullscreen">Badilisha skrini nzima</string>
+
+    <string name="lorie_pref_main">Mapendeleo</string>
+    <string name="lorie_pref_output">Pato</string>
+    <string name="lorie_pref_pointer">Kielekezi</string>
+    <string name="lorie_pref_kbd">Kibodi</string>
+    <string name="lorie_pref_other">Nyingine</string>
+    <string name="lorie_pref_version">Toleo</string>
+    <string name="lorie_pref_ekbar">Mapendeleo ya upau wa vitufe vya ziada</string>
+    <string name="lorie_pref_userActions">Mwitikio kwa vitendo vya mtumiaji</string>
+
+    <string name="lorie_pref_displayResolutionMode">Hali ya azimio la skrini</string>
+    <string name="lorie_pref_displayScale">Kiwango cha skrini, %</string>
+    <string name="lorie_pref_displayResolutionExact">Azimio la skrini</string>
+    <string name="lorie_pref_displayResolutionCustom">Azimio la skrini</string>
+    <string name="lorie_pref_displayFilteringMode">Hali ya uchujaji wa skrini</string>
+    <string name="lorie_pref_adjustResolution">Rekebisha azimio lililowekwa ili kutoshea mwelekeo wa skrini</string>
+    <string name="lorie_pref_displayStretch">Nyosha ili kujaza skrini</string>
+    <string name="lorie_pref_Reseed">Weka upya skrini wakati kibodi laini iko wazi</string>
+    <string name="lorie_pref_Reseed_summary">Ukubwa wa skrini utarekebishwa wakati kibodi laini iko wazi.</string>
+    <string name="lorie_pref_PIP">Hali ya PIP</string>
+    <string name="lorie_pref_PIP_summary">Onyesha programu katika hali ya picha-katika-picha wakati kitufe cha nyumbani au kitufe cha hivi karibuni kinapobonyezwa</string>
+    <string name="lorie_pref_fullscreen">Skrini nzima</string>
+    <string name="lorie_pref_fullscreen_summary">Badilisha hali ya kuzama kwenye skrini ya kifaa</string>
+    <string name="lorie_pref_forceOrientation">Mwelekeo wa skrini</string>
+    <string name="lorie_pref_hideCutout">Ficha mkato wa skrini (ikiwa upo)</string>
+    <string name="lorie_pref_screenIdleTimeout">Muda wa kutokuwa na shughuli wa skrini</string>
+
+    <string name="lorie_pref_touchMode">Hali ya uingizaji ya skrini inayogusa</string>
+    <string name="lorie_pref_scaleTouchpad">Tumia kipengele cha kiwango cha skrini kwa padi ya kugusa</string>
+    <string name="lorie_pref_showStylusClickOverride">Onyesha chaguo za kubofya kalamu</string>
+    <string name="lorie_pref_showStylusClickOverride_summary">Kubadilisha mguso wa kalamu, kubofya kushoto, katikati au kulia (kalamu pekee)</string>
+    <string name="lorie_pref_stylusIsMouse">Washa hali ya panya ya kalamu</string>
+    <string name="lorie_pref_stylusIsMouse_summary">Fanya kalamu yako ifanye kazi kama panya. Ikiwashwa, kalamu itasogeza kielekezi pekee na kutuma mibofyo ya panya, ikipuuza shinikizo, pembe na mtelezo.</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode">Hali ya kirekebishaji cha mguso wa kitufe cha kalamu</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode_summary">Washa chaguo hili ili kutuma kitufe cha kulia au cha kati cha panya tu wakati kalamu inagusa skrini wakati kitufe kimebonyezwa.</string>
+    <string name="lorie_pref_showMouseHelper">Onyesha tabaka la msaidizi wa kubofya panya</string>
+    <string name="lorie_pref_showMouseHelper_summary">Vitufe vya panya kwenye skrini vinavyoweza kutumika na padi ya kugusa</string>
+    <string name="lorie_pref_pointerCapture">Nasa vifaa vya kielekezi vya nje inapowezekana</string>
+    <string name="lorie_pref_pointerCapture_summary">Zuia matukio yote ya kielekezi cha maunzi. Kielekezi kinarudi Android baada ya kubonyeza kitufe cha Esc.</string>
+    <string name="lorie_pref_transformCapturedPointer">Badilisha mienendo ya kielekezi iliyonaswa</string>
+    <string name="lorie_pref_invertScrolling">Geuza mwelekeo wa kusogeza</string>
+    <string name="lorie_pref_invertScrolling_summary">Geuza mwelekeo wa kusogeza kwa gurudumu la panya na padi ya kugusa.</string>
+    <string name="lorie_pref_capturedPointerSpeedFactor">Kipengele cha kasi cha kielekezi kilichonaswa, %</string>
+    <string name="lorie_pref_tapToMove">Washa kugusa-ili-kusogeza kwa padi za kugusa</string>
+    <string name="lorie_pref_ignoreGamepadEvents">Puuza matukio ya uingizaji ya kidhibiti cha michezo</string>
+    <string name="lorie_pref_ignoreGamepadEvents_summary">Zuia matukio ya kidhibiti cha michezo na kijiti kusambazwa kwa seva ya X</string>
+    <string name="lorie_pref_zoomFollowsCursor">Sogeza ili kufuata kielekezi wakati imekuzwa</string>
+
+    <string name="lorie_pref_showAdditionalKbd">Onyesha kibodi ya ziada</string>
+    <string name="lorie_pref_showAdditionalKbd_summary">Onyesha kibodi yenye vitufe vya ziada.</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected">Onyesha IME na kibodi ya nje</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected_summary">Onyesha kibodi laini wakati kibodi ya maunzi imeunganishwa.</string>
+    <string name="lorie_pref_preferScancodes">Pendelea misimbo ya kuchanganua inapowezekana</string>
+    <string name="lorie_pref_preferScancodes_summary">Acha seva ya X ishughulikie mpangilio wa kibodi ya maunzi (na mipangilio ya DE au setxkbmap).</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround">Suluhisho la misimbo ya kuchanganua ya kibodi ya maunzi</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround_summary">Hurekebisha misimbo ya kuchanganua kwenye vifaa vingine. Inaweza kusababisha matatizo na mipangilio mingi.</string>
+    <string name="lorie_pref_dexMetaKeyCapture">Zuia njia za mkato za mfumo</string>
+    <string name="lorie_pref_dexMetaKeyCapture_summary">Samsung Dex pekee. Huruhusu kuzuia &quot;Alt+F4&quot;, &quot;Meta+D&quot;, &quot;Meta+E&quot;, n.k.</string>
+    <string name="lorie_pref_enableAccessibilityService">Washa huduma ya Ufikivu kwa mkono ili kuzuia njia za mkato za mfumo.</string>
+    <string name="lorie_pref_enableAccessibilityService_summary">Fungua mipangilio ya Ufikivu.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically">Washa huduma ya Ufikivu kiotomatiki ili kuzuia njia za mkato za mfumo.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically_summary">Inahitaji ruhusa ya WRITE_SECURE_SETTINGS.</string>
+    <string name="lorie_pref_pauseKeyInterceptingWithEsc">Simamisha kwa muda kuzuia vitufe kwa kitufe cha Esc</string>
+    <string name="lorie_pref_filterOutWinkey">Chuja kitufe cha Win (Meta/Mod4) kilichozuiwa.</string>
+    <string name="lorie_pref_filterOutWinkey_summary">Hukuruhusu kutumia njia za mkato za Dex wakati wa kuzuia. Inahitaji huduma ya Ufikivu kufanya kazi.</string>
+    <string name="lorie_pref_enforceCharBasedInput">Laza uingizaji wa msingi wa herufi</string>
+    <string name="lorie_pref_enforceCharBasedInput_summary">Huzuia mapendekezo, uandishi wa ubashiri na lugha za CJK</string>
+
+    <string name="lorie_pref_clipboardEnable">Kushiriki ubao wa kunakili</string>
+    <string name="lorie_pref_requestNotificationPermission">Omba ruhusa ya arifa</string>
+    <string name="lorie_pref_xrMode">Hali ya Meta Oculus XR</string>
+    <string name="lorie_pref_configureResponseToUserActions">Sanidi mwitikio kwa vitendo vya mtumiaji</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately">Hifadhi mapendeleo ya skrini za pili kando</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately_summary">Fungua skrini hii kwenye skrini unayotaka kusanidi</string>
+
+    <string name="lorie_pref_adjustHeightForEK">Zuia upau wa vitufe vya ziada kufunika skrini</string>
+    <string name="lorie_pref_hideEKBarWithoutIme">Ficha upau wa vitufe vya ziada pamoja na kibodi laini</string>
+    <string name="lorie_pref_hideEKBarWithoutIme_summary">Ionyshe tu wakati kibodi laini inaonyeshwa</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour">Zima vitufe maalum kwenye upau wa vitufe vya ziada baada ya kila kubonyeza kitufe</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour_summary">Tumia kubonyeza kwa muda mrefu ili kufunga vitufe maalum</string>
+    <string name="lorie_pref_ekbarPosition">Nafasi</string>
+    <string name="lorie_pref_ekbarPositionIgnoreOrientation">Dumisha nafasi bila kujali mwelekeo wa kifaa</string>
+    <string name="lorie_pref_opacityEKBar">Uwazi wa upau wa vitufe vya ziada, %</string>
+    <string name="lorie_pref_extra_keys_config">Usanidi wa vitufe vya ziada</string>
+
+    <string name="lorie_pref_swipeUpAction">Telezesha kwa vidole vitatu juu</string>
+    <string name="lorie_pref_swipeDownAction">Telezesha kwa vidole vitatu chini</string>
+    <string name="lorie_pref_volumeUpAction">Ongeza sauti</string>
+    <string name="lorie_pref_volumeDownAction">Punguza sauti</string>
+    <string name="lorie_pref_backButtonAction">Kitufe cha nyuma</string>
+    <string name="lorie_pref_notificationTapAction">Gusa arifa</string>
+    <string name="lorie_pref_notificationButton0Action">Kitufe cha kwanza cha arifa</string>
+    <string name="lorie_pref_notificationButton1Action">Kitufe cha pili cha arifa</string>
+    <string name="lorie_pref_mediaKeysAction">Vitufe vya midia</string>
+
+    <string name="lorie_pref_summary_requiresExactOrCustom">Inahitaji &quot;hali ya azimio la skrini&quot; kuwa &quot;kamili&quot; au &quot;maalum&quot;</string>
+    <string name="lorie_pref_summary_requiresIntercepting">Inahitaji kuzuia njia za mkato za mfumo kwa hali ya Dex au huduma ya Ufikivu</string>
+    <string name="lorie_pref_summary_requiresTrackpadAndNative">Inahitaji &quot;hali ya uingizaji ya skrini inayogusa&quot; kuwa &quot;padi ya kugusa&quot; na &quot;hali ya azimio la skrini&quot; isiwe &quot;asili&quot;</string>
+    <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ Muda wa skrini wa mfumo (%s) ni mrefu zaidi na unapewa kipaumbele</string>
+    <string name="lorie_pref_screenIdleTimeoutSystem">Mfumo (%s)</string>
+    <string name="lorie_pref_summary_followsReseed">Hufuata &quot;Weka upya skrini wakati kibodi laini iko wazi&quot; wakati upau unaonyeshwa na kibodi laini</string>
+
+    <string name="lorie_key_interceptor_label">Kizuizi cha vitufe cha Termux:X11</string>
+    <string name="lorie_dialog_permission_denied_title">Ruhusa imekataliwa</string>
+    <string name="lorie_dialog_permission_denied_message">Android inahitaji ruhusa ya WRITE_SECURE_SETTINGS kuanzisha huduma ya Ufikivu kiotomatiki.\nTafadhali endesha amri hii kwa ADB:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>

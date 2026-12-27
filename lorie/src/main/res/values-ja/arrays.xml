@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>タッチパッド</item>
+        <item>シミュレートされたタッチスクリーン</item>
+        <item>直接タッチ</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>しない（画面を常に点灯）</item>
+        <item>1 分</item>
+        <item>5 分</item>
+        <item>10 分</item>
+        <item>20 分</item>
+        <item>1 時間</item>
+        <item>システム</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>なし</item>
+        <item>時計回り</item>
+        <item>反時計回り</item>
+        <item>上下反転</item>
+        <item>自動（タッチパッド用）</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>ネイティブ</item>
+        <item>スケール</item>
+        <item>正確</item>
+        <item>カスタム</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>バイリニア</item>
+        <item>ニアレスト</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>自動</item>
+        <item>縦向き</item>
+        <item>横向き</item>
+        <item>逆向き縦</item>
+        <item>逆向き横</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>上</item>
+        <item>下</item>
+        <item>左</item>
+        <item>右</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>操作なし</item>
+        <item>ソフトウェアキーボードを切り替え</item>
+        <item>追加キーバーを切り替え</item>
+        <item>設定を開く</item>
+        <item>ポインターとキーボードのキャプチャを解放</item>
+        <item>全画面を切り替え</item>
+        <item>アクティビティを再起動</item>
+        <item>終了</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>音量下げを送信</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>音量上げを送信</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>メディア操作を送信</item>
+    </string-array>
+</resources>

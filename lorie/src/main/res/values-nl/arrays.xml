@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>Touchpad</item>
+        <item>Gesimuleerd touchscreen</item>
+        <item>Directe aanraking</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>Nooit (scherm aan houden)</item>
+        <item>1 minuut</item>
+        <item>5 minuten</item>
+        <item>10 minuten</item>
+        <item>20 minuten</item>
+        <item>1 uur</item>
+        <item>Systeem</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>Nee</item>
+        <item>Met de klok mee</item>
+        <item>Tegen de klok in</item>
+        <item>Ondersteboven</item>
+        <item>Automatisch (voor touchpad)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>Native</item>
+        <item>Geschaald</item>
+        <item>Exact</item>
+        <item>Aangepast</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>Bilineair</item>
+        <item>Dichtstbijzijnd</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>Automatisch</item>
+        <item>Staand</item>
+        <item>Liggend</item>
+        <item>Omgekeerd staand</item>
+        <item>Omgekeerd liggend</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>Boven</item>
+        <item>Onder</item>
+        <item>Links</item>
+        <item>Rechts</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>Geen actie</item>
+        <item>Schermtoetsenbord wisselen</item>
+        <item>Extra toetsenbalk wisselen</item>
+        <item>Voorkeuren openen</item>
+        <item>Aanwijzer- en toetsenbordvastlegging vrijgeven</item>
+        <item>Volledig scherm wisselen</item>
+        <item>Activiteit opnieuw starten</item>
+        <item>Afsluiten</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Volume omlaag verzenden</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Volume omhoog verzenden</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Media-actie verzenden</item>
+    </string-array>
+</resources>

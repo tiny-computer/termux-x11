@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>Touchpad</item>
+        <item>Màn hình cảm ứng mô phỏng</item>
+        <item>Chạm trực tiếp</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>Không bao giờ (giữ màn hình bật)</item>
+        <item>1 phút</item>
+        <item>5 phút</item>
+        <item>10 phút</item>
+        <item>20 phút</item>
+        <item>1 giờ</item>
+        <item>Hệ thống</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>Không</item>
+        <item>Theo chiều kim đồng hồ</item>
+        <item>Ngược chiều kim đồng hồ</item>
+        <item>Lộn ngược</item>
+        <item>Tự động (cho touchpad)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>Gốc</item>
+        <item>Tỷ lệ</item>
+        <item>Chính xác</item>
+        <item>Tùy chỉnh</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>Bilinear</item>
+        <item>Gần nhất</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>Tự động</item>
+        <item>Dọc</item>
+        <item>Ngang</item>
+        <item>Dọc đảo ngược</item>
+        <item>Ngang đảo ngược</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>Trên</item>
+        <item>Dưới</item>
+        <item>Trái</item>
+        <item>Phải</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>Không hành động</item>
+        <item>Chuyển bàn phím ảo</item>
+        <item>Chuyển thanh phím bổ sung</item>
+        <item>Mở tùy chọn</item>
+        <item>Giải phóng chặn con trỏ và bàn phím</item>
+        <item>Chuyển toàn màn hình</item>
+        <item>Khởi động lại hoạt động</item>
+        <item>Thoát</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Gửi giảm âm lượng</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Gửi tăng âm lượng</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Gửi hành động đa phương tiện</item>
+    </string-array>
+</resources>

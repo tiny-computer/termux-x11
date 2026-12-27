@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>تاچ‌پد</item>
+        <item>صفحه لمسی شبیه‌سازی‌شده</item>
+        <item>لمس مستقیم</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>هرگز (روشن نگه داشتن صفحه)</item>
+        <item>۱ دقیقه</item>
+        <item>۵ دقیقه</item>
+        <item>۱۰ دقیقه</item>
+        <item>۲۰ دقیقه</item>
+        <item>۱ ساعت</item>
+        <item>سیستم</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>نه</item>
+        <item>ساعت‌گرد</item>
+        <item>پادساعت‌گرد</item>
+        <item>وارونه</item>
+        <item>خودکار (برای تاچ‌پد)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>بومی</item>
+        <item>مقیاس‌شده</item>
+        <item>دقیق</item>
+        <item>سفارشی</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>بیلینئر</item>
+        <item>نزدیک‌ترین</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>خودکار</item>
+        <item>عمودی</item>
+        <item>افقی</item>
+        <item>عمودی معکوس</item>
+        <item>افقی معکوس</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>بالا</item>
+        <item>پایین</item>
+        <item>چپ</item>
+        <item>راست</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>بدون اقدام</item>
+        <item>تغییر صفحه‌کلید نرم</item>
+        <item>تغییر نوار کلیدهای اضافی</item>
+        <item>باز کردن تنظیمات</item>
+        <item>آزادسازی ضبط اشاره‌گر و صفحه‌کلید</item>
+        <item>تغییر تمام‌صفحه</item>
+        <item>راه‌اندازی مجدد فعالیت</item>
+        <item>خروج</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>ارسال کاهش صدا</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>ارسال افزایش صدا</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>ارسال اقدام رسانه</item>
+    </string-array>
+</resources>

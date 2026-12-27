@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>टचपैड</item>
+        <item>सिम्युलेटेड टचस्क्रीन</item>
+        <item>डायरेक्ट टच</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>कभी नहीं (स्क्रीन चालू रखें)</item>
+        <item>1 मिनट</item>
+        <item>5 मिनट</item>
+        <item>10 मिनट</item>
+        <item>20 मिनट</item>
+        <item>1 घंटा</item>
+        <item>सिस्टम</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>नहीं</item>
+        <item>घड़ी की दिशा में</item>
+        <item>घड़ी की विपरीत दिशा में</item>
+        <item>उल्टा</item>
+        <item>स्वचालित (टचपैड के लिए)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>नेटिव</item>
+        <item>स्केल्ड</item>
+        <item>सटीक</item>
+        <item>कस्टम</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>बिलिनियर</item>
+        <item>निकटतम</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>स्वचालित</item>
+        <item>पोर्ट्रेट</item>
+        <item>लैंडस्केप</item>
+        <item>उल्टा पोर्ट्रेट</item>
+        <item>उल्टा लैंडस्केप</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>ऊपर</item>
+        <item>नीचे</item>
+        <item>बाएँ</item>
+        <item>दाएँ</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>कोई क्रिया नहीं</item>
+        <item>सॉफ़्ट कीबोर्ड टॉगल करें</item>
+        <item>अतिरिक्त कुंजी पट्टी टॉगल करें</item>
+        <item>प्राथमिकताएँ खोलें</item>
+        <item>पॉइंटर और कीबोर्ड कैप्चर छोड़ें</item>
+        <item>फ़ुलस्क्रीन टॉगल करें</item>
+        <item>गतिविधि पुनः आरंभ करें</item>
+        <item>बाहर निकलें</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>वॉल्यूम कम भेजें</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>वॉल्यूम बढ़ाएँ भेजें</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>मीडिया क्रिया भेजें</item>
+    </string-array>
+</resources>

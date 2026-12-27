@@ -1,0 +1,132 @@
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_X11_APP_NAME "Termux:X11">
+    ]>
+<resources>
+    <string name="lorie_app_name">&TERMUX_X11_APP_NAME;</string>
+
+    <string name="not_connected">Chưa kết nối</string>
+    <string name="no_server_signal">Máy chủ X bị treo</string>
+    <string name="preferences_button_text">Tùy chọn</string>
+    <string name="help_button_text">Trợ giúp</string>
+    <string name="exit_button_text">Thoát</string>
+    <string name="displays_button_text">Màn hình</string>
+    <string name="displays_dialog_title">Màn hình</string>
+    <string name="displays_dialog_empty">Không có màn hình nào khác đang mở</string>
+    <string name="extra_keys_config_desc">Tại đây bạn có thể đặt giá trị của biến extra-keys như trong ứng dụng Termux (đọc <a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">nội dung này</a>) và nhiều hơn nữa \nVí dụ: <b>META</b> cho <i>phím META</i>, \n<b>KEYBOARD</b> cho <i>phím chuyển đổi bàn phím ảo</i>, \n<b>PREFERENCES</b> cho <i>phím mở tùy chọn</i>, \n<b>MOUSE_HELPER</b> cho <i>phím chuyển đổi trợ giúp chuột</i>, \n<b>STYLUS_HELPER</b> cho <i>phím chuyển đổi lớp phủ nhấp bút cảm ứng</i>, \n<b>ZOOM_IN</b> cho <i>phím phóng to</i>, \n<b>ZOOM_OUT</b> cho <i>phím thu nhỏ</i>, \n<b>ZOOM_RESET</b> cho <i>phím đặt lại thu phóng</i>, \n<b>EXIT</b> cho <i>phím thoát ứng dụng</i>.</string>
+
+    <string name="lorie_notification_content_text">Kéo xuống để hiển thị các tùy chọn</string>
+    <string name="lorie_notification_open_preferences">Tùy chọn</string>
+    <string name="lorie_notification_exit">Thoát</string>
+    <string name="lorie_notification_restart_activity">Khởi động lại</string>
+    <string name="lorie_notification_toggle_soft_keyboard">Chuyển IME</string>
+    <string name="lorie_notification_toggle_additional_key_bar">Chuyển bàn phím bổ sung</string>
+    <string name="lorie_notification_release_pointer_and_keyboard_capture">Giải phóng vùng chặn</string>
+    <string name="lorie_notification_toggle_fullscreen">Chuyển toàn màn hình</string>
+
+    <string name="lorie_pref_main">Tùy chọn</string>
+    <string name="lorie_pref_output">Đầu ra</string>
+    <string name="lorie_pref_pointer">Con trỏ</string>
+    <string name="lorie_pref_kbd">Bàn phím</string>
+    <string name="lorie_pref_other">Khác</string>
+    <string name="lorie_pref_version">Phiên bản</string>
+    <string name="lorie_pref_ekbar">Tùy chọn thanh phím bổ sung</string>
+    <string name="lorie_pref_userActions">Phản hồi hành động người dùng</string>
+
+    <string name="lorie_pref_displayResolutionMode">Chế độ độ phân giải màn hình</string>
+    <string name="lorie_pref_displayScale">Tỷ lệ màn hình, %</string>
+    <string name="lorie_pref_displayResolutionExact">Độ phân giải màn hình</string>
+    <string name="lorie_pref_displayResolutionCustom">Độ phân giải màn hình</string>
+    <string name="lorie_pref_displayFilteringMode">Chế độ lọc màn hình</string>
+    <string name="lorie_pref_adjustResolution">Điều chỉnh độ phân giải đã đặt cho khớp hướng màn hình</string>
+    <string name="lorie_pref_displayStretch">Kéo giãn để vừa màn hình</string>
+    <string name="lorie_pref_Reseed">Đặt lại kích thước màn hình khi bàn phím ảo mở</string>
+    <string name="lorie_pref_Reseed_summary">Kích thước màn hình sẽ được điều chỉnh khi bàn phím ảo mở.</string>
+    <string name="lorie_pref_PIP">Chế độ PIP</string>
+    <string name="lorie_pref_PIP_summary">Hiển thị ứng dụng ở chế độ hình trong hình khi nhấn nút trang chủ hoặc nút ứng dụng gần đây</string>
+    <string name="lorie_pref_fullscreen">Toàn màn hình</string>
+    <string name="lorie_pref_fullscreen_summary">Chuyển chế độ đắm chìm trên màn hình thiết bị</string>
+    <string name="lorie_pref_forceOrientation">Hướng màn hình</string>
+    <string name="lorie_pref_hideCutout">Ẩn phần khuyết màn hình (nếu có)</string>
+    <string name="lorie_pref_screenIdleTimeout">Thời gian chờ khi màn hình không hoạt động</string>
+
+    <string name="lorie_pref_touchMode">Chế độ nhập liệu màn hình cảm ứng</string>
+    <string name="lorie_pref_scaleTouchpad">Áp dụng hệ số tỷ lệ màn hình cho touchpad</string>
+    <string name="lorie_pref_showStylusClickOverride">Hiển thị tùy chọn nhấp bút cảm ứng</string>
+    <string name="lorie_pref_showStylusClickOverride_summary">Ghi đè cảm ứng bút cảm ứng, nhấp trái, giữa hoặc phải (chỉ bút cảm ứng)</string>
+    <string name="lorie_pref_stylusIsMouse">Bật chế độ chuột cho bút cảm ứng</string>
+    <string name="lorie_pref_stylusIsMouse_summary">Làm cho bút cảm ứng hoạt động như chuột. Khi được bật, bút cảm ứng chỉ di chuyển con trỏ và gửi nhấp chuột, bỏ qua áp lực, góc và độ nghiêng.</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode">Chế độ sửa đổi tiếp xúc nút bút cảm ứng</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode_summary">Bật tùy chọn này để chỉ gửi nút chuột phải hoặc giữa khi bút cảm ứng chạm màn hình trong lúc nhấn nút.</string>
+    <string name="lorie_pref_showMouseHelper">Hiển thị lớp phủ trợ giúp nhấp chuột</string>
+    <string name="lorie_pref_showMouseHelper_summary">Nút chuột trên màn hình có thể dùng với touchpad</string>
+    <string name="lorie_pref_pointerCapture">Chặn thiết bị con trỏ ngoài khi có thể</string>
+    <string name="lorie_pref_pointerCapture_summary">Chặn tất cả sự kiện con trỏ phần cứng. Con trỏ trở về Android sau khi nhấn phím Esc.</string>
+    <string name="lorie_pref_transformCapturedPointer">Biến đổi chuyển động con trỏ đã chặn</string>
+    <string name="lorie_pref_invertScrolling">Đảo ngược hướng cuộn</string>
+    <string name="lorie_pref_invertScrolling_summary">Đảo ngược hướng cuộn của bánh xe chuột và touchpad.</string>
+    <string name="lorie_pref_capturedPointerSpeedFactor">Hệ số tốc độ con trỏ đã chặn, %</string>
+    <string name="lorie_pref_tapToMove">Bật nhấp-để-di chuyển cho touchpad</string>
+    <string name="lorie_pref_ignoreGamepadEvents">Bỏ qua sự kiện nhập liệu tay cầm</string>
+    <string name="lorie_pref_ignoreGamepadEvents_summary">Ngăn sự kiện tay cầm và cần điều khiển được chuyển tiếp đến máy chủ X</string>
+    <string name="lorie_pref_zoomFollowsCursor">Di chuyển để theo dõi con trỏ khi phóng to</string>
+
+    <string name="lorie_pref_showAdditionalKbd">Hiển thị bàn phím bổ sung</string>
+    <string name="lorie_pref_showAdditionalKbd_summary">Hiển thị bàn phím có các phím bổ sung.</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected">Hiển thị IME khi có bàn phím ngoài</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected_summary">Hiển thị bàn phím ảo khi bàn phím phần cứng được kết nối.</string>
+    <string name="lorie_pref_preferScancodes">Ưu tiên mã quét khi có thể</string>
+    <string name="lorie_pref_preferScancodes_summary">Để máy chủ X xử lý bố cục bàn phím phần cứng (bằng cài đặt DE hoặc setxkbmap).</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround">Cách khắc phục mã quét bàn phím phần cứng</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround_summary">Sửa mã quét trên một số thiết bị. Có thể gây vấn đề với nhiều bố cục.</string>
+    <string name="lorie_pref_dexMetaKeyCapture">Chặn phím tắt hệ thống</string>
+    <string name="lorie_pref_dexMetaKeyCapture_summary">Chỉ Samsung Dex. Cho phép chặn &quot;Alt+F4&quot;, &quot;Meta+D&quot;, &quot;Meta+E&quot;, v.v.</string>
+    <string name="lorie_pref_enableAccessibilityService">Bật thủ công dịch vụ Trợ năng để chặn phím tắt hệ thống.</string>
+    <string name="lorie_pref_enableAccessibilityService_summary">Mở cài đặt Trợ năng.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically">Tự động bật dịch vụ Trợ năng để chặn phím tắt hệ thống.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically_summary">Yêu cầu quyền WRITE_SECURE_SETTINGS.</string>
+    <string name="lorie_pref_pauseKeyInterceptingWithEsc">Tạm dừng chặn phím bằng phím Esc</string>
+    <string name="lorie_pref_filterOutWinkey">Lọc ra phím Win (Meta/Mod4) đã bị chặn.</string>
+    <string name="lorie_pref_filterOutWinkey_summary">Cho phép bạn sử dụng phím tắt Dex trong khi chặn. Yêu cầu dịch vụ Trợ năng để hoạt động.</string>
+    <string name="lorie_pref_enforceCharBasedInput">Buộc nhập liệu theo ký tự</string>
+    <string name="lorie_pref_enforceCharBasedInput_summary">Chặn gợi ý, gõ dự đoán và ngôn ngữ CJK</string>
+
+    <string name="lorie_pref_clipboardEnable">Chia sẻ bộ nhớ tạm</string>
+    <string name="lorie_pref_requestNotificationPermission">Yêu cầu quyền thông báo</string>
+    <string name="lorie_pref_xrMode">Chế độ Meta Oculus XR</string>
+    <string name="lorie_pref_configureResponseToUserActions">Cấu hình phản hồi hành động người dùng</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately">Lưu tùy chọn cho màn hình phụ riêng</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately_summary">Mở màn hình này trên màn hình bạn muốn cấu hình</string>
+
+    <string name="lorie_pref_adjustHeightForEK">Ngăn thanh phím bổ sung che màn hình</string>
+    <string name="lorie_pref_hideEKBarWithoutIme">Ẩn thanh phím bổ sung cùng bàn phím ảo</string>
+    <string name="lorie_pref_hideEKBarWithoutIme_summary">Chỉ hiển thị khi bàn phím ảo đang hiển thị</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour">Vô hiệu hóa các phím đặc biệt trên thanh phím bổ sung sau mỗi lần nhấn phím</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour_summary">Dùng nhấn giữ để khóa phím đặc biệt</string>
+    <string name="lorie_pref_ekbarPosition">Vị trí</string>
+    <string name="lorie_pref_ekbarPositionIgnoreOrientation">Giữ nguyên vị trí bất kể hướng thiết bị</string>
+    <string name="lorie_pref_opacityEKBar">Độ mờ của thanh phím bổ sung, %</string>
+    <string name="lorie_pref_extra_keys_config">Cấu hình phím bổ sung</string>
+
+    <string name="lorie_pref_swipeUpAction">Vuốt ba ngón lên</string>
+    <string name="lorie_pref_swipeDownAction">Vuốt ba ngón xuống</string>
+    <string name="lorie_pref_volumeUpAction">Tăng âm lượng</string>
+    <string name="lorie_pref_volumeDownAction">Giảm âm lượng</string>
+    <string name="lorie_pref_backButtonAction">Nút Quay lại</string>
+    <string name="lorie_pref_notificationTapAction">Nhấn thông báo</string>
+    <string name="lorie_pref_notificationButton0Action">Nút đầu tiên của thông báo</string>
+    <string name="lorie_pref_notificationButton1Action">Nút thứ hai của thông báo</string>
+    <string name="lorie_pref_mediaKeysAction">Phím đa phương tiện</string>
+
+    <string name="lorie_pref_summary_requiresExactOrCustom">Yêu cầu &quot;chế độ độ phân giải màn hình&quot; là &quot;chính xác&quot; hoặc &quot;tùy chỉnh&quot;</string>
+    <string name="lorie_pref_summary_requiresIntercepting">Yêu cầu chặn phím tắt hệ thống bằng chế độ Dex hoặc dịch vụ Trợ năng</string>
+    <string name="lorie_pref_summary_requiresTrackpadAndNative">Yêu cầu &quot;chế độ nhập liệu màn hình cảm ứng&quot; là &quot;touchpad&quot; và &quot;chế độ độ phân giải màn hình&quot; không phải &quot;gốc&quot;</string>
+    <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ Thời gian chờ màn hình hệ thống (%s) dài hơn và được ưu tiên</string>
+    <string name="lorie_pref_screenIdleTimeoutSystem">Hệ thống (%s)</string>
+    <string name="lorie_pref_summary_followsReseed">Tuân theo &quot;Đặt lại kích thước màn hình khi bàn phím ảo mở&quot; khi thanh được hiển thị cùng bàn phím ảo</string>
+
+    <string name="lorie_key_interceptor_label">Trình chặn phím Termux:X11</string>
+    <string name="lorie_dialog_permission_denied_title">Quyền bị từ chối</string>
+    <string name="lorie_dialog_permission_denied_message">Android cần quyền WRITE_SECURE_SETTINGS để tự động khởi động dịch vụ Trợ năng.\nVui lòng chạy lệnh này bằng ADB:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>

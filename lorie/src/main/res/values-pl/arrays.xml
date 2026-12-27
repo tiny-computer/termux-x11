@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>Touchpad</item>
+        <item>Symulowany ekran dotykowy</item>
+        <item>Bezpośredni dotyk</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>Nigdy (utrzymuj ekran włączony)</item>
+        <item>1 minuta</item>
+        <item>5 minut</item>
+        <item>10 minut</item>
+        <item>20 minut</item>
+        <item>1 godzina</item>
+        <item>System</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>Nie</item>
+        <item>Zgodnie z ruchem wskazówek zegara</item>
+        <item>Przeciwnie do ruchu wskazówek zegara</item>
+        <item>Do góry nogami</item>
+        <item>Automatycznie (dla touchpada)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>Natywny</item>
+        <item>Skalowany</item>
+        <item>Dokładny</item>
+        <item>Niestandardowy</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>Bilinear</item>
+        <item>Najbliższy</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>Automatycznie</item>
+        <item>Pionowo</item>
+        <item>Poziomo</item>
+        <item>Odwrócony pionowo</item>
+        <item>Odwrócony poziomo</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>Góra</item>
+        <item>Dół</item>
+        <item>Lewo</item>
+        <item>Prawo</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>Brak akcji</item>
+        <item>Przełącz klawiaturę ekranową</item>
+        <item>Przełącz pasek dodatkowych klawiszy</item>
+        <item>Otwórz preferencje</item>
+        <item>Zwolnij przechwytywanie wskaźnika i klawiatury</item>
+        <item>Przełącz pełny ekran</item>
+        <item>Uruchom ponownie aktywność</item>
+        <item>Zakończ</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Wyślij zmniejszenie głośności</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Wyślij zwiększenie głośności</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Wyślij akcję multimedialną</item>
+    </string-array>
+</resources>

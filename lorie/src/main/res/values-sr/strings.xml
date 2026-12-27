@@ -1,0 +1,132 @@
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_X11_APP_NAME "Termux:X11">
+    ]>
+<resources>
+    <string name="lorie_app_name">&TERMUX_X11_APP_NAME;</string>
+
+    <string name="not_connected">Није повезано</string>
+    <string name="no_server_signal">X сервер се заглавио</string>
+    <string name="preferences_button_text">Подешавања</string>
+    <string name="help_button_text">Помоћ</string>
+    <string name="exit_button_text">Изађи</string>
+    <string name="displays_button_text">Прикази</string>
+    <string name="displays_dialog_title">Прикази</string>
+    <string name="displays_dialog_empty">Нема других отворених приказа</string>
+    <string name="extra_keys_config_desc">Овде можете подесити вредност променљиве extra-keys као у Termux апликацији (прочитајте <a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">ово</a>) и још више \nНпр. <b>META</b> означава <i>тастер META</i>, \n<b>KEYBOARD</b> означава <i>тастер за пребацивање екранске тастатуре</i>, \n<b>PREFERENCES</b> означава <i>тастер за отварање подешавања</i>, \n<b>MOUSE_HELPER</b> означава <i>тастер за пребацивање помагала миша</i>, \n<b>STYLUS_HELPER</b> означава <i>тастер за пребацивање оверлеја клика оловке</i>, \n<b>ZOOM_IN</b> означава <i>тастер за увећање</i>, \n<b>ZOOM_OUT</b> означава <i>тастер за умањење</i>, \n<b>ZOOM_RESET</b> означава <i>тастер за ресетовање зумирања</i>, \n<b>EXIT</b> означава <i>тастер за излаз из апликације</i>.</string>
+
+    <string name="lorie_notification_content_text">Повуците надоле да бисте приказали опције</string>
+    <string name="lorie_notification_open_preferences">Подешавања</string>
+    <string name="lorie_notification_exit">Изађи</string>
+    <string name="lorie_notification_restart_activity">Поново покрени</string>
+    <string name="lorie_notification_toggle_soft_keyboard">Пребаци IME</string>
+    <string name="lorie_notification_toggle_additional_key_bar">Пребаци додатну тастатуру</string>
+    <string name="lorie_notification_release_pointer_and_keyboard_capture">Ослободи хватања</string>
+    <string name="lorie_notification_toggle_fullscreen">Пребаци преко целог екрана</string>
+
+    <string name="lorie_pref_main">Подешавања</string>
+    <string name="lorie_pref_output">Излаз</string>
+    <string name="lorie_pref_pointer">Показивач</string>
+    <string name="lorie_pref_kbd">Тастатура</string>
+    <string name="lorie_pref_other">Остало</string>
+    <string name="lorie_pref_version">Верзија</string>
+    <string name="lorie_pref_ekbar">Подешавања траке додатних тастера</string>
+    <string name="lorie_pref_userActions">Реакција на радње корисника</string>
+
+    <string name="lorie_pref_displayResolutionMode">Режим резолуције приказа</string>
+    <string name="lorie_pref_displayScale">Размера приказа, %</string>
+    <string name="lorie_pref_displayResolutionExact">Резолуција приказа</string>
+    <string name="lorie_pref_displayResolutionCustom">Резолуција приказа</string>
+    <string name="lorie_pref_displayFilteringMode">Режим филтрирања приказа</string>
+    <string name="lorie_pref_adjustResolution">Прилагоди подешену резолуцију оријентацији екрана</string>
+    <string name="lorie_pref_displayStretch">Развуци да попуниш приказ</string>
+    <string name="lorie_pref_Reseed">Поново подеси екран док је екранска тастатура отворена</string>
+    <string name="lorie_pref_Reseed_summary">Величина екрана ће се прилагодити док је екранска тастатура отворена.</string>
+    <string name="lorie_pref_PIP">PIP режим</string>
+    <string name="lorie_pref_PIP_summary">Прикажи апликацију у режиму слике у слици када се притисне тастер Почетна или тастер недавних апликација</string>
+    <string name="lorie_pref_fullscreen">Преко целог екрана</string>
+    <string name="lorie_pref_fullscreen_summary">Пребаци имиверзивни режим на приказу уређаја</string>
+    <string name="lorie_pref_forceOrientation">Оријентација екрана</string>
+    <string name="lorie_pref_hideCutout">Сакриј исечак приказа (ако постоји)</string>
+    <string name="lorie_pref_screenIdleTimeout">Временско ограничење неактивности екрана</string>
+
+    <string name="lorie_pref_touchMode">Режим уноса екрана осетљивог на додир</string>
+    <string name="lorie_pref_scaleTouchpad">Примени фактор размере приказа на тачпад</string>
+    <string name="lorie_pref_showStylusClickOverride">Прикажи опције клика оловком</string>
+    <string name="lorie_pref_showStylusClickOverride_summary">Замена додира оловком, леви, средњи или десни клик (само оловка)</string>
+    <string name="lorie_pref_stylusIsMouse">Омогући режим миша за оловку</string>
+    <string name="lorie_pref_stylusIsMouse_summary">Учини да оловка ради као миш. Када се активира, оловка ће само померати курсор и слати кликове миша, игноришући притисак, угао и нагиб.</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode">Режим модификатора контакта тастера оловке</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode_summary">Омогућите ову опцију да бисте слали десни или средњи тастер миша само када оловка додирне екран док је тастер притиснут.</string>
+    <string name="lorie_pref_showMouseHelper">Прикажи оверлеј помагала за клик мишем</string>
+    <string name="lorie_pref_showMouseHelper_summary">Тастери миша на екрану који се могу користити са тачпадом</string>
+    <string name="lorie_pref_pointerCapture">Хватај спољне уређаје показивача када је могуће</string>
+    <string name="lorie_pref_pointerCapture_summary">Пресрећи све догађаје хардверског показивача. Показивач се враћа на Android након притиска тастера Esc.</string>
+    <string name="lorie_pref_transformCapturedPointer">Трансформиши заробљена кретања показивача</string>
+    <string name="lorie_pref_invertScrolling">Обрни смер померања</string>
+    <string name="lorie_pref_invertScrolling_summary">Обрни смер померања точкића миша и тачпада.</string>
+    <string name="lorie_pref_capturedPointerSpeedFactor">Фактор брзине заробљеног показивача, %</string>
+    <string name="lorie_pref_tapToMove">Омогући додир-за-померање за тачпаде</string>
+    <string name="lorie_pref_ignoreGamepadEvents">Игнориши догађаје уноса гејмпада</string>
+    <string name="lorie_pref_ignoreGamepadEvents_summary">Спречи прослеђивање догађаја гејмпада и џојстика на X сервер</string>
+    <string name="lorie_pref_zoomFollowsCursor">Помери приказ да прати курсор током увећања</string>
+
+    <string name="lorie_pref_showAdditionalKbd">Прикажи додатну тастатуру</string>
+    <string name="lorie_pref_showAdditionalKbd_summary">Прикажи тастатуру са додатним тастерима.</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected">Прикажи IME са спољном тастатуром</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected_summary">Прикажи екранску тастатуру док је хардверска тастатура повезана.</string>
+    <string name="lorie_pref_preferScancodes">Преферирај скен кодове када је могуће</string>
+    <string name="lorie_pref_preferScancodes_summary">Дозволи X серверу да управља распоредом хардверске тастатуре (са DE подешавањима или setxkbmap).</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround">Решење за скен кодове хардверске тастатуре</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround_summary">Поправља скен кодове на неким уређајима. Може изазвати проблеме са више распореда.</string>
+    <string name="lorie_pref_dexMetaKeyCapture">Пресрећи системске пречице</string>
+    <string name="lorie_pref_dexMetaKeyCapture_summary">Само Samsung Dex. Омогућава пресретање &quot;Alt+F4&quot;, &quot;Meta+D&quot;, &quot;Meta+E&quot;, итд.</string>
+    <string name="lorie_pref_enableAccessibilityService">Ручно омогући услугу приступачности за пресретање системских пречица.</string>
+    <string name="lorie_pref_enableAccessibilityService_summary">Отвори подешавања приступачности.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically">Аутоматски омогући услугу приступачности за пресретање системских пречица.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically_summary">Захтева дозволу WRITE_SECURE_SETTINGS.</string>
+    <string name="lorie_pref_pauseKeyInterceptingWithEsc">Паузирај пресретање тастера тастером Esc</string>
+    <string name="lorie_pref_filterOutWinkey">Филтрирај пресретнути тастер Win (Meta/Mod4).</string>
+    <string name="lorie_pref_filterOutWinkey_summary">Омогућава коришћење Dex пречица током пресретања. Захтева услугу приступачности за рад.</string>
+    <string name="lorie_pref_enforceCharBasedInput">Наметни унос заснован на знаковима</string>
+    <string name="lorie_pref_enforceCharBasedInput_summary">Потискује предлоге, предиктивно куцање и CJK језике</string>
+
+    <string name="lorie_pref_clipboardEnable">Дељење клипборда</string>
+    <string name="lorie_pref_requestNotificationPermission">Затражи дозволу за обавештења</string>
+    <string name="lorie_pref_xrMode">Meta Oculus XR режим</string>
+    <string name="lorie_pref_configureResponseToUserActions">Конфигуриши реакцију на радње корисника</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately">Чувај подешавања секундарних приказа одвојено</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately_summary">Отворите овај екран на приказу који желите да конфигуришете</string>
+
+    <string name="lorie_pref_adjustHeightForEK">Спречи траку додатних тастера да прекрије приказ</string>
+    <string name="lorie_pref_hideEKBarWithoutIme">Сакриј траку додатних тастера са екранском тастатуром</string>
+    <string name="lorie_pref_hideEKBarWithoutIme_summary">Прикажи је само док је екранска тастатура приказана</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour">Деактивирај специјалне тастере на траци додатних тастера након сваког притиска</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour_summary">Користи дуги додир за закључавање специјалних тастера</string>
+    <string name="lorie_pref_ekbarPosition">Позиција</string>
+    <string name="lorie_pref_ekbarPositionIgnoreOrientation">Задржи позицију без обзира на оријентацију уређаја</string>
+    <string name="lorie_pref_opacityEKBar">Непровидност траке додатних тастера, %</string>
+    <string name="lorie_pref_extra_keys_config">Конфигурација додатних тастера</string>
+
+    <string name="lorie_pref_swipeUpAction">Превуци са три прста нагоре</string>
+    <string name="lorie_pref_swipeDownAction">Превуци са три прста надоле</string>
+    <string name="lorie_pref_volumeUpAction">Појачај звук</string>
+    <string name="lorie_pref_volumeDownAction">Смањи звук</string>
+    <string name="lorie_pref_backButtonAction">Тастер Назад</string>
+    <string name="lorie_pref_notificationTapAction">Додир обавештења</string>
+    <string name="lorie_pref_notificationButton0Action">Први тастер обавештења</string>
+    <string name="lorie_pref_notificationButton1Action">Други тастер обавештења</string>
+    <string name="lorie_pref_mediaKeysAction">Медијски тастери</string>
+
+    <string name="lorie_pref_summary_requiresExactOrCustom">Захтева да &quot;режим резолуције приказа&quot; буде &quot;тачан&quot; или &quot;прилагођен&quot;</string>
+    <string name="lorie_pref_summary_requiresIntercepting">Захтева пресретање системских пречица у Dex режиму или преко услуге приступачности</string>
+    <string name="lorie_pref_summary_requiresTrackpadAndNative">Захтева да &quot;режим уноса екрана осетљивог на додир&quot; буде &quot;тачпад&quot; и да &quot;режим резолуције приказа&quot; не буде &quot;изворни&quot;</string>
+    <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ Системско временско ограничење екрана (%s) је дуже и има приоритет</string>
+    <string name="lorie_pref_screenIdleTimeoutSystem">Систем (%s)</string>
+    <string name="lorie_pref_summary_followsReseed">Прати &quot;Поново подеси екран док је екранска тастатура отворена&quot; када се трака приказује са екранском тастатуром</string>
+
+    <string name="lorie_key_interceptor_label">Termux:X11 пресретач тастера</string>
+    <string name="lorie_dialog_permission_denied_title">Дозвола одбијена</string>
+    <string name="lorie_dialog_permission_denied_message">Android захтева дозволу WRITE_SECURE_SETTINGS за аутоматско покретање услуге приступачности.\nПокрените ову команду помоћу ADB:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>

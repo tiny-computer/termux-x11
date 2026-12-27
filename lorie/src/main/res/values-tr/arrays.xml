@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>Dokunmatik yüzey</item>
+        <item>Simüle dokunmatik ekran</item>
+        <item>Doğrudan dokunma</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>Asla (ekranı açık tut)</item>
+        <item>1 dakika</item>
+        <item>5 dakika</item>
+        <item>10 dakika</item>
+        <item>20 dakika</item>
+        <item>1 saat</item>
+        <item>Sistem</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>Hayır</item>
+        <item>Saat yönünde</item>
+        <item>Saat yönünün tersine</item>
+        <item>Baş aşağı</item>
+        <item>Otomatik (dokunmatik yüzey için)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>Yerel</item>
+        <item>Ölçeklenmiş</item>
+        <item>Tam</item>
+        <item>Özel</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>Bilinear</item>
+        <item>En yakın</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>Otomatik</item>
+        <item>Dikey</item>
+        <item>Yatay</item>
+        <item>Ters dikey</item>
+        <item>Ters yatay</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>Üst</item>
+        <item>Alt</item>
+        <item>Sol</item>
+        <item>Sağ</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>İşlem yok</item>
+        <item>Yazılım klavyesini değiştir</item>
+        <item>Ek tuş çubuğunu değiştir</item>
+        <item>Tercihleri aç</item>
+        <item>İşaretçi ve klavye yakalamasını serbest bırak</item>
+        <item>Tam ekranı değiştir</item>
+        <item>Etkinliği yeniden başlat</item>
+        <item>Çıkış</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Ses azaltmayı gönder</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Ses artırmayı gönder</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Medya işlemini gönder</item>
+    </string-array>
+</resources>

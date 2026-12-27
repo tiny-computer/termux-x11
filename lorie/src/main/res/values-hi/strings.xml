@@ -1,0 +1,132 @@
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_X11_APP_NAME "Termux:X11">
+    ]>
+<resources>
+    <string name="lorie_app_name">&TERMUX_X11_APP_NAME;</string>
+
+    <string name="not_connected">कनेक्ट नहीं है</string>
+    <string name="no_server_signal">X सर्वर रुक गया</string>
+    <string name="preferences_button_text">प्राथमिकताएँ</string>
+    <string name="help_button_text">सहायता</string>
+    <string name="exit_button_text">बाहर निकलें</string>
+    <string name="displays_button_text">डिस्प्ले</string>
+    <string name="displays_dialog_title">डिस्प्ले</string>
+    <string name="displays_dialog_empty">कोई अन्य डिस्प्ले खुला नहीं है</string>
+    <string name="extra_keys_config_desc">यहाँ आप Termux ऐप की तरह extra-keys वेरिएबल का मान सेट कर सकते हैं (<a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">इसे</a> पढ़ें) और बहुत कुछ \nउदा. <b>META</b> का अर्थ <i>META कुंजी</i>, \n<b>KEYBOARD</b> का अर्थ <i>सॉफ़्ट कीबोर्ड टॉगल कुंजी</i>, \n<b>PREFERENCES</b> का अर्थ <i>प्राथमिकताएँ खोलने की कुंजी</i>, \n<b>MOUSE_HELPER</b> का अर्थ <i>माउस हेल्पर टॉगल कुंजी</i>, \n<b>STYLUS_HELPER</b> का अर्थ <i>स्टाइलस क्लिक ओवरराइड ओवरले टॉगल कुंजी</i>, \n<b>ZOOM_IN</b> का अर्थ <i>ज़ूम इन कुंजी</i>, \n<b>ZOOM_OUT</b> का अर्थ <i>ज़ूम आउट कुंजी</i>, \n<b>ZOOM_RESET</b> का अर्थ <i>ज़ूम रीसेट कुंजी</i>, \n<b>EXIT</b> का अर्थ <i>ऐप बाहर निकलने की कुंजी</i>।</string>
+
+    <string name="lorie_notification_content_text">विकल्प दिखाने के लिए नीचे खींचें</string>
+    <string name="lorie_notification_open_preferences">प्राथमिकताएँ</string>
+    <string name="lorie_notification_exit">बाहर निकलें</string>
+    <string name="lorie_notification_restart_activity">पुनः आरंभ करें</string>
+    <string name="lorie_notification_toggle_soft_keyboard">IME टॉगल करें</string>
+    <string name="lorie_notification_toggle_additional_key_bar">अतिरिक्त कीबोर्ड टॉगल करें</string>
+    <string name="lorie_notification_release_pointer_and_keyboard_capture">कैप्चर छोड़ें</string>
+    <string name="lorie_notification_toggle_fullscreen">फ़ुलस्क्रीन टॉगल करें</string>
+
+    <string name="lorie_pref_main">प्राथमिकताएँ</string>
+    <string name="lorie_pref_output">आउटपुट</string>
+    <string name="lorie_pref_pointer">पॉइंटर</string>
+    <string name="lorie_pref_kbd">कीबोर्ड</string>
+    <string name="lorie_pref_other">अन्य</string>
+    <string name="lorie_pref_version">संस्करण</string>
+    <string name="lorie_pref_ekbar">अतिरिक्त कुंजी पट्टी प्राथमिकताएँ</string>
+    <string name="lorie_pref_userActions">उपयोगकर्ता क्रियाओं पर प्रतिक्रिया</string>
+
+    <string name="lorie_pref_displayResolutionMode">डिस्प्ले रिज़ॉल्यूशन मोड</string>
+    <string name="lorie_pref_displayScale">डिस्प्ले स्केल, %</string>
+    <string name="lorie_pref_displayResolutionExact">डिस्प्ले रिज़ॉल्यूशन</string>
+    <string name="lorie_pref_displayResolutionCustom">डिस्प्ले रिज़ॉल्यूशन</string>
+    <string name="lorie_pref_displayFilteringMode">डिस्प्ले फ़िल्टरिंग मोड</string>
+    <string name="lorie_pref_adjustResolution">सेट किए गए रिज़ॉल्यूशन को स्क्रीन ओरिएंटेशन के अनुरूप समायोजित करें</string>
+    <string name="lorie_pref_displayStretch">डिस्प्ले में फ़िट करने के लिए खींचें</string>
+    <string name="lorie_pref_Reseed">सॉफ़्ट कीबोर्ड खुला होने पर स्क्रीन फिर से सेट करें</string>
+    <string name="lorie_pref_Reseed_summary">सॉफ़्ट कीबोर्ड खुला होने पर स्क्रीन का आकार समायोजित किया जाएगा।</string>
+    <string name="lorie_pref_PIP">PIP मोड</string>
+    <string name="lorie_pref_PIP_summary">होम बटन या हालिया ऐप्स बटन दबाने पर ऐप को पिक्चर-इन-पिक्चर मोड में दिखाएँ</string>
+    <string name="lorie_pref_fullscreen">फ़ुलस्क्रीन</string>
+    <string name="lorie_pref_fullscreen_summary">अपने डिवाइस डिस्प्ले पर इमर्सिव मोड टॉगल करें</string>
+    <string name="lorie_pref_forceOrientation">स्क्रीन ओरिएंटेशन</string>
+    <string name="lorie_pref_hideCutout">डिस्प्ले कटआउट छिपाएँ (यदि हो)</string>
+    <string name="lorie_pref_screenIdleTimeout">स्क्रीन निष्क्रियता टाइमआउट</string>
+
+    <string name="lorie_pref_touchMode">टचस्क्रीन इनपुट मोड</string>
+    <string name="lorie_pref_scaleTouchpad">टचपैड पर डिस्प्ले स्केल फ़ैक्टर लागू करें</string>
+    <string name="lorie_pref_showStylusClickOverride">स्टाइलस क्लिक विकल्प दिखाएँ</string>
+    <string name="lorie_pref_showStylusClickOverride_summary">स्टाइलस टच ओवरराइड, बाएँ, मध्य या दाएँ क्लिक (केवल स्टाइलस)</string>
+    <string name="lorie_pref_stylusIsMouse">स्टाइलस माउस मोड सक्षम करें</string>
+    <string name="lorie_pref_stylusIsMouse_summary">अपने स्टाइलस को माउस की तरह काम करने दें। सक्रिय होने पर, स्टाइलस केवल कर्सर हिलाएगा और माउस क्लिक भेजेगा, दबाव, कोण और झुकाव को अनदेखा करेगा।</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode">स्टाइलस बटन कॉन्टैक्ट मॉडिफ़ायर मोड</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode_summary">इस विकल्प को सक्षम करें ताकि बटन दबे होने पर स्टाइलस द्वारा स्क्रीन स्पर्श करने पर ही दायाँ या मध्य माउस बटन भेजा जाए।</string>
+    <string name="lorie_pref_showMouseHelper">माउस क्लिक हेल्पर ओवरले दिखाएँ</string>
+    <string name="lorie_pref_showMouseHelper_summary">टचपैड के साथ उपयोग करने योग्य ऑनस्क्रीन माउस बटन</string>
+    <string name="lorie_pref_pointerCapture">जब संभव हो बाहरी पॉइंटर डिवाइस कैप्चर करें</string>
+    <string name="lorie_pref_pointerCapture_summary">सभी हार्डवेयर पॉइंटर इवेंट इंटरसेप्ट करें। Esc कुंजी दबाने के बाद पॉइंटर Android पर वापस आ जाता है।</string>
+    <string name="lorie_pref_transformCapturedPointer">कैप्चर किए गए पॉइंटर मूवमेंट बदलें</string>
+    <string name="lorie_pref_invertScrolling">स्क्रॉल दिशा उलटें</string>
+    <string name="lorie_pref_invertScrolling_summary">माउस व्हील और टचपैड स्क्रॉलिंग की दिशा उलटें।</string>
+    <string name="lorie_pref_capturedPointerSpeedFactor">कैप्चर किए गए पॉइंटर की गति फ़ैक्टर, %</string>
+    <string name="lorie_pref_tapToMove">टचपैड के लिए टैप-टू-मूव सक्षम करें</string>
+    <string name="lorie_pref_ignoreGamepadEvents">गेमपैड इनपुट इवेंट अनदेखा करें</string>
+    <string name="lorie_pref_ignoreGamepadEvents_summary">गेमपैड और जॉयस्टिक इवेंट को X सर्वर पर अग्रेषित होने से रोकें</string>
+    <string name="lorie_pref_zoomFollowsCursor">ज़ूम इन करते समय कर्सर का अनुसरण करने के लिए पैन करें</string>
+
+    <string name="lorie_pref_showAdditionalKbd">अतिरिक्त कीबोर्ड दिखाएँ</string>
+    <string name="lorie_pref_showAdditionalKbd_summary">अतिरिक्त कुंजियों वाला कीबोर्ड दिखाएँ।</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected">बाहरी कीबोर्ड के साथ IME दिखाएँ</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected_summary">हार्डवेयर कीबोर्ड कनेक्ट होने पर सॉफ़्ट कीबोर्ड दिखाएँ।</string>
+    <string name="lorie_pref_preferScancodes">जब संभव हो स्कैनकोड प्राथमिकता दें</string>
+    <string name="lorie_pref_preferScancodes_summary">X सर्वर को हार्डवेयर कीबोर्ड लेआउट संभालने दें (DE सेटिंग्स या setxkbmap के साथ)।</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround">हार्डवेयर कीबोर्ड स्कैनकोड वर्कअराउंड</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround_summary">कुछ डिवाइस पर स्कैनकोड ठीक करता है। कई लेआउट में समस्याएँ पैदा कर सकता है।</string>
+    <string name="lorie_pref_dexMetaKeyCapture">सिस्टम शॉर्टकट इंटरसेप्ट करें</string>
+    <string name="lorie_pref_dexMetaKeyCapture_summary">केवल Samsung Dex। &quot;Alt+F4&quot;, &quot;Meta+D&quot;, &quot;Meta+E&quot; आदि इंटरसेप्ट करने की अनुमति देता है।</string>
+    <string name="lorie_pref_enableAccessibilityService">सिस्टम शॉर्टकट मैन्युअली इंटरसेप्ट करने के लिए एक्सेसिबिलिटी सेवा सक्षम करें।</string>
+    <string name="lorie_pref_enableAccessibilityService_summary">एक्सेसिबिलिटी सेटिंग्स खोलें।</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically">सिस्टम शॉर्टकट स्वचालित रूप से इंटरसेप्ट करने के लिए एक्सेसिबिलिटी सेवा सक्षम करें।</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically_summary">WRITE_SECURE_SETTINGS अनुमति आवश्यक है।</string>
+    <string name="lorie_pref_pauseKeyInterceptingWithEsc">Esc कुंजी से कुंजी इंटरसेप्टिंग रोकें</string>
+    <string name="lorie_pref_filterOutWinkey">इंटरसेप्ट की गई Win (Meta/Mod4) कुंजी फ़िल्टर करें।</string>
+    <string name="lorie_pref_filterOutWinkey_summary">इंटरसेप्ट करते समय Dex शॉर्टकट उपयोग करने की अनुमति देता है। काम करने के लिए एक्सेसिबिलिटी सेवा आवश्यक है।</string>
+    <string name="lorie_pref_enforceCharBasedInput">वर्ण-आधारित इनपुट लागू करें</string>
+    <string name="lorie_pref_enforceCharBasedInput_summary">सुझाव, भविष्यसूचक टाइपिंग और CJK भाषाएँ दबाता है</string>
+
+    <string name="lorie_pref_clipboardEnable">क्लिपबोर्ड साझाकरण</string>
+    <string name="lorie_pref_requestNotificationPermission">सूचना अनुमति का अनुरोध करें</string>
+    <string name="lorie_pref_xrMode">Meta Oculus XR मोड</string>
+    <string name="lorie_pref_configureResponseToUserActions">उपयोगकर्ता क्रियाओं पर प्रतिक्रिया कॉन्फ़िगर करें</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately">द्वितीयक डिस्प्ले की प्राथमिकताएँ अलग से संग्रहीत करें</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately_summary">जिस डिस्प्ले को आप कॉन्फ़िगर करना चाहते हैं उस पर यह स्क्रीन खोलें</string>
+
+    <string name="lorie_pref_adjustHeightForEK">अतिरिक्त कुंजी पट्टी को डिस्प्ले ढकने से रोकें</string>
+    <string name="lorie_pref_hideEKBarWithoutIme">सॉफ़्ट कीबोर्ड के साथ अतिरिक्त कुंजी पट्टी छिपाएँ</string>
+    <string name="lorie_pref_hideEKBarWithoutIme_summary">इसे केवल तब दिखाएँ जब सॉफ़्ट कीबोर्ड दिख रहा हो</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour">प्रत्येक कुंजी दबाने के बाद अतिरिक्त कुंजी पट्टी की विशेष कुंजियाँ निष्क्रिय करें</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour_summary">विशेष कुंजियाँ लॉक करने के लिए देर तक दबाएँ</string>
+    <string name="lorie_pref_ekbarPosition">स्थिति</string>
+    <string name="lorie_pref_ekbarPositionIgnoreOrientation">डिवाइस ओरिएंटेशन की परवाह किए बिना स्थिति बनाए रखें</string>
+    <string name="lorie_pref_opacityEKBar">अतिरिक्त कुंजी पट्टी की अपारदर्शिता, %</string>
+    <string name="lorie_pref_extra_keys_config">अतिरिक्त कुंजी कॉन्फ़िग</string>
+
+    <string name="lorie_pref_swipeUpAction">तीन-उंगली ऊपर स्वाइप</string>
+    <string name="lorie_pref_swipeDownAction">तीन-उंगली नीचे स्वाइप</string>
+    <string name="lorie_pref_volumeUpAction">वॉल्यूम बढ़ाएँ</string>
+    <string name="lorie_pref_volumeDownAction">वॉल्यूम घटाएँ</string>
+    <string name="lorie_pref_backButtonAction">बैक बटन</string>
+    <string name="lorie_pref_notificationTapAction">सूचना पर टैप</string>
+    <string name="lorie_pref_notificationButton0Action">सूचना का पहला बटन</string>
+    <string name="lorie_pref_notificationButton1Action">सूचना का दूसरा बटन</string>
+    <string name="lorie_pref_mediaKeysAction">मीडिया कुंजियाँ</string>
+
+    <string name="lorie_pref_summary_requiresExactOrCustom">आवश्यक है कि &quot;डिस्प्ले रिज़ॉल्यूशन मोड&quot; &quot;सटीक&quot; या &quot;कस्टम&quot; हो</string>
+    <string name="lorie_pref_summary_requiresIntercepting">Dex मोड या एक्सेसिबिलिटी सेवा के साथ सिस्टम शॉर्टकट इंटरसेप्ट करना आवश्यक है</string>
+    <string name="lorie_pref_summary_requiresTrackpadAndNative">आवश्यक है कि &quot;टचस्क्रीन इनपुट मोड&quot; &quot;टचपैड&quot; हो और &quot;डिस्प्ले रिज़ॉल्यूशन मोड&quot; &quot;नेटिव&quot; न हो</string>
+    <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ सिस्टम स्क्रीन टाइमआउट (%s) अधिक लंबा है और प्राथमिकता लेगा</string>
+    <string name="lorie_pref_screenIdleTimeoutSystem">सिस्टम (%s)</string>
+    <string name="lorie_pref_summary_followsReseed">जब पट्टी सॉफ़्ट कीबोर्ड के साथ दिखाई जाती है तो &quot;सॉफ़्ट कीबोर्ड खुला होने पर स्क्रीन फिर से सेट करें&quot; का पालन करता है</string>
+
+    <string name="lorie_key_interceptor_label">Termux:X11 कुंजी इंटरसेप्टर</string>
+    <string name="lorie_dialog_permission_denied_title">अनुमति अस्वीकृत</string>
+    <string name="lorie_dialog_permission_denied_message">Android को एक्सेसिबिलिटी सेवा स्वचालित रूप से शुरू करने के लिए WRITE_SECURE_SETTINGS अनुमति चाहिए।\nकृपया ADB से यह कमांड चलाएँ:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>

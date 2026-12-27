@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>Touchpad</item>
+        <item>Simulovaná dotyková obrazovka</item>
+        <item>Přímý dotyk</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>Nikdy (nechat obrazovku zapnutou)</item>
+        <item>1 minuta</item>
+        <item>5 minut</item>
+        <item>10 minut</item>
+        <item>20 minut</item>
+        <item>1 hodina</item>
+        <item>Systém</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>Ne</item>
+        <item>Po směru hodinových ručiček</item>
+        <item>Proti směru hodinových ručiček</item>
+        <item>Vzhůru nohama</item>
+        <item>Automaticky (pro touchpad)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>Nativní</item>
+        <item>Škálované</item>
+        <item>Přesné</item>
+        <item>Vlastní</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>Bilineární</item>
+        <item>Nejbližší</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>Automaticky</item>
+        <item>Na výšku</item>
+        <item>Na šířku</item>
+        <item>Převráceně na výšku</item>
+        <item>Převráceně na šířku</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>Nahoru</item>
+        <item>Dolů</item>
+        <item>Vlevo</item>
+        <item>Vpravo</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>Žádná akce</item>
+        <item>Přepnout softwarovou klávesnici</item>
+        <item>Přepnout lištu doplňkových kláves</item>
+        <item>Otevřít předvolby</item>
+        <item>Uvolnit zachycení ukazatele a klávesnice</item>
+        <item>Přepnout celou obrazovku</item>
+        <item>Restartovat aktivitu</item>
+        <item>Ukončit</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Odeslat snížení hlasitosti</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Odeslat zvýšení hlasitosti</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Odeslat multimediální akci</item>
+    </string-array>
+</resources>

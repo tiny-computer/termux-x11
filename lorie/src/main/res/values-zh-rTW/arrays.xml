@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>觸控板</item>
+        <item>模擬觸控螢幕</item>
+        <item>直接觸控</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>永不（保持螢幕開啟）</item>
+        <item>1 分鐘</item>
+        <item>5 分鐘</item>
+        <item>10 分鐘</item>
+        <item>20 分鐘</item>
+        <item>1 小時</item>
+        <item>系統</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>否</item>
+        <item>順時針</item>
+        <item>逆時針</item>
+        <item>上下顛倒</item>
+        <item>自動（觸控板）</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>原生</item>
+        <item>縮放</item>
+        <item>精確</item>
+        <item>自訂</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>雙線性</item>
+        <item>鄰近</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>自動</item>
+        <item>直向</item>
+        <item>橫向</item>
+        <item>反向直向</item>
+        <item>反向橫向</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>頂部</item>
+        <item>底部</item>
+        <item>左側</item>
+        <item>右側</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>無動作</item>
+        <item>切換軟體鍵盤</item>
+        <item>切換額外按鍵列</item>
+        <item>開啟偏好設定</item>
+        <item>釋放指標與鍵盤擷取</item>
+        <item>切換全螢幕</item>
+        <item>重新啟動活動</item>
+        <item>結束</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>傳送音量降低</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>傳送音量增加</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>傳送媒體動作</item>
+    </string-array>
+</resources>

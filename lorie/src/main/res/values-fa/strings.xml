@@ -1,0 +1,132 @@
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_X11_APP_NAME "Termux:X11">
+    ]>
+<resources>
+    <string name="lorie_app_name">&TERMUX_X11_APP_NAME;</string>
+
+    <string name="not_connected">متصل نیست</string>
+    <string name="no_server_signal">سرور X متوقف شد</string>
+    <string name="preferences_button_text">تنظیمات</string>
+    <string name="help_button_text">راهنما</string>
+    <string name="exit_button_text">خروج</string>
+    <string name="displays_button_text">نمایشگرها</string>
+    <string name="displays_dialog_title">نمایشگرها</string>
+    <string name="displays_dialog_empty">نمایشگر دیگری باز نیست</string>
+    <string name="extra_keys_config_desc">در اینجا می‌توانید مقدار متغیر extra-keys را مانند برنامه Termux تنظیم کنید (<a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">این</a> را بخوانید) و موارد دیگر \nمثلاً <b>META</b> برای <i>کلید META</i>، \n<b>KEYBOARD</b> برای <i>کلید تغییر صفحه‌کلید نرم</i>، \n<b>PREFERENCES</b> برای <i>کلید باز کردن تنظیمات</i>، \n<b>MOUSE_HELPER</b> برای <i>کلید تغییر کمک‌کننده ماوس</i>، \n<b>STYLUS_HELPER</b> برای <i>کلید تغییر پوشش بازنویسی کلیک قلم</i>، \n<b>ZOOM_IN</b> برای <i>کلید بزرگ‌نمایی</i>، \n<b>ZOOM_OUT</b> برای <i>کلید کوچک‌نمایی</i>، \n<b>ZOOM_RESET</b> برای <i>کلید بازنشانی بزرگ‌نمایی</i>، \n<b>EXIT</b> برای <i>کلید خروج از برنامه</i>.</string>
+
+    <string name="lorie_notification_content_text">برای نمایش گزینه‌ها به پایین بکشید</string>
+    <string name="lorie_notification_open_preferences">تنظیمات</string>
+    <string name="lorie_notification_exit">خروج</string>
+    <string name="lorie_notification_restart_activity">راه‌اندازی مجدد</string>
+    <string name="lorie_notification_toggle_soft_keyboard">تغییر IME</string>
+    <string name="lorie_notification_toggle_additional_key_bar">تغییر صفحه‌کلید اضافی</string>
+    <string name="lorie_notification_release_pointer_and_keyboard_capture">آزادسازی ضبط</string>
+    <string name="lorie_notification_toggle_fullscreen">تغییر حالت تمام‌صفحه</string>
+
+    <string name="lorie_pref_main">تنظیمات</string>
+    <string name="lorie_pref_output">خروجی</string>
+    <string name="lorie_pref_pointer">اشاره‌گر</string>
+    <string name="lorie_pref_kbd">صفحه‌کلید</string>
+    <string name="lorie_pref_other">سایر</string>
+    <string name="lorie_pref_version">نسخه</string>
+    <string name="lorie_pref_ekbar">تنظیمات نوار کلیدهای اضافی</string>
+    <string name="lorie_pref_userActions">پاسخ به اقدامات کاربر</string>
+
+    <string name="lorie_pref_displayResolutionMode">حالت وضوح نمایشگر</string>
+    <string name="lorie_pref_displayScale">مقیاس نمایشگر، %</string>
+    <string name="lorie_pref_displayResolutionExact">وضوح نمایشگر</string>
+    <string name="lorie_pref_displayResolutionCustom">وضوح نمایشگر</string>
+    <string name="lorie_pref_displayFilteringMode">حالت فیلتر نمایشگر</string>
+    <string name="lorie_pref_adjustResolution">تنظیم وضوح تعیین‌شده متناسب با جهت صفحه</string>
+    <string name="lorie_pref_displayStretch">کشیدن برای پر کردن نمایشگر</string>
+    <string name="lorie_pref_Reseed">تنظیم مجدد صفحه هنگام باز بودن صفحه‌کلید نرم</string>
+    <string name="lorie_pref_Reseed_summary">اندازه صفحه هنگام باز بودن صفحه‌کلید نرم تنظیم می‌شود.</string>
+    <string name="lorie_pref_PIP">حالت PIP</string>
+    <string name="lorie_pref_PIP_summary">نمایش برنامه در حالت تصویر در تصویر هنگام فشردن دکمه خانه یا دکمه‌های اخیر</string>
+    <string name="lorie_pref_fullscreen">تمام‌صفحه</string>
+    <string name="lorie_pref_fullscreen_summary">تغییر حالت غوطه‌ور در نمایشگر دستگاه</string>
+    <string name="lorie_pref_forceOrientation">جهت صفحه</string>
+    <string name="lorie_pref_hideCutout">پنهان کردن بریدگی نمایشگر (در صورت وجود)</string>
+    <string name="lorie_pref_screenIdleTimeout">زمان بی‌کاری صفحه</string>
+
+    <string name="lorie_pref_touchMode">حالت ورودی صفحه لمسی</string>
+    <string name="lorie_pref_scaleTouchpad">اعمال ضریب مقیاس نمایشگر به تاچ‌پد</string>
+    <string name="lorie_pref_showStylusClickOverride">نمایش گزینه‌های کلیک قلم</string>
+    <string name="lorie_pref_showStylusClickOverride_summary">بازنویسی لمس قلم، کلیک چپ، وسط یا راست (فقط قلم)</string>
+    <string name="lorie_pref_stylusIsMouse">فعال‌سازی حالت ماوس قلم</string>
+    <string name="lorie_pref_stylusIsMouse_summary">قلم شما مانند ماوس عمل کند. وقتی فعال شود، قلم فقط نشانگر را حرکت می‌دهد و کلیک ماوس می‌فرستد و فشار، زاویه و شیب را نادیده می‌گیرد.</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode">حالت اصلاح‌کننده تماس دکمه قلم</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode_summary">این گزینه را فعال کنید تا فقط زمانی که قلم در حال فشردن دکمه صفحه را لمس می‌کند، کلیک راست یا وسط ماوس ارسال شود.</string>
+    <string name="lorie_pref_showMouseHelper">نمایش پوشش کمک‌کننده کلیک ماوس</string>
+    <string name="lorie_pref_showMouseHelper_summary">دکمه‌های ماوس روی صفحه قابل استفاده با تاچ‌پد</string>
+    <string name="lorie_pref_pointerCapture">ضبط دستگاه‌های اشاره‌گر خارجی در صورت امکان</string>
+    <string name="lorie_pref_pointerCapture_summary">رهگیری همه رویدادهای اشاره‌گر سخت‌افزاری. پس از فشردن کلید Esc، اشاره‌گر به Android بازمی‌گردد.</string>
+    <string name="lorie_pref_transformCapturedPointer">تبدیل حرکات اشاره‌گر ضبط‌شده</string>
+    <string name="lorie_pref_invertScrolling">معکوس کردن جهت پیمایش</string>
+    <string name="lorie_pref_invertScrolling_summary">معکوس کردن جهت پیمایش چرخ ماوس و تاچ‌پد.</string>
+    <string name="lorie_pref_capturedPointerSpeedFactor">ضریب سرعت اشاره‌گر ضبط‌شده، %</string>
+    <string name="lorie_pref_tapToMove">فعال‌سازی ضربه برای حرکت در تاچ‌پدها</string>
+    <string name="lorie_pref_ignoreGamepadEvents">نادیده گرفتن رویدادهای ورودی گیم‌پد</string>
+    <string name="lorie_pref_ignoreGamepadEvents_summary">جلوگیری از ارسال رویدادهای گیم‌پد و جوی‌استیک به سرور X</string>
+    <string name="lorie_pref_zoomFollowsCursor">جابه‌جایی برای دنبال کردن نشانگر هنگام بزرگ‌نمایی</string>
+
+    <string name="lorie_pref_showAdditionalKbd">نمایش صفحه‌کلید اضافی</string>
+    <string name="lorie_pref_showAdditionalKbd_summary">نمایش صفحه‌کلید با کلیدهای اضافی.</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected">نمایش IME با صفحه‌کلید خارجی</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected_summary">نمایش صفحه‌کلید نرم هنگام اتصال صفحه‌کلید سخت‌افزاری.</string>
+    <string name="lorie_pref_preferScancodes">ترجیح کدهای اسکن در صورت امکان</string>
+    <string name="lorie_pref_preferScancodes_summary">اجازه به سرور X برای مدیریت چیدمان صفحه‌کلید سخت‌افزاری (با تنظیمات DE یا setxkbmap).</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround">راه‌حل موقت کدهای اسکن صفحه‌کلید سخت‌افزاری</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround_summary">کدهای اسکن را در برخی دستگاه‌ها اصلاح می‌کند. ممکن است با چندین چیدمان مشکل ایجاد کند.</string>
+    <string name="lorie_pref_dexMetaKeyCapture">رهگیری میانبرهای سیستم</string>
+    <string name="lorie_pref_dexMetaKeyCapture_summary">فقط Samsung Dex. امکان رهگیری &quot;Alt+F4&quot;، &quot;Meta+D&quot;، &quot;Meta+E&quot; و غیره را می‌دهد.</string>
+    <string name="lorie_pref_enableAccessibilityService">فعال‌سازی دستی سرویس دسترس‌پذیری برای رهگیری میانبرهای سیستم.</string>
+    <string name="lorie_pref_enableAccessibilityService_summary">باز کردن تنظیمات دسترس‌پذیری.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically">فعال‌سازی خودکار سرویس دسترس‌پذیری برای رهگیری میانبرهای سیستم.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically_summary">نیازمند مجوز WRITE_SECURE_SETTINGS است.</string>
+    <string name="lorie_pref_pauseKeyInterceptingWithEsc">توقف موقت رهگیری کلید با کلید Esc</string>
+    <string name="lorie_pref_filterOutWinkey">فیلتر کردن کلید Win (Meta/Mod4) رهگیری‌شده.</string>
+    <string name="lorie_pref_filterOutWinkey_summary">به شما امکان استفاده از میانبرهای Dex هنگام رهگیری را می‌دهد. برای کار کردن به سرویس دسترس‌پذیری نیاز دارد.</string>
+    <string name="lorie_pref_enforceCharBasedInput">اجبار ورودی مبتنی بر نویسه</string>
+    <string name="lorie_pref_enforceCharBasedInput_summary">پیشنهادها، تایپ پیش‌بین و زبان‌های CJK را سرکوب می‌کند</string>
+
+    <string name="lorie_pref_clipboardEnable">اشتراک‌گذاری کلیپ‌بورد</string>
+    <string name="lorie_pref_requestNotificationPermission">درخواست مجوز اعلان</string>
+    <string name="lorie_pref_xrMode">حالت Meta Oculus XR</string>
+    <string name="lorie_pref_configureResponseToUserActions">تنظیم پاسخ به اقدامات کاربر</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately">ذخیره جداگانه تنظیمات نمایشگرهای ثانویه</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately_summary">این صفحه را روی نمایشگری که می‌خواهید تنظیم کنید باز کنید</string>
+
+    <string name="lorie_pref_adjustHeightForEK">جلوگیری از پوشاندن نمایشگر توسط نوار کلیدهای اضافی</string>
+    <string name="lorie_pref_hideEKBarWithoutIme">پنهان کردن نوار کلیدهای اضافی همراه با صفحه‌کلید نرم</string>
+    <string name="lorie_pref_hideEKBarWithoutIme_summary">فقط هنگام نمایش صفحه‌کلید نرم آن را نشان بده</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour">غیرفعال کردن کلیدهای ویژه در نوار کلید اضافی پس از هر فشار کلید</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour_summary">برای قفل کردن کلیدهای ویژه از نگه داشتن طولانی استفاده کنید</string>
+    <string name="lorie_pref_ekbarPosition">موقعیت</string>
+    <string name="lorie_pref_ekbarPositionIgnoreOrientation">حفظ موقعیت بدون توجه به جهت دستگاه</string>
+    <string name="lorie_pref_opacityEKBar">شفافیت نوار کلیدهای اضافی، %</string>
+    <string name="lorie_pref_extra_keys_config">پیکربندی کلیدهای اضافی</string>
+
+    <string name="lorie_pref_swipeUpAction">کشیدن سه‌انگشتی به بالا</string>
+    <string name="lorie_pref_swipeDownAction">کشیدن سه‌انگشتی به پایین</string>
+    <string name="lorie_pref_volumeUpAction">افزایش صدا</string>
+    <string name="lorie_pref_volumeDownAction">کاهش صدا</string>
+    <string name="lorie_pref_backButtonAction">دکمه بازگشت</string>
+    <string name="lorie_pref_notificationTapAction">ضربه روی اعلان</string>
+    <string name="lorie_pref_notificationButton0Action">دکمه اول اعلان</string>
+    <string name="lorie_pref_notificationButton1Action">دکمه دوم اعلان</string>
+    <string name="lorie_pref_mediaKeysAction">کلیدهای رسانه</string>
+
+    <string name="lorie_pref_summary_requiresExactOrCustom">نیازمند تنظیم &quot;حالت وضوح نمایشگر&quot; روی &quot;دقیق&quot; یا &quot;سفارشی&quot;</string>
+    <string name="lorie_pref_summary_requiresIntercepting">نیازمند رهگیری میانبرهای سیستم با حالت Dex یا سرویس دسترس‌پذیری</string>
+    <string name="lorie_pref_summary_requiresTrackpadAndNative">نیازمند تنظیم &quot;حالت ورودی صفحه لمسی&quot; روی &quot;تاچ‌پد&quot; و &quot;حالت وضوح نمایشگر&quot; روی غیر &quot;بومی&quot;</string>
+    <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ زمان‌بندی صفحه سیستم (%s) طولانی‌تر است و اولویت دارد</string>
+    <string name="lorie_pref_screenIdleTimeoutSystem">سیستم (%s)</string>
+    <string name="lorie_pref_summary_followsReseed">وقتی نوار با صفحه‌کلید نرم نمایش داده می‌شود، از &quot;تنظیم مجدد صفحه هنگام باز بودن صفحه‌کلید نرم&quot; پیروی می‌کند</string>
+
+    <string name="lorie_key_interceptor_label">رهگیر کلید Termux:X11</string>
+    <string name="lorie_dialog_permission_denied_title">مجوز رد شد</string>
+    <string name="lorie_dialog_permission_denied_message">Android برای شروع خودکار سرویس دسترس‌پذیری به مجوز WRITE_SECURE_SETTINGS نیاز دارد.\nلطفاً این دستور را با ADB اجرا کنید:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>Тачпад</item>
+        <item>Симулирани екран осетљив на додир</item>
+        <item>Директан додир</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>Никада (држи екран укљученим)</item>
+        <item>1 минут</item>
+        <item>5 минута</item>
+        <item>10 минута</item>
+        <item>20 минута</item>
+        <item>1 сат</item>
+        <item>Систем</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>Не</item>
+        <item>У смеру казаљке на сату</item>
+        <item>Супротно од смера казаљке на сату</item>
+        <item>Наопачке</item>
+        <item>Аутоматски (за тачпад)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>Изворни</item>
+        <item>Скалирани</item>
+        <item>Тачан</item>
+        <item>Прилагођен</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>Билинеарно</item>
+        <item>Најближе</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>Аутоматски</item>
+        <item>Усправно</item>
+        <item>Положено</item>
+        <item>Обрнуто усправно</item>
+        <item>Обрнуто положено</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>Горе</item>
+        <item>Доле</item>
+        <item>Лево</item>
+        <item>Десно</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>Никаква радња</item>
+        <item>Пребаци екранску тастатуру</item>
+        <item>Пребаци траку додатних тастера</item>
+        <item>Отвори подешавања</item>
+        <item>Ослободи хватање показивача и тастатуре</item>
+        <item>Пребаци преко целог екрана</item>
+        <item>Поново покрени активност</item>
+        <item>Изађи</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Пошаљи смањење звука</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Пошаљи појачање звука</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Пошаљи медијску радњу</item>
+    </string-array>
+</resources>

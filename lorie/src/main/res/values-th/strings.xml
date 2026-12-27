@@ -1,0 +1,132 @@
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_X11_APP_NAME "Termux:X11">
+    ]>
+<resources>
+    <string name="lorie_app_name">&TERMUX_X11_APP_NAME;</string>
+
+    <string name="not_connected">ไม่ได้เชื่อมต่อ</string>
+    <string name="no_server_signal">เซิร์ฟเวอร์ X หยุดชะงัก</string>
+    <string name="preferences_button_text">การตั้งค่า</string>
+    <string name="help_button_text">ช่วยเหลือ</string>
+    <string name="exit_button_text">ออก</string>
+    <string name="displays_button_text">จอแสดงผล</string>
+    <string name="displays_dialog_title">จอแสดงผล</string>
+    <string name="displays_dialog_empty">ไม่มีจอแสดงผลอื่นเปิดอยู่</string>
+    <string name="extra_keys_config_desc">ที่นี่คุณสามารถตั้งค่าตัวแปร extra-keys ได้เหมือนในแอป Termux (อ่าน<a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">ที่นี่</a>) และอื่นๆ \nเช่น <b>META</b> แทน <i>ปุ่ม META</i>, \n<b>KEYBOARD</b> แทน <i>ปุ่มสลับคีย์บอร์ดซอฟต์</i>, \n<b>PREFERENCES</b> แทน <i>ปุ่มเปิดการตั้งค่า</i>, \n<b>MOUSE_HELPER</b> แทน <i>ปุ่มสลับตัวช่วยเมาส์</i>, \n<b>STYLUS_HELPER</b> แทน <i>ปุ่มสลับโอเวอร์เลย์คลิกปากกา</i>, \n<b>ZOOM_IN</b> แทน <i>ปุ่มซูมเข้า</i>, \n<b>ZOOM_OUT</b> แทน <i>ปุ่มซูมออก</i>, \n<b>ZOOM_RESET</b> แทน <i>ปุ่มรีเซ็ตการซูม</i>, \n<b>EXIT</b> แทน <i>ปุ่มออกจากแอป</i>.</string>
+
+    <string name="lorie_notification_content_text">ดึงลงเพื่อแสดงตัวเลือก</string>
+    <string name="lorie_notification_open_preferences">การตั้งค่า</string>
+    <string name="lorie_notification_exit">ออก</string>
+    <string name="lorie_notification_restart_activity">เริ่มใหม่</string>
+    <string name="lorie_notification_toggle_soft_keyboard">สลับ IME</string>
+    <string name="lorie_notification_toggle_additional_key_bar">สลับคีย์บอร์ดเพิ่มเติม</string>
+    <string name="lorie_notification_release_pointer_and_keyboard_capture">ปล่อยการจับ</string>
+    <string name="lorie_notification_toggle_fullscreen">สลับเต็มหน้าจอ</string>
+
+    <string name="lorie_pref_main">การตั้งค่า</string>
+    <string name="lorie_pref_output">เอาต์พุต</string>
+    <string name="lorie_pref_pointer">ตัวชี้</string>
+    <string name="lorie_pref_kbd">คีย์บอร์ด</string>
+    <string name="lorie_pref_other">อื่นๆ</string>
+    <string name="lorie_pref_version">เวอร์ชัน</string>
+    <string name="lorie_pref_ekbar">การตั้งค่าแถบปุ่มเพิ่มเติม</string>
+    <string name="lorie_pref_userActions">การตอบสนองต่อการกระทำของผู้ใช้</string>
+
+    <string name="lorie_pref_displayResolutionMode">โหมดความละเอียดจอแสดงผล</string>
+    <string name="lorie_pref_displayScale">สเกลจอแสดงผล, %</string>
+    <string name="lorie_pref_displayResolutionExact">ความละเอียดจอแสดงผล</string>
+    <string name="lorie_pref_displayResolutionCustom">ความละเอียดจอแสดงผล</string>
+    <string name="lorie_pref_displayFilteringMode">โหมดการกรองจอแสดงผล</string>
+    <string name="lorie_pref_adjustResolution">ปรับความละเอียดที่ตั้งไว้ให้พอดีกับแนวการหมุนหน้าจอ</string>
+    <string name="lorie_pref_displayStretch">ยืดให้พอดีจอแสดงผล</string>
+    <string name="lorie_pref_Reseed">รีตั้งหน้าจอขณะเปิดคีย์บอร์ดซอฟต์</string>
+    <string name="lorie_pref_Reseed_summary">ขนาดหน้าจอจะถูกปรับขณะเปิดคีย์บอร์ดซอฟต์</string>
+    <string name="lorie_pref_PIP">โหมด PIP</string>
+    <string name="lorie_pref_PIP_summary">แสดงแอปในโหมดภาพซ้อนภาพเมื่อกดปุ่มหน้าหลักหรือปุ่มแอปล่าสุด</string>
+    <string name="lorie_pref_fullscreen">เต็มหน้าจอ</string>
+    <string name="lorie_pref_fullscreen_summary">สลับโหมด Immersive บนจอแสดงผลของอุปกรณ์</string>
+    <string name="lorie_pref_forceOrientation">แนวการหมุนหน้าจอ</string>
+    <string name="lorie_pref_hideCutout">ซ่อนรอยตัดจอแสดงผล (ถ้ามี)</string>
+    <string name="lorie_pref_screenIdleTimeout">เวลาหมดเมื่อจอไม่ใช้งาน</string>
+
+    <string name="lorie_pref_touchMode">โหมดป้อนข้อมูลหน้าจอสัมผัส</string>
+    <string name="lorie_pref_scaleTouchpad">ใช้ตัวคูณสเกลจอแสดงผลกับทัชแพด</string>
+    <string name="lorie_pref_showStylusClickOverride">แสดงตัวเลือกคลิกปากกา</string>
+    <string name="lorie_pref_showStylusClickOverride_summary">แทนที่การสัมผัสด้วยปากกา คลิกซ้าย กลาง หรือขวา (เฉพาะปากกา)</string>
+    <string name="lorie_pref_stylusIsMouse">เปิดใช้โหมดเมาส์ปากกา</string>
+    <string name="lorie_pref_stylusIsMouse_summary">ทำให้ปากกาทำงานเหมือนเมาส์ เมื่อเปิดใช้งาน ปากกาจะเลื่อนเคอร์เซอร์และส่งคลิกเมาส์เท่านั้น โดยไม่สนใจแรงกด มุม และการเอียง</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode">โหมดตัวปรับเปลี่ยนการสัมผัสปุ่มปากกา</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode_summary">เปิดตัวเลือกนี้เพื่อส่งปุ่มเมาส์ขวาหรือกลางเฉพาะเมื่อปากกาสัมผัสหน้าจอขณะกดปุ่ม</string>
+    <string name="lorie_pref_showMouseHelper">แสดงโอเวอร์เลย์ตัวช่วยคลิกเมาส์</string>
+    <string name="lorie_pref_showMouseHelper_summary">ปุ่มเมาส์บนหน้าจอที่ใช้กับทัชแพดได้</string>
+    <string name="lorie_pref_pointerCapture">จับอุปกรณ์ชี้ภายนอกเมื่อทำได้</string>
+    <string name="lorie_pref_pointerCapture_summary">ดักจับเหตุการณ์ตัวชี้ฮาร์ดแวร์ทั้งหมด ตัวชี้จะกลับไปที่ Android หลังกดปุ่ม Esc</string>
+    <string name="lorie_pref_transformCapturedPointer">แปลงการเคลื่อนไหวของตัวชี้ที่จับไว้</string>
+    <string name="lorie_pref_invertScrolling">กลับทิศทางการเลื่อน</string>
+    <string name="lorie_pref_invertScrolling_summary">กลับทิศทางการเลื่อนของล้อเมาส์และทัชแพด</string>
+    <string name="lorie_pref_capturedPointerSpeedFactor">ตัวคูณความเร็วตัวชี้ที่จับไว้, %</string>
+    <string name="lorie_pref_tapToMove">เปิดใช้แตะเพื่อเลื่อนสำหรับทัชแพด</string>
+    <string name="lorie_pref_ignoreGamepadEvents">ไม่สนใจเหตุการณ์อินพุตเกมแพด</string>
+    <string name="lorie_pref_ignoreGamepadEvents_summary">ป้องกันเหตุการณ์เกมแพดและจอยสติ๊กถูกส่งไปยังเซิร์ฟเวอร์ X</string>
+    <string name="lorie_pref_zoomFollowsCursor">เลื่อนเพื่อติดตามเคอร์เซอร์ขณะซูมเข้า</string>
+
+    <string name="lorie_pref_showAdditionalKbd">แสดงคีย์บอร์ดเพิ่มเติม</string>
+    <string name="lorie_pref_showAdditionalKbd_summary">แสดงคีย์บอร์ดที่มีปุ่มเพิ่มเติม</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected">แสดง IME เมื่อใช้คีย์บอร์ดภายนอก</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected_summary">แสดงคีย์บอร์ดซอฟต์ขณะเชื่อมต่อคีย์บอร์ดฮาร์ดแวร์</string>
+    <string name="lorie_pref_preferScancodes">ให้ความสำคัญกับรหัสสแกนเมื่อทำได้</string>
+    <string name="lorie_pref_preferScancodes_summary">ให้เซิร์ฟเวอร์ X จัดการเลย์เอาต์คีย์บอร์ดฮาร์ดแวร์ (ด้วยการตั้งค่า DE หรือ setxkbmap)</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround">วิธีแก้ปัญหารหัสสแกนคีย์บอร์ดฮาร์ดแวร์</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround_summary">แก้ไขรหัสสแกนบนอุปกรณ์บางรุ่น อาจทำให้เกิดปัญหากับหลายเลย์เอาต์</string>
+    <string name="lorie_pref_dexMetaKeyCapture">ดักจับทางลัดระบบ</string>
+    <string name="lorie_pref_dexMetaKeyCapture_summary">เฉพาะ Samsung Dex ช่วยให้ดักจับ &quot;Alt+F4&quot;, &quot;Meta+D&quot;, &quot;Meta+E&quot; ฯลฯ</string>
+    <string name="lorie_pref_enableAccessibilityService">เปิดใช้บริการการช่วยการเข้าถึงด้วยตนเองเพื่อดักจับทางลัดระบบ</string>
+    <string name="lorie_pref_enableAccessibilityService_summary">เปิดการตั้งค่าการช่วยการเข้าถึง</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically">เปิดใช้บริการการช่วยการเข้าถึงโดยอัตโนมัติเพื่อดักจับทางลัดระบบ</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically_summary">ต้องใช้สิทธิ์ WRITE_SECURE_SETTINGS</string>
+    <string name="lorie_pref_pauseKeyInterceptingWithEsc">หยุดการดักจับปุ่มชั่วคราวด้วยปุ่ม Esc</string>
+    <string name="lorie_pref_filterOutWinkey">กรองปุ่ม Win (Meta/Mod4) ที่ถูกดักจับออก</string>
+    <string name="lorie_pref_filterOutWinkey_summary">ช่วยให้คุณใช้ทางลัด Dex ขณะดักจับ ต้องใช้บริการการช่วยการเข้าถึงจึงจะทำงาน</string>
+    <string name="lorie_pref_enforceCharBasedInput">บังคับอินพุตแบบอักขระ</string>
+    <string name="lorie_pref_enforceCharBasedInput_summary">ระงับคำแนะนำ การพิมพ์ทำนาย และภาษา CJK</string>
+
+    <string name="lorie_pref_clipboardEnable">แชร์คลิปบอร์ด</string>
+    <string name="lorie_pref_requestNotificationPermission">ขอสิทธิ์การแจ้งเตือน</string>
+    <string name="lorie_pref_xrMode">โหมด Meta Oculus XR</string>
+    <string name="lorie_pref_configureResponseToUserActions">กำหนดค่าการตอบสนองต่อการกระทำของผู้ใช้</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately">เก็บการตั้งค่าของจอแสดงผลรองแยกต่างหาก</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately_summary">เปิดหน้าจอนี้บนจอแสดงผลที่คุณต้องการกำหนดค่า</string>
+
+    <string name="lorie_pref_adjustHeightForEK">ป้องกันไม่ให้แถบปุ่มเพิ่มเติมบังจอแสดงผล</string>
+    <string name="lorie_pref_hideEKBarWithoutIme">ซ่อนแถบปุ่มเพิ่มเติมพร้อมคีย์บอร์ดซอฟต์</string>
+    <string name="lorie_pref_hideEKBarWithoutIme_summary">แสดงเฉพาะขณะแสดงคีย์บอร์ดซอฟต์</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour">ปิดใช้งานปุ่มพิเศษบนแถบปุ่มเพิ่มเติมหลังกดปุ่มแต่ละครั้ง</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour_summary">ใช้การแตะยาวเพื่อล็อกปุ่มพิเศษ</string>
+    <string name="lorie_pref_ekbarPosition">ตำแหน่ง</string>
+    <string name="lorie_pref_ekbarPositionIgnoreOrientation">คงตำแหน่งไว้ไม่ว่าเครื่องจะหมุนอย่างไร</string>
+    <string name="lorie_pref_opacityEKBar">ความทึบของแถบปุ่มเพิ่มเติม, %</string>
+    <string name="lorie_pref_extra_keys_config">การกำหนดค่าปุ่มเพิ่มเติม</string>
+
+    <string name="lorie_pref_swipeUpAction">ปัดสามนิ้วขึ้น</string>
+    <string name="lorie_pref_swipeDownAction">ปัดสามนิ้วลง</string>
+    <string name="lorie_pref_volumeUpAction">เพิ่มเสียง</string>
+    <string name="lorie_pref_volumeDownAction">ลดเสียง</string>
+    <string name="lorie_pref_backButtonAction">ปุ่มย้อนกลับ</string>
+    <string name="lorie_pref_notificationTapAction">แตะการแจ้งเตือน</string>
+    <string name="lorie_pref_notificationButton0Action">ปุ่มแรกของการแจ้งเตือน</string>
+    <string name="lorie_pref_notificationButton1Action">ปุ่มที่สองของการแจ้งเตือน</string>
+    <string name="lorie_pref_mediaKeysAction">ปุ่มสื่อ</string>
+
+    <string name="lorie_pref_summary_requiresExactOrCustom">ต้องตั้ง &quot;โหมดความละเอียดจอแสดงผล&quot; เป็น &quot;แม่นยำ&quot; หรือ &quot;กำหนดเอง&quot;</string>
+    <string name="lorie_pref_summary_requiresIntercepting">ต้องดักจับทางลัดระบบด้วยโหมด Dex หรือบริการการช่วยการเข้าถึง</string>
+    <string name="lorie_pref_summary_requiresTrackpadAndNative">ต้องตั้ง &quot;โหมดป้อนข้อมูลหน้าจอสัมผัส&quot; เป็น &quot;ทัชแพด&quot; และ &quot;โหมดความละเอียดจอแสดงผล&quot; ไม่ใช่ &quot;เนทีฟ&quot;</string>
+    <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ เวลาหมดของหน้าจอระบบ (%s) นานกว่าและจะมีความสำคัญกว่า</string>
+    <string name="lorie_pref_screenIdleTimeoutSystem">ระบบ (%s)</string>
+    <string name="lorie_pref_summary_followsReseed">ทำตาม &quot;รีตั้งหน้าจอขณะเปิดคีย์บอร์ดซอฟต์&quot; เมื่อแสดงแถบพร้อมคีย์บอร์ดซอฟต์</string>
+
+    <string name="lorie_key_interceptor_label">ตัวดักจับปุ่ม Termux:X11</string>
+    <string name="lorie_dialog_permission_denied_title">การอนุญาตถูกปฏิเสธ</string>
+    <string name="lorie_dialog_permission_denied_message">Android ต้องใช้สิทธิ์ WRITE_SECURE_SETTINGS เพื่อเริ่มบริการการช่วยการเข้าถึงโดยอัตโนมัติ\nโปรดเรียกใช้คำสั่งนี้ด้วย ADB:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>

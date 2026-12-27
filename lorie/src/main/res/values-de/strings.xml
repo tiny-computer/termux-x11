@@ -1,0 +1,132 @@
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_X11_APP_NAME "Termux:X11">
+    ]>
+<resources>
+    <string name="lorie_app_name">&TERMUX_X11_APP_NAME;</string>
+
+    <string name="not_connected">Nicht verbunden</string>
+    <string name="no_server_signal">X-Server reagiert nicht</string>
+    <string name="preferences_button_text">Einstellungen</string>
+    <string name="help_button_text">Hilfe</string>
+    <string name="exit_button_text">Beenden</string>
+    <string name="displays_button_text">Anzeigen</string>
+    <string name="displays_dialog_title">Anzeigen</string>
+    <string name="displays_dialog_empty">Keine weiteren Anzeigen geöffnet</string>
+    <string name="extra_keys_config_desc">Hier kannst du den Wert der Variablen extra-keys wie in der Termux-App festlegen (lies <a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">dies</a>) und mehr \nZ. B. <b>META</b> für <i>META-Taste</i>, \n<b>KEYBOARD</b> für <i>Taste zum Umschalten der Bildschirmtastatur</i>, \n<b>PREFERENCES</b> für <i>Taste zum Öffnen der Einstellungen</i>, \n<b>MOUSE_HELPER</b> für <i>Taste zum Umschalten des Maushelfers</i>, \n<b>STYLUS_HELPER</b> für <i>Taste zum Umschalten des Stylus-Klick-Overlays</i>, \n<b>ZOOM_IN</b> für <i>Taste zum Hineinzoomen</i>, \n<b>ZOOM_OUT</b> für <i>Taste zum Herauszoomen</i>, \n<b>ZOOM_RESET</b> für <i>Taste zum Zurücksetzen des Zooms</i>, \n<b>EXIT</b> für <i>Taste zum Beenden der App</i>.</string>
+
+    <string name="lorie_notification_content_text">Zum Anzeigen der Optionen nach unten ziehen</string>
+    <string name="lorie_notification_open_preferences">Einstellungen</string>
+    <string name="lorie_notification_exit">Beenden</string>
+    <string name="lorie_notification_restart_activity">Neu starten</string>
+    <string name="lorie_notification_toggle_soft_keyboard">Bildschirmtastatur umschalten</string>
+    <string name="lorie_notification_toggle_additional_key_bar">Zusätzliche Tastatur umschalten</string>
+    <string name="lorie_notification_release_pointer_and_keyboard_capture">Erfassungen freigeben</string>
+    <string name="lorie_notification_toggle_fullscreen">Vollbild umschalten</string>
+
+    <string name="lorie_pref_main">Einstellungen</string>
+    <string name="lorie_pref_output">Ausgabe</string>
+    <string name="lorie_pref_pointer">Zeiger</string>
+    <string name="lorie_pref_kbd">Tastatur</string>
+    <string name="lorie_pref_other">Sonstiges</string>
+    <string name="lorie_pref_version">Version</string>
+    <string name="lorie_pref_ekbar">Einstellungen der Zusatztastenleiste</string>
+    <string name="lorie_pref_userActions">Reaktion auf Benutzeraktionen</string>
+
+    <string name="lorie_pref_displayResolutionMode">Anzeigeauflösungsmodus</string>
+    <string name="lorie_pref_displayScale">Anzeigeskalierung, %</string>
+    <string name="lorie_pref_displayResolutionExact">Anzeigeauflösung</string>
+    <string name="lorie_pref_displayResolutionCustom">Anzeigeauflösung</string>
+    <string name="lorie_pref_displayFilteringMode">Anzeigefiltermodus</string>
+    <string name="lorie_pref_adjustResolution">Eingestellte Auflösung an die Bildschirmausrichtung anpassen</string>
+    <string name="lorie_pref_displayStretch">Auf Anzeige strecken</string>
+    <string name="lorie_pref_Reseed">Bildschirm neu einrichten, während die Bildschirmtastatur geöffnet ist</string>
+    <string name="lorie_pref_Reseed_summary">Die Bildschirmgröße wird angepasst, während die Bildschirmtastatur geöffnet ist.</string>
+    <string name="lorie_pref_PIP">PIP-Modus</string>
+    <string name="lorie_pref_PIP_summary">App im Bild-in-Bild-Modus anzeigen, wenn Home- oder Zuletzt-Taste gedrückt wird</string>
+    <string name="lorie_pref_fullscreen">Vollbild</string>
+    <string name="lorie_pref_fullscreen_summary">Immersiven Modus auf dem Gerätedisplay umschalten</string>
+    <string name="lorie_pref_forceOrientation">Bildschirmausrichtung</string>
+    <string name="lorie_pref_hideCutout">Display-Aussparung ausblenden (falls vorhanden)</string>
+    <string name="lorie_pref_screenIdleTimeout">Leerlaufzeit des Bildschirms</string>
+
+    <string name="lorie_pref_touchMode">Eingabemodus des Touchscreens</string>
+    <string name="lorie_pref_scaleTouchpad">Anzeigeskalierungsfaktor auf Touchpad anwenden</string>
+    <string name="lorie_pref_showStylusClickOverride">Stylus-Klick-Optionen anzeigen</string>
+    <string name="lorie_pref_showStylusClickOverride_summary">Stylus-Touch-Überschreibung, Links-, Mittel- oder Rechtsklick (nur Stylus)</string>
+    <string name="lorie_pref_stylusIsMouse">Stylus-Mausmodus aktivieren</string>
+    <string name="lorie_pref_stylusIsMouse_summary">Stylus wie eine Maus verwenden. Wenn aktiviert, bewegt der Stylus nur den Cursor und sendet Mausklicks; Druck, Winkel und Neigung werden ignoriert.</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode">Modus für Stylus-Tasten-Kontaktmodifikator</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode_summary">Aktivieren Sie diese Option, um nur dann die rechte oder mittlere Maustaste zu senden, wenn der Stylus bei gedrückter Taste den Bildschirm berührt.</string>
+    <string name="lorie_pref_showMouseHelper">Mausklick-Hilfs-Overlay anzeigen</string>
+    <string name="lorie_pref_showMouseHelper_summary">Bildschirm-Maustasten zur Verwendung mit dem Touchpad</string>
+    <string name="lorie_pref_pointerCapture">Externe Zeigergeräte nach Möglichkeit erfassen</string>
+    <string name="lorie_pref_pointerCapture_summary">Alle Hardware-Zeigerereignisse abfangen. Nach Drücken der Esc-Taste kehrt der Zeiger zu Android zurück.</string>
+    <string name="lorie_pref_transformCapturedPointer">Erfasste Zeigerbewegungen transformieren</string>
+    <string name="lorie_pref_invertScrolling">Scrollrichtung umkehren</string>
+    <string name="lorie_pref_invertScrolling_summary">Die Scrollrichtung von Mausrad und Touchpad umkehren.</string>
+    <string name="lorie_pref_capturedPointerSpeedFactor">Geschwindigkeitsfaktor für erfassten Zeiger, %</string>
+    <string name="lorie_pref_tapToMove">Tippen-zum-Bewegen für Touchpads aktivieren</string>
+    <string name="lorie_pref_ignoreGamepadEvents">Gamepad-Eingabeereignisse ignorieren</string>
+    <string name="lorie_pref_ignoreGamepadEvents_summary">Gamepad- und Joystick-Ereignisse daran hindern, an den X-Server weitergeleitet zu werden</string>
+    <string name="lorie_pref_zoomFollowsCursor">Verschieben, um dem Cursor beim Hineinzoomen zu folgen</string>
+
+    <string name="lorie_pref_showAdditionalKbd">Zusätzliche Tastatur anzeigen</string>
+    <string name="lorie_pref_showAdditionalKbd_summary">Tastatur mit zusätzlichen Tasten anzeigen.</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected">IME bei externer Tastatur anzeigen</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected_summary">Bildschirmtastatur anzeigen, während eine Hardware-Tastatur verbunden ist.</string>
+    <string name="lorie_pref_preferScancodes">Scancodes nach Möglichkeit bevorzugen</string>
+    <string name="lorie_pref_preferScancodes_summary">Den X-Server das Hardware-Tastaturlayout verwalten lassen (mit DE-Einstellungen oder setxkbmap).</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround">Workaround für Hardware-Tastatur-Scancodes</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround_summary">Behebt Scancodes auf einigen Geräten. Kann bei mehreren Layouts Probleme verursachen.</string>
+    <string name="lorie_pref_dexMetaKeyCapture">System-Shortcuts abfangen</string>
+    <string name="lorie_pref_dexMetaKeyCapture_summary">Nur Samsung Dex. Ermöglicht das Abfangen von &quot;Alt+F4&quot;, &quot;Meta+D&quot;, &quot;Meta+E&quot; usw.</string>
+    <string name="lorie_pref_enableAccessibilityService">Bedienungshilfen-Dienst aktivieren, um System-Shortcuts manuell abzufangen.</string>
+    <string name="lorie_pref_enableAccessibilityService_summary">Bedienungshilfen-Einstellungen öffnen.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically">Bedienungshilfen-Dienst aktivieren, um System-Shortcuts automatisch abzufangen.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically_summary">Erfordert die Berechtigung WRITE_SECURE_SETTINGS.</string>
+    <string name="lorie_pref_pauseKeyInterceptingWithEsc">Tastenerfassung mit der Esc-Taste pausieren</string>
+    <string name="lorie_pref_filterOutWinkey">Abgefangene Win-Taste (Meta/Mod4) herausfiltern.</string>
+    <string name="lorie_pref_filterOutWinkey_summary">Ermöglicht die Verwendung von Dex-Shortcuts während des Abfangens. Erfordert einen funktionierenden Bedienungshilfen-Dienst.</string>
+    <string name="lorie_pref_enforceCharBasedInput">Zeichenbasierte Eingabe erzwingen</string>
+    <string name="lorie_pref_enforceCharBasedInput_summary">Unterdrückt Vorschläge, prädiktive Eingabe und CJK-Sprachen</string>
+
+    <string name="lorie_pref_clipboardEnable">Zwischenablagefreigabe</string>
+    <string name="lorie_pref_requestNotificationPermission">Benachrichtigungsberechtigung anfordern</string>
+    <string name="lorie_pref_xrMode">Meta Oculus XR-Modus</string>
+    <string name="lorie_pref_configureResponseToUserActions">Reaktion auf Benutzeraktionen konfigurieren</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately">Einstellungen für sekundäre Anzeigen separat speichern</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately_summary">Öffnen Sie diesen Bildschirm auf der Anzeige, die Sie konfigurieren möchten</string>
+
+    <string name="lorie_pref_adjustHeightForEK">Verhindern, dass die Zusatztastenleiste die Anzeige verdeckt</string>
+    <string name="lorie_pref_hideEKBarWithoutIme">Zusatztastenleiste mit der Bildschirmtastatur ausblenden</string>
+    <string name="lorie_pref_hideEKBarWithoutIme_summary">Nur anzeigen, während die Bildschirmtastatur angezeigt wird</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour">Sondertasten auf der zusätzlichen Tastenleiste nach jedem Tastendruck deaktivieren</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour_summary">Zum Sperren von Sondertasten lange tippen</string>
+    <string name="lorie_pref_ekbarPosition">Position</string>
+    <string name="lorie_pref_ekbarPositionIgnoreOrientation">Position unabhängig von der Geräteausrichtung beibehalten</string>
+    <string name="lorie_pref_opacityEKBar">Deckkraft der Zusatztastenleiste, %</string>
+    <string name="lorie_pref_extra_keys_config">Konfiguration der Zusatztasten</string>
+
+    <string name="lorie_pref_swipeUpAction">Drei-Finger-Wischen nach oben</string>
+    <string name="lorie_pref_swipeDownAction">Drei-Finger-Wischen nach unten</string>
+    <string name="lorie_pref_volumeUpAction">Lauter</string>
+    <string name="lorie_pref_volumeDownAction">Leiser</string>
+    <string name="lorie_pref_backButtonAction">Zurück-Taste</string>
+    <string name="lorie_pref_notificationTapAction">Tippen auf Benachrichtigung</string>
+    <string name="lorie_pref_notificationButton0Action">Erste Benachrichtigungsschaltfläche</string>
+    <string name="lorie_pref_notificationButton1Action">Zweite Benachrichtigungsschaltfläche</string>
+    <string name="lorie_pref_mediaKeysAction">Medientasten</string>
+
+    <string name="lorie_pref_summary_requiresExactOrCustom">Erfordert, dass der &quot;Anzeigeauflösungsmodus&quot; auf &quot;Exakt&quot; oder &quot;Benutzerdefiniert&quot; gesetzt ist</string>
+    <string name="lorie_pref_summary_requiresIntercepting">Erfordert das Abfangen von System-Shortcuts mit dem Dex-Modus oder dem Bedienungshilfen-Dienst</string>
+    <string name="lorie_pref_summary_requiresTrackpadAndNative">Erfordert, dass der &quot;Touchscreen-Eingabemodus&quot; auf &quot;Touchpad&quot; und der &quot;Anzeigeauflösungsmodus&quot; nicht auf &quot;Nativ&quot; gesetzt ist</string>
+    <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ Das System-Bildschirmtimeout (%s) ist länger und hat Vorrang</string>
+    <string name="lorie_pref_screenIdleTimeoutSystem">System (%s)</string>
+    <string name="lorie_pref_summary_followsReseed">Folgt &quot;Bildschirm neu einrichten, während die Bildschirmtastatur geöffnet ist&quot;, wenn die Leiste mit der Bildschirmtastatur angezeigt wird</string>
+
+    <string name="lorie_key_interceptor_label">Termux:X11 Tastenabfänger</string>
+    <string name="lorie_dialog_permission_denied_title">Berechtigung verweigert</string>
+    <string name="lorie_dialog_permission_denied_message">Android benötigt die Berechtigung WRITE_SECURE_SETTINGS, um den Bedienungshilfen-Dienst automatisch zu starten.\nBitte führe diesen Befehl mit ADB aus:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>

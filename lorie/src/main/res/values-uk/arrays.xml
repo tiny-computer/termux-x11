@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>Тачпад</item>
+        <item>Імітація сенсорного екрана</item>
+        <item>Пряме торкання</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>Ніколи (тримати екран увімкненим)</item>
+        <item>1 хвилина</item>
+        <item>5 хвилин</item>
+        <item>10 хвилин</item>
+        <item>20 хвилин</item>
+        <item>1 година</item>
+        <item>Система</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>Ні</item>
+        <item>За годинниковою стрілкою</item>
+        <item>Проти годинникової стрілки</item>
+        <item>Догори дриґом</item>
+        <item>Автоматично (для тачпада)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>Нативний</item>
+        <item>Масштабований</item>
+        <item>Точний</item>
+        <item>Користувацький</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>Білінійна</item>
+        <item>Найближча</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>Авто</item>
+        <item>Портретна</item>
+        <item>Альбомна</item>
+        <item>Перевернута портретна</item>
+        <item>Перевернута альбомна</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>Зверху</item>
+        <item>Знизу</item>
+        <item>Ліворуч</item>
+        <item>Праворуч</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>Немає дії</item>
+        <item>Перемкнути екранну клавіатуру</item>
+        <item>Перемкнути панель додаткових клавіш</item>
+        <item>Відкрити налаштування</item>
+        <item>Звільнити захоплення вказівника й клавіатури</item>
+        <item>Перемкнути повноекранний режим</item>
+        <item>Перезапустити активність</item>
+        <item>Вихід</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Надіслати зменшення гучності</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Надіслати збільшення гучності</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Надіслати медіадію</item>
+    </string-array>
+</resources>

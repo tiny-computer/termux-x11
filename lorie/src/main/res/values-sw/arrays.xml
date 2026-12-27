@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>Padi ya kugusa</item>
+        <item>Skrini inayogusa iliyoiga</item>
+        <item>Mguso wa moja kwa moja</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>Kamwe (weka skrini imewashwa)</item>
+        <item>Dakika 1</item>
+        <item>Dakika 5</item>
+        <item>Dakika 10</item>
+        <item>Dakika 20</item>
+        <item>Saa 1</item>
+        <item>Mfumo</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>Hapana</item>
+        <item>Mwendo wa saa</item>
+        <item>Kinyume cha saa</item>
+        <item>Juu chini</item>
+        <item>Kiotomatiki (kwa padi ya kugusa)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>Asili</item>
+        <item>Iliyopimwa</item>
+        <item>Kamili</item>
+        <item>Maalum</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>Bilinear</item>
+        <item>Karibu zaidi</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>Kiotomatiki</item>
+        <item>Wima</item>
+        <item>Mlalo</item>
+        <item>Wima uliojinyume</item>
+        <item>Mlalo uliojinyume</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>Juu</item>
+        <item>Chini</item>
+        <item>Kushoto</item>
+        <item>Kulia</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>Hakuna kitendo</item>
+        <item>Badilisha kibodi laini</item>
+        <item>Badilisha upau wa vitufe vya ziada</item>
+        <item>Fungua mapendeleo</item>
+        <item>Achilia kunasa kielekezi na kibodi</item>
+        <item>Badilisha skrini nzima</item>
+        <item>Anzisha upya shughuli</item>
+        <item>Toka</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Tuma punguza sauti</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Tuma ongeza sauti</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Tuma kitendo cha midia</item>
+    </string-array>
+</resources>

@@ -1,0 +1,132 @@
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_X11_APP_NAME "Termux:X11">
+    ]>
+<resources>
+    <string name="lorie_app_name">&TERMUX_X11_APP_NAME;</string>
+
+    <string name="not_connected">Não conectado</string>
+    <string name="no_server_signal">O servidor X parou de responder</string>
+    <string name="preferences_button_text">Preferências</string>
+    <string name="help_button_text">Ajuda</string>
+    <string name="exit_button_text">Sair</string>
+    <string name="displays_button_text">Telas</string>
+    <string name="displays_dialog_title">Telas</string>
+    <string name="displays_dialog_empty">Nenhuma outra tela aberta</string>
+    <string name="extra_keys_config_desc">Aqui você pode definir o valor da variável extra-keys como no aplicativo Termux (leia <a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">isto</a>) e mais \nPor exemplo, <b>META</b> para <i>tecla META</i>, \n<b>KEYBOARD</b> para <i>tecla de alternância do teclado virtual</i>, \n<b>PREFERENCES</b> para <i>tecla de abertura das preferências</i>, \n<b>MOUSE_HELPER</b> para <i>tecla de alternância do auxiliar do mouse</i>, \n<b>STYLUS_HELPER</b> para <i>tecla de alternância da sobreposição de clique da caneta</i>, \n<b>ZOOM_IN</b> para <i>tecla de ampliar</i>, \n<b>ZOOM_OUT</b> para <i>tecla de reduzir</i>, \n<b>ZOOM_RESET</b> para <i>tecla de redefinir zoom</i>, \n<b>EXIT</b> para <i>tecla de sair do aplicativo</i>.</string>
+
+    <string name="lorie_notification_content_text">Deslize para baixo para mostrar as opções</string>
+    <string name="lorie_notification_open_preferences">Preferências</string>
+    <string name="lorie_notification_exit">Sair</string>
+    <string name="lorie_notification_restart_activity">Reiniciar</string>
+    <string name="lorie_notification_toggle_soft_keyboard">Alternar IME</string>
+    <string name="lorie_notification_toggle_additional_key_bar">Alternar teclado adicional</string>
+    <string name="lorie_notification_release_pointer_and_keyboard_capture">Liberar capturas</string>
+    <string name="lorie_notification_toggle_fullscreen">Alternar tela cheia</string>
+
+    <string name="lorie_pref_main">Preferências</string>
+    <string name="lorie_pref_output">Saída</string>
+    <string name="lorie_pref_pointer">Ponteiro</string>
+    <string name="lorie_pref_kbd">Teclado</string>
+    <string name="lorie_pref_other">Outras</string>
+    <string name="lorie_pref_version">Versão</string>
+    <string name="lorie_pref_ekbar">Preferências da barra de teclas adicionais</string>
+    <string name="lorie_pref_userActions">Resposta a ações do usuário</string>
+
+    <string name="lorie_pref_displayResolutionMode">Modo de resolução da tela</string>
+    <string name="lorie_pref_displayScale">Escala da tela, %</string>
+    <string name="lorie_pref_displayResolutionExact">Resolução da tela</string>
+    <string name="lorie_pref_displayResolutionCustom">Resolução da tela</string>
+    <string name="lorie_pref_displayFilteringMode">Modo de filtragem da tela</string>
+    <string name="lorie_pref_adjustResolution">Ajustar a resolução definida à orientação da tela</string>
+    <string name="lorie_pref_displayStretch">Esticar para preencher a tela</string>
+    <string name="lorie_pref_Reseed">Redefinir tela enquanto o teclado virtual está aberto</string>
+    <string name="lorie_pref_Reseed_summary">O tamanho da tela será ajustado enquanto o teclado virtual estiver aberto.</string>
+    <string name="lorie_pref_PIP">Modo PIP</string>
+    <string name="lorie_pref_PIP_summary">Mostrar o aplicativo no modo picture-in-picture quando o botão Início ou o botão de recentes for pressionado</string>
+    <string name="lorie_pref_fullscreen">Tela cheia</string>
+    <string name="lorie_pref_fullscreen_summary">Alternar modo imersivo na tela do dispositivo</string>
+    <string name="lorie_pref_forceOrientation">Orientação da tela</string>
+    <string name="lorie_pref_hideCutout">Ocultar recorte da tela (se houver)</string>
+    <string name="lorie_pref_screenIdleTimeout">Tempo limite de inatividade da tela</string>
+
+    <string name="lorie_pref_touchMode">Modo de entrada da tela sensível ao toque</string>
+    <string name="lorie_pref_scaleTouchpad">Aplicar fator de escala da tela ao touchpad</string>
+    <string name="lorie_pref_showStylusClickOverride">Mostrar opções de clique da caneta</string>
+    <string name="lorie_pref_showStylusClickOverride_summary">Substituição do toque da caneta, clique esquerdo, central ou direito (somente caneta)</string>
+    <string name="lorie_pref_stylusIsMouse">Ativar modo de mouse da caneta</string>
+    <string name="lorie_pref_stylusIsMouse_summary">Fazer a caneta funcionar como um mouse. Quando ativada, a caneta apenas move o cursor e envia cliques do mouse, ignorando pressão, ângulo e inclinação.</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode">Modo modificador de contato do botão da caneta</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode_summary">Ative esta opção para enviar o botão direito ou central do mouse somente quando a caneta tocar na tela enquanto o botão estiver pressionado.</string>
+    <string name="lorie_pref_showMouseHelper">Mostrar sobreposição de auxiliar de clique do mouse</string>
+    <string name="lorie_pref_showMouseHelper_summary">Botões de mouse na tela utilizáveis com touchpad</string>
+    <string name="lorie_pref_pointerCapture">Capturar dispositivos de ponteiro externos quando possível</string>
+    <string name="lorie_pref_pointerCapture_summary">Interceptar todos os eventos de ponteiro de hardware. O ponteiro volta para o Android após pressionar a tecla Esc.</string>
+    <string name="lorie_pref_transformCapturedPointer">Transformar movimentos do ponteiro capturados</string>
+    <string name="lorie_pref_invertScrolling">Inverter direção de rolagem</string>
+    <string name="lorie_pref_invertScrolling_summary">Inverter a direção de rolagem da roda do mouse e do touchpad.</string>
+    <string name="lorie_pref_capturedPointerSpeedFactor">Fator de velocidade do ponteiro capturado, %</string>
+    <string name="lorie_pref_tapToMove">Ativar tocar-para-mover para touchpads</string>
+    <string name="lorie_pref_ignoreGamepadEvents">Ignorar eventos de entrada do gamepad</string>
+    <string name="lorie_pref_ignoreGamepadEvents_summary">Impedir que eventos do gamepad e do joystick sejam encaminhados para o servidor X</string>
+    <string name="lorie_pref_zoomFollowsCursor">Deslocar para seguir o cursor ao ampliar</string>
+
+    <string name="lorie_pref_showAdditionalKbd">Mostrar teclado adicional</string>
+    <string name="lorie_pref_showAdditionalKbd_summary">Mostrar teclado com teclas adicionais.</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected">Mostrar IME com teclado externo</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected_summary">Mostrar teclado virtual enquanto houver um teclado físico conectado.</string>
+    <string name="lorie_pref_preferScancodes">Preferir códigos de varredura quando possível</string>
+    <string name="lorie_pref_preferScancodes_summary">Deixar o servidor X gerenciar o layout do teclado físico (com configurações de DE ou setxkbmap).</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround">Solução para códigos de varredura do teclado físico</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround_summary">Corrige códigos de varredura em alguns dispositivos. Pode causar problemas com vários layouts.</string>
+    <string name="lorie_pref_dexMetaKeyCapture">Interceptar atalhos do sistema</string>
+    <string name="lorie_pref_dexMetaKeyCapture_summary">Somente Samsung Dex. Permite interceptar &quot;Alt+F4&quot;, &quot;Meta+D&quot;, &quot;Meta+E&quot;, etc.</string>
+    <string name="lorie_pref_enableAccessibilityService">Ativar manualmente o serviço de acessibilidade para interceptar atalhos do sistema.</string>
+    <string name="lorie_pref_enableAccessibilityService_summary">Abrir configurações de acessibilidade.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically">Ativar automaticamente o serviço de acessibilidade para interceptar atalhos do sistema.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically_summary">Requer a permissão WRITE_SECURE_SETTINGS.</string>
+    <string name="lorie_pref_pauseKeyInterceptingWithEsc">Pausar a interceptação de teclas com a tecla Esc</string>
+    <string name="lorie_pref_filterOutWinkey">Filtrar a tecla Win (Meta/Mod4) interceptada.</string>
+    <string name="lorie_pref_filterOutWinkey_summary">Permite usar atalhos Dex durante a interceptação. Requer o serviço de acessibilidade para funcionar.</string>
+    <string name="lorie_pref_enforceCharBasedInput">Forçar entrada baseada em caracteres</string>
+    <string name="lorie_pref_enforceCharBasedInput_summary">Suprime sugestões, digitação preditiva e idiomas CJK</string>
+
+    <string name="lorie_pref_clipboardEnable">Compartilhamento de área de transferência</string>
+    <string name="lorie_pref_requestNotificationPermission">Solicitar permissão de notificações</string>
+    <string name="lorie_pref_xrMode">Modo Meta Oculus XR</string>
+    <string name="lorie_pref_configureResponseToUserActions">Configurar resposta a ações do usuário</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately">Armazenar preferências das telas secundárias separadamente</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately_summary">Abra esta tela na tela que você deseja configurar</string>
+
+    <string name="lorie_pref_adjustHeightForEK">Impedir que a barra de teclas adicionais cubra a tela</string>
+    <string name="lorie_pref_hideEKBarWithoutIme">Ocultar a barra de teclas adicionais com o teclado virtual</string>
+    <string name="lorie_pref_hideEKBarWithoutIme_summary">Mostrá-la somente enquanto o teclado virtual estiver visível</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour">Desativar as teclas especiais da barra de teclas adicionais após cada pressionamento</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour_summary">Usar toque longo para bloquear teclas especiais</string>
+    <string name="lorie_pref_ekbarPosition">Posição</string>
+    <string name="lorie_pref_ekbarPositionIgnoreOrientation">Manter a posição independentemente da orientação do dispositivo</string>
+    <string name="lorie_pref_opacityEKBar">Opacidade da barra de teclas adicionais, %</string>
+    <string name="lorie_pref_extra_keys_config">Configuração de teclas adicionais</string>
+
+    <string name="lorie_pref_swipeUpAction">Deslizar três dedos para cima</string>
+    <string name="lorie_pref_swipeDownAction">Deslizar três dedos para baixo</string>
+    <string name="lorie_pref_volumeUpAction">Aumentar volume</string>
+    <string name="lorie_pref_volumeDownAction">Diminuir volume</string>
+    <string name="lorie_pref_backButtonAction">Botão Voltar</string>
+    <string name="lorie_pref_notificationTapAction">Toque na notificação</string>
+    <string name="lorie_pref_notificationButton0Action">Primeiro botão da notificação</string>
+    <string name="lorie_pref_notificationButton1Action">Segundo botão da notificação</string>
+    <string name="lorie_pref_mediaKeysAction">Teclas de mídia</string>
+
+    <string name="lorie_pref_summary_requiresExactOrCustom">Requer que o &quot;modo de resolução da tela&quot; esteja em &quot;exato&quot; ou &quot;personalizado&quot;</string>
+    <string name="lorie_pref_summary_requiresIntercepting">Requer interceptar atalhos do sistema com o modo Dex ou com o serviço de acessibilidade</string>
+    <string name="lorie_pref_summary_requiresTrackpadAndNative">Requer que o &quot;modo de entrada da tela sensível ao toque&quot; esteja em &quot;touchpad&quot; e o &quot;modo de resolução da tela&quot; não esteja em &quot;nativo&quot;</string>
+    <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ O tempo limite da tela do sistema (%s) é maior e tem prioridade</string>
+    <string name="lorie_pref_screenIdleTimeoutSystem">Sistema (%s)</string>
+    <string name="lorie_pref_summary_followsReseed">Segue &quot;Redefinir a tela enquanto o teclado virtual está aberto&quot; quando a barra é mostrada com o teclado virtual</string>
+
+    <string name="lorie_key_interceptor_label">Interceptador de teclas Termux:X11</string>
+    <string name="lorie_dialog_permission_denied_title">Permissão negada</string>
+    <string name="lorie_dialog_permission_denied_message">O Android requer a permissão WRITE_SECURE_SETTINGS para iniciar automaticamente o serviço de acessibilidade.\nExecute este comando com o ADB:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>

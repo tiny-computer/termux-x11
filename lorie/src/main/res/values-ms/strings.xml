@@ -1,0 +1,132 @@
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_X11_APP_NAME "Termux:X11">
+    ]>
+<resources>
+    <string name="lorie_app_name">&TERMUX_X11_APP_NAME;</string>
+
+    <string name="not_connected">Tidak disambungkan</string>
+    <string name="no_server_signal">Pelayan X terhenti</string>
+    <string name="preferences_button_text">Keutamaan</string>
+    <string name="help_button_text">Bantuan</string>
+    <string name="exit_button_text">Keluar</string>
+    <string name="displays_button_text">Paparan</string>
+    <string name="displays_dialog_title">Paparan</string>
+    <string name="displays_dialog_empty">Tiada paparan lain yang dibuka</string>
+    <string name="extra_keys_config_desc">Di sini anda boleh menetapkan nilai pemboleh ubah extra-keys seperti dalam aplikasi Termux (baca <a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">ini</a>) dan banyak lagi \nContoh <b>META</b> untuk <i>kekunci META</i>, \n<b>KEYBOARD</b> untuk <i>kekunci togol papan kekunci lembut</i>, \n<b>PREFERENCES</b> untuk <i>kekunci buka keutamaan</i>, \n<b>MOUSE_HELPER</b> untuk <i>kekunci togol pembantu tetikus</i>, \n<b>STYLUS_HELPER</b> untuk <i>kekunci togol lapisan gantian klik stylus</i>, \n<b>ZOOM_IN</b> untuk <i>kekunci zum masuk</i>, \n<b>ZOOM_OUT</b> untuk <i>kekunci zum keluar</i>, \n<b>ZOOM_RESET</b> untuk <i>kekunci tetapkan semula zum</i>, \n<b>EXIT</b> untuk <i>kekunci keluar aplikasi</i>.</string>
+
+    <string name="lorie_notification_content_text">Tarik ke bawah untuk menunjukkan pilihan</string>
+    <string name="lorie_notification_open_preferences">Keutamaan</string>
+    <string name="lorie_notification_exit">Keluar</string>
+    <string name="lorie_notification_restart_activity">Mulakan semula</string>
+    <string name="lorie_notification_toggle_soft_keyboard">Togol IME</string>
+    <string name="lorie_notification_toggle_additional_key_bar">Togol papan kekunci tambahan</string>
+    <string name="lorie_notification_release_pointer_and_keyboard_capture">Lepaskan tangkapan</string>
+    <string name="lorie_notification_toggle_fullscreen">Togol skrin penuh</string>
+
+    <string name="lorie_pref_main">Keutamaan</string>
+    <string name="lorie_pref_output">Output</string>
+    <string name="lorie_pref_pointer">Penunjuk</string>
+    <string name="lorie_pref_kbd">Papan kekunci</string>
+    <string name="lorie_pref_other">Lain-lain</string>
+    <string name="lorie_pref_version">Versi</string>
+    <string name="lorie_pref_ekbar">Keutamaan bar kekunci tambahan</string>
+    <string name="lorie_pref_userActions">Tindak balas terhadap tindakan pengguna</string>
+
+    <string name="lorie_pref_displayResolutionMode">Mod resolusi paparan</string>
+    <string name="lorie_pref_displayScale">Skala paparan, %</string>
+    <string name="lorie_pref_displayResolutionExact">Resolusi paparan</string>
+    <string name="lorie_pref_displayResolutionCustom">Resolusi paparan</string>
+    <string name="lorie_pref_displayFilteringMode">Mod penapisan paparan</string>
+    <string name="lorie_pref_adjustResolution">Laraskan resolusi yang ditetapkan agar sesuai dengan orientasi skrin</string>
+    <string name="lorie_pref_displayStretch">Regangkan untuk muat paparan</string>
+    <string name="lorie_pref_Reseed">Tetapkan semula saiz skrin semasa papan kekunci lembut dibuka</string>
+    <string name="lorie_pref_Reseed_summary">Saiz skrin akan dilaraskan semasa papan kekunci lembut dibuka.</string>
+    <string name="lorie_pref_PIP">Mod PIP</string>
+    <string name="lorie_pref_PIP_summary">Tunjukkan aplikasi dalam mod gambar-dalam-gambar apabila butang utama atau butang aplikasi terkini ditekan</string>
+    <string name="lorie_pref_fullscreen">Skrin penuh</string>
+    <string name="lorie_pref_fullscreen_summary">Togol mod imersif pada paparan peranti anda</string>
+    <string name="lorie_pref_forceOrientation">Orientasi skrin</string>
+    <string name="lorie_pref_hideCutout">Sembunyikan potongan paparan (jika ada)</string>
+    <string name="lorie_pref_screenIdleTimeout">Tamat masa melahu skrin</string>
+
+    <string name="lorie_pref_touchMode">Mod input skrin sentuh</string>
+    <string name="lorie_pref_scaleTouchpad">Gunakan faktor skala paparan pada pad sentuh</string>
+    <string name="lorie_pref_showStylusClickOverride">Tunjukkan pilihan klik stylus</string>
+    <string name="lorie_pref_showStylusClickOverride_summary">Gantian sentuhan stylus, klik kiri, tengah atau kanan (stylus sahaja)</string>
+    <string name="lorie_pref_stylusIsMouse">Dayakan mod tetikus stylus</string>
+    <string name="lorie_pref_stylusIsMouse_summary">Jadikan stylus anda berfungsi seperti tetikus. Apabila diaktifkan, stylus hanya akan menggerakkan kursor dan menghantar klik tetikus, mengabaikan tekanan, sudut dan kecondongan.</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode">Mod pengubah suai sentuhan butang stylus</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode_summary">Dayakan pilihan ini untuk menghantar butang tetikus kanan atau tengah hanya apabila stylus menyentuh skrin semasa butang ditekan.</string>
+    <string name="lorie_pref_showMouseHelper">Tunjukkan lapisan bantuan klik tetikus</string>
+    <string name="lorie_pref_showMouseHelper_summary">Butang tetikus pada skrin yang boleh digunakan dengan pad sentuh</string>
+    <string name="lorie_pref_pointerCapture">Tangkap peranti penunjuk luaran apabila mungkin</string>
+    <string name="lorie_pref_pointerCapture_summary">Pintas semua peristiwa penunjuk perkakasan. Penunjuk kembali ke Android selepas menekan kekunci Esc.</string>
+    <string name="lorie_pref_transformCapturedPointer">Ubah pergerakan penunjuk yang ditangkap</string>
+    <string name="lorie_pref_invertScrolling">Terbalikkan arah tatal</string>
+    <string name="lorie_pref_invertScrolling_summary">Terbalikkan arah tatal roda tetikus dan pad sentuh.</string>
+    <string name="lorie_pref_capturedPointerSpeedFactor">Faktor kelajuan penunjuk ditangkap, %</string>
+    <string name="lorie_pref_tapToMove">Dayakan ketik-untuk-gerak untuk pad sentuh</string>
+    <string name="lorie_pref_ignoreGamepadEvents">Abaikan peristiwa input gamepad</string>
+    <string name="lorie_pref_ignoreGamepadEvents_summary">Halang peristiwa gamepad dan kayu bedik daripada dihantar ke pelayan X</string>
+    <string name="lorie_pref_zoomFollowsCursor">Alih untuk mengikut kursor semasa dizum masuk</string>
+
+    <string name="lorie_pref_showAdditionalKbd">Tunjukkan papan kekunci tambahan</string>
+    <string name="lorie_pref_showAdditionalKbd_summary">Tunjukkan papan kekunci dengan kekunci tambahan.</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected">Tunjukkan IME dengan papan kekunci luaran</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected_summary">Tunjukkan papan kekunci lembut semasa papan kekunci perkakasan disambungkan.</string>
+    <string name="lorie_pref_preferScancodes">Utamakan kod imbasan apabila mungkin</string>
+    <string name="lorie_pref_preferScancodes_summary">Biarkan pelayan X mengendalikan susun atur papan kekunci perkakasan (dengan tetapan DE atau setxkbmap).</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround">Penyelesaian kod imbasan papan kekunci perkakasan</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround_summary">Membaiki kod imbasan pada sesetengah peranti. Boleh menyebabkan masalah dengan berbilang susun atur.</string>
+    <string name="lorie_pref_dexMetaKeyCapture">Pintas pintasan sistem</string>
+    <string name="lorie_pref_dexMetaKeyCapture_summary">Samsung Dex sahaja. Membolehkan pintasan &quot;Alt+F4&quot;, &quot;Meta+D&quot;, &quot;Meta+E&quot;, dll.</string>
+    <string name="lorie_pref_enableAccessibilityService">Dayakan perkhidmatan Kebolehcapaian secara manual untuk memintas pintasan sistem.</string>
+    <string name="lorie_pref_enableAccessibilityService_summary">Buka tetapan Kebolehcapaian.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically">Dayakan perkhidmatan Kebolehcapaian secara automatik untuk memintas pintasan sistem.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically_summary">Memerlukan kebenaran WRITE_SECURE_SETTINGS.</string>
+    <string name="lorie_pref_pauseKeyInterceptingWithEsc">Jeda pintasan kekunci dengan kekunci Esc</string>
+    <string name="lorie_pref_filterOutWinkey">Tapis keluar kekunci Win (Meta/Mod4) yang dipintas.</string>
+    <string name="lorie_pref_filterOutWinkey_summary">Membolehkan anda menggunakan pintasan Dex semasa memintas. Memerlukan perkhidmatan Kebolehcapaian untuk berfungsi.</string>
+    <string name="lorie_pref_enforceCharBasedInput">Paksa input berasaskan aksara</string>
+    <string name="lorie_pref_enforceCharBasedInput_summary">Menekan cadangan, penaipan ramalan dan bahasa CJK</string>
+
+    <string name="lorie_pref_clipboardEnable">Perkongsian papan klip</string>
+    <string name="lorie_pref_requestNotificationPermission">Minta kebenaran pemberitahuan</string>
+    <string name="lorie_pref_xrMode">Mod Meta Oculus XR</string>
+    <string name="lorie_pref_configureResponseToUserActions">Konfigurasikan tindak balas terhadap tindakan pengguna</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately">Simpan keutamaan untuk paparan sekunder secara berasingan</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately_summary">Buka skrin ini pada paparan yang anda mahu konfigurasikan</string>
+
+    <string name="lorie_pref_adjustHeightForEK">Halang bar kekunci tambahan daripada menutup paparan</string>
+    <string name="lorie_pref_hideEKBarWithoutIme">Sembunyikan bar kekunci tambahan bersama papan kekunci lembut</string>
+    <string name="lorie_pref_hideEKBarWithoutIme_summary">Tunjukkan hanya semasa papan kekunci lembut ditunjukkan</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour">Nyahdayakan kekunci khas pada bar kekunci tambahan selepas setiap tekanan kekunci</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour_summary">Gunakan ketik lama untuk mengunci kekunci khas</string>
+    <string name="lorie_pref_ekbarPosition">Kedudukan</string>
+    <string name="lorie_pref_ekbarPositionIgnoreOrientation">Kekalkan kedudukan tanpa mengira orientasi peranti</string>
+    <string name="lorie_pref_opacityEKBar">Kelegapan bar kekunci tambahan, %</string>
+    <string name="lorie_pref_extra_keys_config">Konfigurasi kekunci tambahan</string>
+
+    <string name="lorie_pref_swipeUpAction">Leret tiga jari ke atas</string>
+    <string name="lorie_pref_swipeDownAction">Leret tiga jari ke bawah</string>
+    <string name="lorie_pref_volumeUpAction">Naikkan volum</string>
+    <string name="lorie_pref_volumeDownAction">Turunkan volum</string>
+    <string name="lorie_pref_backButtonAction">Butang kembali</string>
+    <string name="lorie_pref_notificationTapAction">Ketik pemberitahuan</string>
+    <string name="lorie_pref_notificationButton0Action">Butang pertama pemberitahuan</string>
+    <string name="lorie_pref_notificationButton1Action">Butang kedua pemberitahuan</string>
+    <string name="lorie_pref_mediaKeysAction">Kekunci media</string>
+
+    <string name="lorie_pref_summary_requiresExactOrCustom">Memerlukan &quot;mod resolusi paparan&quot; menjadi &quot;tepat&quot; atau &quot;tersuai&quot;</string>
+    <string name="lorie_pref_summary_requiresIntercepting">Memerlukan pintasan pintasan sistem dengan mod Dex atau perkhidmatan Kebolehcapaian</string>
+    <string name="lorie_pref_summary_requiresTrackpadAndNative">Memerlukan &quot;mod input skrin sentuh&quot; menjadi &quot;pad sentuh&quot; dan &quot;mod resolusi paparan&quot; bukan &quot;asli&quot;</string>
+    <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ Tamat masa skrin sistem (%s) lebih lama dan diutamakan</string>
+    <string name="lorie_pref_screenIdleTimeoutSystem">Sistem (%s)</string>
+    <string name="lorie_pref_summary_followsReseed">Mengikut &quot;Tetapkan semula saiz skrin semasa papan kekunci lembut dibuka&quot; semasa bar ditunjukkan dengan papan kekunci lembut</string>
+
+    <string name="lorie_key_interceptor_label">Pemintas kekunci Termux:X11</string>
+    <string name="lorie_dialog_permission_denied_title">Kebenaran ditolak</string>
+    <string name="lorie_dialog_permission_denied_message">Android memerlukan kebenaran WRITE_SECURE_SETTINGS untuk memulakan perkhidmatan Kebolehcapaian secara automatik.\nSila jalankan arahan ini menggunakan ADB:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="touchscreenInputModesEntries">
+        <item>Touchpad</item>
+        <item>Simulierter Touchscreen</item>
+        <item>Direkte Berührung</item>
+    </string-array>
+    <string-array name="screenIdleTimeoutEntries">
+        <item>Nie (Bildschirm eingeschaltet lassen)</item>
+        <item>1 Minute</item>
+        <item>5 Minuten</item>
+        <item>10 Minuten</item>
+        <item>20 Minuten</item>
+        <item>1 Stunde</item>
+        <item>System</item>
+    </string-array>
+    <string-array name="transformCapturedPointerEntries">
+        <item>Nein</item>
+        <item>Im Uhrzeigersinn</item>
+        <item>Gegen den Uhrzeigersinn</item>
+        <item>Kopfüber</item>
+        <item>Automatisch (für Touchpad)</item>
+    </string-array>
+    <string-array name="displayResolutionVariantsEntries">
+        <item>Nativ</item>
+        <item>Skaliert</item>
+        <item>Exakt</item>
+        <item>Benutzerdefiniert</item>
+    </string-array>
+    <string-array name="displayFilteringVariantsEntries">
+        <item>Bilinear</item>
+        <item>Nächster Nachbar</item>
+    </string-array>
+    <string-array name="forceOrientationVariantsEntries">
+        <item>Automatisch</item>
+        <item>Hochformat</item>
+        <item>Querformat</item>
+        <item>Umgekehrtes Hochformat</item>
+        <item>Umgekehrtes Querformat</item>
+    </string-array>
+    <string-array name="ekbarPositionEntries">
+        <item>Oben</item>
+        <item>Unten</item>
+        <item>Links</item>
+        <item>Rechts</item>
+    </string-array>
+    <string-array name="userActionsValuesEntries">
+        <item>Keine Aktion</item>
+        <item>Bildschirmtastatur umschalten</item>
+        <item>Zusatztastenleiste umschalten</item>
+        <item>Einstellungen öffnen</item>
+        <item>Zeiger- und Tastaturerfassung freigeben</item>
+        <item>Vollbild umschalten</item>
+        <item>Aktivität neu starten</item>
+        <item>Beenden</item>
+    </string-array>
+    <string-array name="userActionsVolumeDownEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Lautstärke verringern senden</item>
+    </string-array>
+    <string-array name="userActionsVolumeUpEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Lautstärke erhöhen senden</item>
+    </string-array>
+    <string-array name="userActionsMediaKeyEntries">
+        <item>@array/userActionsValuesEntries</item>
+        <item>Medienaktion senden</item>
+    </string-array>
+</resources>

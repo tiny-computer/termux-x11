@@ -1,0 +1,132 @@
+<!DOCTYPE resources [
+    <!ENTITY TERMUX_PACKAGE_NAME "com.termux">
+    <!ENTITY TERMUX_APP_NAME "Termux">
+    <!ENTITY TERMUX_X11_APP_NAME "Termux:X11">
+    ]>
+<resources>
+    <string name="lorie_app_name">&TERMUX_X11_APP_NAME;</string>
+
+    <string name="not_connected">Tidak terhubung</string>
+    <string name="no_server_signal">Server X berhenti merespons</string>
+    <string name="preferences_button_text">Preferensi</string>
+    <string name="help_button_text">Bantuan</string>
+    <string name="exit_button_text">Keluar</string>
+    <string name="displays_button_text">Tampilan</string>
+    <string name="displays_dialog_title">Tampilan</string>
+    <string name="displays_dialog_empty">Tidak ada tampilan lain yang terbuka</string>
+    <string name="extra_keys_config_desc">Di sini Anda dapat mengatur nilai variabel extra-keys seperti di aplikasi Termux (baca <a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">ini</a>) dan lainnya \nMis. <b>META</b> untuk <i>tombol META</i>, \n<b>KEYBOARD</b> untuk <i>tombol pengalih keyboard lunak</i>, \n<b>PREFERENCES</b> untuk <i>tombol pembuka preferensi</i>, \n<b>MOUSE_HELPER</b> untuk <i>tombol pengalih bantuan mouse</i>, \n<b>STYLUS_HELPER</b> untuk <i>tombol pengalih overlay penggantian klik stylus</i>, \n<b>ZOOM_IN</b> untuk <i>tombol perbesar</i>, \n<b>ZOOM_OUT</b> untuk <i>tombol perkecil</i>, \n<b>ZOOM_RESET</b> untuk <i>tombol atur ulang zoom</i>, \n<b>EXIT</b> untuk <i>tombol keluar aplikasi</i>.</string>
+
+    <string name="lorie_notification_content_text">Tarik ke bawah untuk menampilkan opsi</string>
+    <string name="lorie_notification_open_preferences">Preferensi</string>
+    <string name="lorie_notification_exit">Keluar</string>
+    <string name="lorie_notification_restart_activity">Mulai ulang</string>
+    <string name="lorie_notification_toggle_soft_keyboard">Alihkan IME</string>
+    <string name="lorie_notification_toggle_additional_key_bar">Alihkan keyboard tambahan</string>
+    <string name="lorie_notification_release_pointer_and_keyboard_capture">Lepaskan penangkapan</string>
+    <string name="lorie_notification_toggle_fullscreen">Alihkan layar penuh</string>
+
+    <string name="lorie_pref_main">Preferensi</string>
+    <string name="lorie_pref_output">Keluaran</string>
+    <string name="lorie_pref_pointer">Penunjuk</string>
+    <string name="lorie_pref_kbd">Keyboard</string>
+    <string name="lorie_pref_other">Lainnya</string>
+    <string name="lorie_pref_version">Versi</string>
+    <string name="lorie_pref_ekbar">Preferensi bilah tombol tambahan</string>
+    <string name="lorie_pref_userActions">Respons terhadap tindakan pengguna</string>
+
+    <string name="lorie_pref_displayResolutionMode">Mode resolusi tampilan</string>
+    <string name="lorie_pref_displayScale">Skala tampilan, %</string>
+    <string name="lorie_pref_displayResolutionExact">Resolusi tampilan</string>
+    <string name="lorie_pref_displayResolutionCustom">Resolusi tampilan</string>
+    <string name="lorie_pref_displayFilteringMode">Mode pemfilteran tampilan</string>
+    <string name="lorie_pref_adjustResolution">Sesuaikan resolusi yang ditetapkan agar pas dengan orientasi layar</string>
+    <string name="lorie_pref_displayStretch">Regangkan agar pas dengan tampilan</string>
+    <string name="lorie_pref_Reseed">Atur ulang ukuran layar saat keyboard lunak terbuka</string>
+    <string name="lorie_pref_Reseed_summary">Ukuran layar akan disesuaikan saat keyboard lunak terbuka.</string>
+    <string name="lorie_pref_PIP">Mode PIP</string>
+    <string name="lorie_pref_PIP_summary">Tampilkan aplikasi dalam mode gambar-dalam-gambar saat tombol beranda atau tombol terbaru ditekan</string>
+    <string name="lorie_pref_fullscreen">Layar penuh</string>
+    <string name="lorie_pref_fullscreen_summary">Alihkan mode imersif pada layar perangkat Anda</string>
+    <string name="lorie_pref_forceOrientation">Orientasi layar</string>
+    <string name="lorie_pref_hideCutout">Sembunyikan potongan layar (jika ada)</string>
+    <string name="lorie_pref_screenIdleTimeout">Batas waktu diam layar</string>
+
+    <string name="lorie_pref_touchMode">Mode input layar sentuh</string>
+    <string name="lorie_pref_scaleTouchpad">Terapkan faktor skala tampilan ke touchpad</string>
+    <string name="lorie_pref_showStylusClickOverride">Tampilkan opsi klik stylus</string>
+    <string name="lorie_pref_showStylusClickOverride_summary">Penggantian sentuhan stylus, klik kiri, tengah, atau kanan (hanya stylus)</string>
+    <string name="lorie_pref_stylusIsMouse">Aktifkan mode mouse stylus</string>
+    <string name="lorie_pref_stylusIsMouse_summary">Buat stylus Anda bekerja seperti mouse. Saat diaktifkan, stylus hanya akan menggerakkan kursor dan mengirim klik mouse, mengabaikan tekanan, sudut, dan kemiringan.</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode">Mode pengubah kontak tombol stylus</string>
+    <string name="lorie_pref_stylusButtonContactModifierMode_summary">Aktifkan opsi ini untuk mengirim tombol mouse kanan atau tengah hanya saat stylus menyentuh layar sementara tombol ditekan.</string>
+    <string name="lorie_pref_showMouseHelper">Tampilkan overlay bantuan klik mouse</string>
+    <string name="lorie_pref_showMouseHelper_summary">Tombol mouse di layar yang dapat digunakan dengan touchpad</string>
+    <string name="lorie_pref_pointerCapture">Tangkap perangkat penunjuk eksternal jika memungkinkan</string>
+    <string name="lorie_pref_pointerCapture_summary">Cegat semua peristiwa penunjuk perangkat keras. Penunjuk kembali ke Android setelah menekan tombol Esc.</string>
+    <string name="lorie_pref_transformCapturedPointer">Transformasikan gerakan penunjuk yang ditangkap</string>
+    <string name="lorie_pref_invertScrolling">Balikkan arah gulir</string>
+    <string name="lorie_pref_invertScrolling_summary">Balikkan arah gulir roda mouse dan touchpad.</string>
+    <string name="lorie_pref_capturedPointerSpeedFactor">Faktor kecepatan penunjuk yang ditangkap, %</string>
+    <string name="lorie_pref_tapToMove">Aktifkan ketuk-untuk-pindah untuk touchpad</string>
+    <string name="lorie_pref_ignoreGamepadEvents">Abaikan peristiwa input gamepad</string>
+    <string name="lorie_pref_ignoreGamepadEvents_summary">Cegah peristiwa gamepad dan joystick diteruskan ke server X</string>
+    <string name="lorie_pref_zoomFollowsCursor">Geser untuk mengikuti kursor saat diperbesar</string>
+
+    <string name="lorie_pref_showAdditionalKbd">Tampilkan keyboard tambahan</string>
+    <string name="lorie_pref_showAdditionalKbd_summary">Tampilkan keyboard dengan tombol tambahan.</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected">Tampilkan IME dengan keyboard eksternal</string>
+    <string name="lorie_pref_showIMEWhileExternalConnected_summary">Tampilkan keyboard lunak saat keyboard perangkat keras terhubung.</string>
+    <string name="lorie_pref_preferScancodes">Utamakan kode pindai jika memungkinkan</string>
+    <string name="lorie_pref_preferScancodes_summary">Biarkan server X menangani tata letak keyboard perangkat keras (dengan pengaturan DE atau setxkbmap).</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround">Solusi kode pindai keyboard perangkat keras</string>
+    <string name="lorie_pref_hardwareKbdScancodesWorkaround_summary">Memperbaiki kode pindai pada beberapa perangkat. Dapat menyebabkan masalah dengan beberapa tata letak.</string>
+    <string name="lorie_pref_dexMetaKeyCapture">Cegat pintasan sistem</string>
+    <string name="lorie_pref_dexMetaKeyCapture_summary">Hanya Samsung Dex. Memungkinkan pencegatan &quot;Alt+F4&quot;, &quot;Meta+D&quot;, &quot;Meta+E&quot;, dll.</string>
+    <string name="lorie_pref_enableAccessibilityService">Aktifkan layanan Aksesibilitas secara manual untuk mencegah pintasan sistem.</string>
+    <string name="lorie_pref_enableAccessibilityService_summary">Buka pengaturan Aksesibilitas.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically">Aktifkan layanan Aksesibilitas secara otomatis untuk mencegah pintasan sistem.</string>
+    <string name="lorie_pref_enableAccessibilityServiceAutomatically_summary">Memerlukan izin WRITE_SECURE_SETTINGS.</string>
+    <string name="lorie_pref_pauseKeyInterceptingWithEsc">Jeda pencegatan tombol dengan tombol Esc</string>
+    <string name="lorie_pref_filterOutWinkey">Saring tombol Win (Meta/Mod4) yang dicegat.</string>
+    <string name="lorie_pref_filterOutWinkey_summary">Memungkinkan Anda menggunakan pintasan Dex saat mencegah. Memerlukan layanan Aksesibilitas agar berfungsi.</string>
+    <string name="lorie_pref_enforceCharBasedInput">Paksa input berbasis karakter</string>
+    <string name="lorie_pref_enforceCharBasedInput_summary">Menekan saran, pengetikan prediktif, dan bahasa CJK</string>
+
+    <string name="lorie_pref_clipboardEnable">Berbagi papan klip</string>
+    <string name="lorie_pref_requestNotificationPermission">Minta izin notifikasi</string>
+    <string name="lorie_pref_xrMode">Mode Meta Oculus XR</string>
+    <string name="lorie_pref_configureResponseToUserActions">Konfigurasikan respons terhadap tindakan pengguna</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately">Simpan preferensi untuk tampilan sekunder secara terpisah</string>
+    <string name="lorie_pref_storeSecondaryDisplayPreferencesSeparately_summary">Buka layar ini pada tampilan yang ingin Anda konfigurasikan</string>
+
+    <string name="lorie_pref_adjustHeightForEK">Cegah bilah tombol tambahan menutupi tampilan</string>
+    <string name="lorie_pref_hideEKBarWithoutIme">Sembunyikan bilah tombol tambahan bersama keyboard lunak</string>
+    <string name="lorie_pref_hideEKBarWithoutIme_summary">Tampilkan hanya saat keyboard lunak ditampilkan</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour">Nonaktifkan tombol khusus pada bilah tombol tambahan setelah setiap penekanan tombol</string>
+    <string name="lorie_pref_useTermuxEKBarBehaviour_summary">Gunakan ketuk-lama untuk mengunci tombol khusus</string>
+    <string name="lorie_pref_ekbarPosition">Posisi</string>
+    <string name="lorie_pref_ekbarPositionIgnoreOrientation">Pertahankan posisi terlepas dari orientasi perangkat</string>
+    <string name="lorie_pref_opacityEKBar">Opasitas bilah tombol tambahan, %</string>
+    <string name="lorie_pref_extra_keys_config">Konfigurasi tombol tambahan</string>
+
+    <string name="lorie_pref_swipeUpAction">Geser tiga jari ke atas</string>
+    <string name="lorie_pref_swipeDownAction">Geser tiga jari ke bawah</string>
+    <string name="lorie_pref_volumeUpAction">Naikkan volume</string>
+    <string name="lorie_pref_volumeDownAction">Turunkan volume</string>
+    <string name="lorie_pref_backButtonAction">Tombol kembali</string>
+    <string name="lorie_pref_notificationTapAction">Ketuk notifikasi</string>
+    <string name="lorie_pref_notificationButton0Action">Tombol pertama notifikasi</string>
+    <string name="lorie_pref_notificationButton1Action">Tombol kedua notifikasi</string>
+    <string name="lorie_pref_mediaKeysAction">Tombol media</string>
+
+    <string name="lorie_pref_summary_requiresExactOrCustom">Memerlukan &quot;mode resolusi tampilan&quot; menjadi &quot;tepat&quot; atau &quot;khusus&quot;</string>
+    <string name="lorie_pref_summary_requiresIntercepting">Memerlukan pencegatan pintasan sistem dengan mode Dex atau layanan Aksesibilitas</string>
+    <string name="lorie_pref_summary_requiresTrackpadAndNative">Memerlukan &quot;mode input layar sentuh&quot; menjadi &quot;touchpad&quot; dan &quot;mode resolusi tampilan&quot; bukan &quot;asli&quot;</string>
+    <string name="lorie_pref_summary_screenIdleTimeoutConflict">⚠️ Batas waktu layar sistem (%s) lebih lama dan diprioritaskan</string>
+    <string name="lorie_pref_screenIdleTimeoutSystem">Sistem (%s)</string>
+    <string name="lorie_pref_summary_followsReseed">Mengikuti &quot;Atur ulang ukuran layar saat keyboard lunak terbuka&quot; saat bilah ditampilkan dengan keyboard lunak</string>
+
+    <string name="lorie_key_interceptor_label">Pencegat tombol Termux:X11</string>
+    <string name="lorie_dialog_permission_denied_title">Izin ditolak</string>
+    <string name="lorie_dialog_permission_denied_message">Android memerlukan izin WRITE_SECURE_SETTINGS untuk memulai layanan Aksesibilitas secara otomatis.\nHarap jalankan perintah ini menggunakan ADB:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>
